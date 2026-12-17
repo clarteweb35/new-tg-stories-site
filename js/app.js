@@ -19,58 +19,51 @@ S.films.forEach(f => {
   gf.append(card);
 });
 
-// Romans-photos : lecteur plein écran, défilement vertical ou diaporama
+// Romans-photos : diaporama qui défile de côté (balayage, flèches, lecture auto)
 const gr = $("#romans .grid");
 if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, "Les romans-photos arrivent bientôt."));
-const reader = $("#reader"), strip = $("#reader .strip"), slide = $("#reader .slide");
-const slideImg = $("#slideImg"), slideCap = $("#slideCap"), slideNum = $("#slideNum");
-let cur = null, idx = 0, mode = "scroll", timer = null;
+const reader = $("#reader"), track = $("#reader .track"), num = $("#slideNum");
+let cur = null, idx = 0, timer = null, wheelOk = true;
 
-function montrerPlanche() {
-  const p = cur.planches[idx];
-  slideImg.src = p.image; slideImg.alt = p.legende || "";
-  slideCap.textContent = p.legende || ""; slideNum.textContent = (idx + 1) + " / " + cur.planches.length;
-  const nx = cur.planches[idx + 1]; if (nx) new Image().src = nx.image;
-}
+function largeur() { return track.clientWidth || 1; }
+function majCompteur() { num.textContent = cur ? (idx + 1) + " / " + cur.planches.length : ""; }
 function aller(d) {
   if (!cur) return;
-  idx = (idx + d + cur.planches.length) % cur.planches.length; montrerPlanche();
+  const n = cur.planches.length, suivant = (idx + d + n) % n, saut = Math.abs(suivant - idx) > 1;
+  idx = suivant; majCompteur();
+  track.scrollTo({ left: idx * largeur(), behavior: saut ? "auto" : "smooth" });
 }
 function lecture(on) {
   clearInterval(timer); timer = null;
   $("#auto").textContent = on ? "⏸ Pause" : "▶ Lecture auto";
   if (on) timer = setInterval(() => aller(1), 4000);
 }
-function regler(m) {
-  mode = m; lecture(false);
-  reader.classList.toggle("diapo", m === "slide");
-  $("#mode").textContent = m === "slide" ? "↕ Défilement" : "▤ Diaporama";
-  if (m === "slide") montrerPlanche(); else reader.scrollTop = 0;
-}
 function ouvrir(r) {
   cur = r; idx = 0;
   $("#reader h3").textContent = r.titre;
-  strip.innerHTML = r.planches.map(p => `<figure><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
-  reader.classList.add("open"); document.body.style.overflow = "hidden"; regler("scroll");
+  track.innerHTML = r.planches.map((p, i) => `<figure><img ${i > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
+  reader.classList.add("open"); document.body.style.overflow = "hidden";
+  track.scrollTo({ left: 0, behavior: "auto" }); majCompteur(); lecture(false);
 }
 function fermer() { lecture(false); reader.classList.remove("open"); document.body.style.overflow = ""; cur = null; }
 $("#fermer").onclick = fermer;
-$("#mode").onclick = () => regler(mode === "scroll" ? "slide" : "scroll");
 $("#auto").onclick = () => lecture(!timer);
 $("#prev").onclick = () => { lecture(false); aller(-1); };
 $("#next").onclick = () => { lecture(false); aller(1); };
+track.addEventListener("scroll", () => { if (!cur) return; const i = Math.round(track.scrollLeft / largeur()); if (i !== idx) { idx = i; majCompteur(); } }, { passive: true });
+track.addEventListener("pointerdown", () => lecture(false));
+track.addEventListener("wheel", e => {
+  if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+  e.preventDefault(); if (!wheelOk) return; wheelOk = false; setTimeout(() => wheelOk = true, 450);
+  lecture(false); aller(e.deltaY > 0 ? 1 : -1);
+}, { passive: false });
 addEventListener("keydown", e => {
   if (!cur) return;
   if (e.key === "Escape") fermer();
-  else if (mode === "slide" && (e.key === "ArrowRight" || e.key === " ")) { e.preventDefault(); lecture(false); aller(1); }
-  else if (mode === "slide" && e.key === "ArrowLeft") { lecture(false); aller(-1); }
+  else if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); lecture(false); aller(1); }
+  else if (e.key === "ArrowLeft") { lecture(false); aller(-1); }
 });
-let x0 = null;
-slide.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
-slide.addEventListener("touchend", e => {
-  if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
-  if (Math.abs(dx) > 50) { lecture(false); aller(dx < 0 ? 1 : -1); }
-});
+addEventListener("resize", () => { if (cur) track.scrollTo({ left: idx * largeur(), behavior: "auto" }); });
 S.romans.forEach(r => {
   const card = el("article", { className: "card" });
   const m = el("button", { className: "media portrait", type: "button", title: "Lire" },

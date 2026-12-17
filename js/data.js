@@ -14,7 +14,7 @@ window.SITE = {
   romans: [
     {
       titre: "Elle est rentrée plus tôt",
-      description: "Roman-photo en 31 planches, réalisé par IA. Personnages fictifs et adultes.",
+      description: "Roman-photo en 32 planches, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot/013.jpg",
       planches: [
         { image: "romans/elle-est-rentree-plus-tot/001.jpg", legende: "Julie quitte la maison." },
@@ -27,6 +27,7 @@ window.SITE = {
         { image: "romans/elle-est-rentree-plus-tot/008.jpg", legende: "Ajustement de la perruque." },
         { image: "romans/elle-est-rentree-plus-tot/009.jpg", legende: "Ajustement de la robe noire." },
         { image: "romans/elle-est-rentree-plus-tot/010.jpg", legende: "Pose des boucles." },
+        { image: "romans/elle-est-rentree-plus-tot/011.jpg", legende: "Ajustement des bas." },
         { image: "romans/elle-est-rentree-plus-tot/012.jpg", legende: "Fermeture des chaussures." },
         { image: "romans/elle-est-rentree-plus-tot/013.jpg", legende: "Découverte dans le miroir." },
         { image: "romans/elle-est-rentree-plus-tot/014.jpg", legende: "Andrea relève ses cheveux." },
