@@ -51,6 +51,25 @@ window.SITE = {
         { image: "romans/elle-est-rentree-plus-tot/032.jpg", legende: "Sourire de Julie." },
         { image: "romans/elle-est-rentree-plus-tot/033.jpg", legende: "Moment chaleureux entre amis proches." }
       ]
+    },
+    {
+      titre: "La Fiole interdite (V1)",
+      description: "Storyboard en 12 planches, réalisé par IA. Première version, les planches complètes arrivent. Personnages fictifs et adultes.",
+      couverture: "romans/la-fiole-interdite-v1/003.jpg",
+      planches: [
+        { image: "romans/la-fiole-interdite-v1/001.jpg", legende: "La maison abandonnée." },
+        { image: "romans/la-fiole-interdite-v1/002.jpg", legende: "La porte secrète." },
+        { image: "romans/la-fiole-interdite-v1/003.jpg", legende: "La fiole." },
+        { image: "romans/la-fiole-interdite-v1/004.jpg", legende: "Il boit la potion." },
+        { image: "romans/la-fiole-interdite-v1/005.jpg", legende: "Le cyclone magique." },
+        { image: "romans/la-fiole-interdite-v1/006.jpg", legende: "La transformation des pieds." },
+        { image: "romans/la-fiole-interdite-v1/007.jpg", legende: "Les jambes se transforment." },
+        { image: "romans/la-fiole-interdite-v1/008.jpg", legende: "Le corps devient féminin." },
+        { image: "romans/la-fiole-interdite-v1/009.jpg", legende: "Le visage se transforme." },
+        { image: "romans/la-fiole-interdite-v1/010.jpg", legende: "La révélation." },
+        { image: "romans/la-fiole-interdite-v1/011.jpg", legende: "Son nouveau regard." },
+        { image: "romans/la-fiole-interdite-v1/012.jpg", legende: "La Fiole interdite : et si une simple gorgée pouvait tout changer ?" }
+      ]
     }
   ]
 };
