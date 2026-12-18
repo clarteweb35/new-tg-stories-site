@@ -15,7 +15,7 @@ window.SITE = {
     {
       titre: "La Fiole interdite (V2)",
       description: "Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 30 images.",
-      couverture: "romans/la-fiole-interdite-v2/011.jpg",
+      couverture: "romans/la-fiole-interdite-v2/couverture.jpg",
       planches: serie("la-fiole-interdite-v2", [
         "Élias marche vers la maison abandonnée.", "Il observe les fenêtres.", "Il hésite devant la porte.",
         "Élias entre dans le hall.", "Il longe les fauteuils couverts de draps.", "Une feuille frémit sous les marches.",
@@ -32,7 +32,7 @@ window.SITE = {
     {
       titre: "Makeover Patrick",
       description: "Du premier portrait à la robe bordeaux, le relooking de Patrick en 12 images.",
-      couverture: "romans/makeover-patrick/008.jpg",
+      couverture: "romans/makeover-patrick/couverture.jpg",
       planches: serie("makeover-patrick", [
         "Patrick en T-shirt gris.", "Patrick dans le couloir lumineux.", "Les traits du visage changent.",
         "Un sourire se dessine.", "Le maquillage souligne les yeux.", "Les cheveux s’allongent.",
@@ -44,7 +44,7 @@ window.SITE = {
     {
       titre: "Dylan ne travaille pas aujourd’hui",
       description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 21 images. Personnage fictif et adulte.",
-      couverture: "romans/dylan-ne-travaille-pas/012.jpg",
+      couverture: "romans/dylan-ne-travaille-pas/couverture.jpg",
       planches: serie("dylan-ne-travaille-pas", [
         "Dylan en T-shirt gris, dans le couloir.", "Même couloir, même regard.", "Les cheveux sont lissés en arrière.",
         "Un léger sourire apparaît.", "Un trait d’eye-liner souligne les yeux.", "Le maquillage se précise.",
@@ -59,7 +59,7 @@ window.SITE = {
     {
       titre: "Elle est rentrée plus tôt",
       description: "Roman-photo en 33 planches, réalisé par IA. Personnages fictifs et adultes.",
-      couverture: "romans/elle-est-rentree-plus-tot/013.jpg",
+      couverture: "romans/elle-est-rentree-plus-tot/couverture.jpg",
       planches: [
         { image: "romans/elle-est-rentree-plus-tot/001.jpg", legende: "Julie quitte la maison." },
         { image: "romans/elle-est-rentree-plus-tot/002.jpg", legende: "Julie s’éloigne." },
@@ -73,7 +73,7 @@ window.SITE = {
         { image: "romans/elle-est-rentree-plus-tot/010.jpg", legende: "Pose des boucles." },
         { image: "romans/elle-est-rentree-plus-tot/011.jpg", legende: "Ajustement des bas." },
         { image: "romans/elle-est-rentree-plus-tot/012.jpg", legende: "Fermeture des chaussures." },
-        { image: "romans/elle-est-rentree-plus-tot/013.jpg", legende: "Découverte dans le miroir." },
+        { image: "romans/elle-est-rentree-plus-tot/couverture.jpg", legende: "Découverte dans le miroir." },
         { image: "romans/elle-est-rentree-plus-tot/014.jpg", legende: "Andrea relève ses cheveux." },
         { image: "romans/elle-est-rentree-plus-tot/015.jpg", legende: "Andrea éclate de rire." },
         { image: "romans/elle-est-rentree-plus-tot/016.jpg", legende: "Andrea danse." },

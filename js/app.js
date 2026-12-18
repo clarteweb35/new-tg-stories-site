@@ -7,11 +7,13 @@ $("#titre").textContent = S.titre; $("#accroche").textContent = S.accroche;
 // Films : la vidéo YouTube ne se charge qu'au clic (mode sans cookies)
 const gf = $("#films .grid");
 if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, "Les films arrivent bientôt."));
-S.films.forEach(f => {
+S.films.forEach((f, i) => {
   const card = el("article", { className: "card" });
   const cls = f.vertical ? "media vertical" : "media";
+  // La première vignette est visible tout de suite : on la charge en priorité
+  const charge = i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
   const m = el("button", { className: cls, type: "button", title: "Lire la vidéo" },
-    `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${encodeURIComponent(f.id)}/hqdefault.jpg"><span class="play">▶</span>`);
+    `<img ${charge} alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${encodeURIComponent(f.id)}/hqdefault.jpg"><span class="play">▶</span>`);
   m.onclick = () => m.replaceWith(el("div", { className: cls },
     `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.id)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(f.titre)}"></iframe>`));
   card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
