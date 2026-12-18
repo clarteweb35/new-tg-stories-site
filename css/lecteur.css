@@ -14,3 +14,7 @@
 #prev{left:.5rem}#next{right:.5rem}
 #reader h3{margin:0;font-size:1.1rem}
 #reader .track:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+
+/* Masquer les deux cartouches intégrés aux photos originales. */
+#reader img[src$="la-fiole-interdite-v2/001.jpg"]{clip-path:inset(10% 0 0)}
+#reader img[src$="la-fiole-interdite-v2/003.jpg"]{clip-path:inset(0 0 16%)}

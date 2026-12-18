@@ -33,7 +33,7 @@ window.Lecteur = (() => {
     $("#lecteur-titre").textContent = roman.titre;
     const n = roman.planches.length;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${i > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
+      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${i > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.alt || p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
     track.scrollTo({ left: 0, behavior: "auto" }); majCompteur(); lecture(false);

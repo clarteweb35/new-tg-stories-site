@@ -13,6 +13,35 @@ window.SITE = {
   // Mets tes images dans le dossier romans/nom-du-roman/
   romans: [
     {
+      titre: "La Fiole interdite (V2)",
+      description: "Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 30 images.",
+      couverture: "romans/la-fiole-interdite-v2/011.jpg",
+      planches: serie("la-fiole-interdite-v2", [
+        "Élias marche vers la maison abandonnée.", "Il observe les fenêtres.", "Il hésite devant la porte.",
+        "Élias entre dans le hall.", "Il longe les fauteuils couverts de draps.", "Une feuille frémit sous les marches.",
+        "Un courant d’air soulève la poussière.", "Élias ouvre le panneau secret.", "Il traverse le passage voûté.",
+        "Une fiole repose entre les livres.", "Le liquide violet tourbillonne.", "Élias examine la fiole.",
+        "Il hésite à boire.", "Il avale une gorgée.", "Des rubans violets entourent son torse.",
+        "Sa silhouette change.", "Il touche sa joue.", "Sa barbe disparaît.",
+        "Ses boucles atteignent ses épaules.", "Le jean raccourcit.", "Le jean devient un short.",
+        "Les manches se défont.", "Le haut devient un débardeur court.", "Élia lève les yeux.",
+        "Une lueur traverse son visage.", "Élia rouvre les yeux.", "Elle franchit le seuil.",
+        "Elle court sur le sentier.", "Elle sourit.", "Trois chemins traversent la vallée devant elle."
+      ])
+    },
+    {
+      titre: "Makeover Patrick",
+      description: "Du premier portrait à la robe bordeaux, le relooking de Patrick en 12 images.",
+      couverture: "romans/makeover-patrick/008.jpg",
+      planches: serie("makeover-patrick", [
+        "Patrick en T-shirt gris.", "Patrick dans le couloir lumineux.", "Les traits du visage changent.",
+        "Un sourire se dessine.", "Le maquillage souligne les yeux.", "Les cheveux s’allongent.",
+        "Des boucles encadrent le visage.", "Une chemise noire remplace le T-shirt.",
+        "Une veste complète la tenue.", "Portrait en veste noire.", "Portrait en robe bordeaux.",
+        "Vue en pied dans le couloir, en robe bordeaux et bottes noires."
+      ])
+    },
+    {
       titre: "Elle est rentrée plus tôt",
       description: "Roman-photo en 33 planches, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot/013.jpg",
@@ -73,3 +102,10 @@ window.SITE = {
     }
   ]
 };
+
+function serie(dossier, descriptions) {
+  return descriptions.map((alt, i) => ({
+    image: "romans/" + dossier + "/" + String(i + 1).padStart(3, "0") + ".jpg",
+    alt
+  }));
+}
