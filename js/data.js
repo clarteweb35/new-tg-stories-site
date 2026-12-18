@@ -42,6 +42,21 @@ window.SITE = {
       ])
     },
     {
+      titre: "Dylan ne travaille pas aujourd’hui",
+      description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 21 images. Personnage fictif et adulte.",
+      couverture: "romans/dylan-ne-travaille-pas/012.jpg",
+      planches: serie("dylan-ne-travaille-pas", [
+        "Dylan en T-shirt gris, dans le couloir.", "Même couloir, même regard.", "Les cheveux sont lissés en arrière.",
+        "Un léger sourire apparaît.", "Un trait d’eye-liner souligne les yeux.", "Le maquillage se précise.",
+        "Les lèvres prennent un rouge sombre.", "Une perruque blonde change le visage.", "Un grand sourire face à l’objectif.",
+        "Haut noir court et jupe violette.", "Résille et bottes noires.", "Portrait : le maquillage est terminé.",
+        "Un manteau de fausse fourrure sur les épaules.", "Assise sur une chaise, bottes croisées.", "Dehors, dans la rue, en fin de journée.",
+        "Elle s’approche d’une voiture.", "La nuit tombe sur la rue.", "Selfie de nuit, le 19 décembre à 3 h 42.",
+        "Perruque rousse et trench beige, le 20 décembre à 17 h 04.", "Dans une chambre d’hôtel, le 20 décembre à 20 h 07.",
+        "Perruque brune, la ville derrière la vitre, le 21 décembre à 21 h 14."
+      ])
+    },
+    {
       titre: "Elle est rentrée plus tôt",
       description: "Roman-photo en 33 planches, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot/013.jpg",
