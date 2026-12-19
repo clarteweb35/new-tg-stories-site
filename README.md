@@ -19,7 +19,7 @@ Adresses de partage :
 - `.../#<id>/<numéro>` : lien direct vers une planche (ex. `#makeover-patrick/5`).
 Le bouton « Partager » du lecteur propose le partage du téléphone, la copie du lien et des liens WhatsApp, Telegram, Facebook, X et e-mail. Aucun script ni traceur tiers n'est chargé.
 
-Mise en ligne : chaque `git push` sur `main` met à jour https://www.nyxswap.fr/
+Mise en ligne : chaque `git push` sur `main` met à jour https://nyxswap.fr/
 
 ## Référencement (SEO / GEO)
 Après toute modification de `js/data.js`, lancer `node creer-pages.js`. Il régénère le contenu de l'accueil (cartes, titre, JSON-LD),

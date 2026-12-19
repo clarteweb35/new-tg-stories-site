@@ -3,7 +3,7 @@ window.SITE = {
   titre: "New TG Stories",
   accroche: "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.",
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
-  urlSite: "https://www.nyxswap.fr/",
+  urlSite: "https://nyxswap.fr/",
 
   // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires ; seules les scènes de baiser ou d'intimité sont floutées.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
