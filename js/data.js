@@ -5,7 +5,7 @@ window.SITE = {
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
   urlSite: "https://www.nyxswap.fr/",
 
-  // Page Fanvue : toutes les images complètes sont là-bas. Le site ne montre que des aperçus floutés.
+  // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires ; seules les scènes de baiser ou d'intimité sont floutées.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
 
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
@@ -110,19 +110,47 @@ window.SITE = {
       titre: "Elle est rentrée plus tôt (V3)",
       description: "Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 34 planches, version 3, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot-v3/couverture.jpg",
-      // Aperçu seulement : les 34 planches complètes sont sur Fanvue (originaux dans Originaux_site/)
-      planches: [
-        { image: "romans/elle-est-rentree-plus-tot-v3/001.jpg", alt: "Adrien règle le cadrage d’un téléphone posé sur la commode." },
-        { image: "romans/elle-est-rentree-plus-tot-v3/002.jpg", alt: "Adrien retire sa casquette." },
-        { image: "romans/elle-est-rentree-plus-tot-v3/032.jpg", alt: "Une silhouette près de la porte de la chambre (image floutée)." },
-        { image: "romans/elle-est-rentree-plus-tot-v3/033.jpg", alt: "Deux silhouettes sur le bord du lit (image floutée)." },
-        { image: "romans/elle-est-rentree-plus-tot-v3/034.jpg", alt: "Un visage penché vers l’objectif (image floutée)." }
-      ]
+      planches: serie("elle-est-rentree-plus-tot-v3", [
+        "Adrien règle le cadrage d’un téléphone posé sur la commode.",
+        "Adrien retire sa casquette.",
+        "Adrien regarde les vêtements.",
+        "Adrien devant le miroir.",
+        "Adrien se rase devant le miroir.",
+        "Le maquillage est appuyé.",
+        "Adrien enfile la perruque.",
+        "Le lit vide.",
+        "Andréa lisse sa jupe.",
+        "Andréa met les bijoux.",
+        "Andréa enfile les ballerines.",
+        "Andréa devant le miroir.",
+        "Andréa traverse la chambre.",
+        "Andréa, assise face à l’objectif.",
+        "Julie et Malik arrivent (vue caméra).",
+        "Malik ferme la porte.",
+        "Un rire dans la chambre.",
+        "Julie, la main sur la poignée.",
+        "Andréa entend la poignée.",
+        "La porte s’ouvre.",
+        "Andréa se lève d’un bond.",
+        "Julie, la main sur la bouche.",
+        "Julie et Malik dans la chambre.",
+        "Andréa regarde ses mains.",
+        "Julie et Malik devant le chemisier.",
+        "Andréa répond à Julie.",
+        "Julie demande un prénom.",
+        "Andréa donne son prénom.",
+        "Julie sourit, Malik parle.",
+        "Julie et Andréa s’assoient.",
+        "Julie et Andréa éclatent de rire sur le lit.",
+        "Malik, appuyé contre la porte.",
+        "Un baiser sur le bord du lit.",
+        "Malik fait signe de garder le secret."
+      ])
     },
     {
       id: "la-fiole-interdite-v1",
       titre: "La Fiole interdite (V1)",
-      description: "Storyboard en 12 planches, réalisé par IA. Première version, les planches complètes arrivent. Personnages fictifs et adultes.",
+      description: "Storyboard en 12 planches, réalisé par IA. Première version. Personnages fictifs et adultes.",
       couverture: "romans/la-fiole-interdite-v1/003.jpg",
       planches: [
         { image: "romans/la-fiole-interdite-v1/001.jpg", legende: "La maison abandonnée." },
@@ -149,6 +177,18 @@ function serie(dossier, descriptions) {
   }));
 }
 
-// Aperçu public : seules les 2 premières planches (nettes) et les 3 dernières (floues) sont publiées.
-// Tout le reste est réservé à Fanvue (les originaux sont conservés hors du dépôt public).
-window.SITE.romans.forEach(r => { r.planches = r.planches.slice(0, 2).concat(r.planches.slice(-3)); });
+// Planches floutées (scènes de baiser ou d'intimité) : numéros des images dont le fichier est flouté.
+// Pour flouter ou dé-flouter une planche : changer ici ET remplacer le fichier .jpg correspondant.
+window.SITE.floutees = {
+  "dylan-ne-travaille-pas": [16, 17, 19, 20, 21],
+  "la-fiole-interdite-v2": [24, 25, 26, 27, 28, 29, 30],
+  "makeover-patrick": [10, 11, 12],
+  "elle-est-rentree-plus-tot-v3": [31, 32, 33, 34]
+};
+window.SITE.romans.forEach(r => {
+  const nums = window.SITE.floutees[r.id] || [];
+  r.planches.forEach(p => {
+    const n = parseInt((p.image.match(/(\d+)\.jpg$/) || [])[1], 10);
+    if (nums.includes(n)) { const k = p.alt ? "alt" : "legende"; p[k] = (p[k] || "") + " (image floutée)"; p.floutee = true; }
+  });
+});

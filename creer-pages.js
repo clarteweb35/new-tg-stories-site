@@ -23,7 +23,7 @@ const filmsHtml = S.films.map((f, i) => {
 }).join("\n");
 
 const romansHtml = romans.map(r =>
-  `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’aperçu"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="play">📖</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
+  `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’histoire"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="play">📖</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
 ).join("\n");
 
 const accueilJsonLd = `<script type="application/ld+json">${json({
@@ -55,7 +55,7 @@ remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Version complète · Fanvue</a></header>`;
+const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a></header>`;
 const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a> · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
@@ -101,11 +101,11 @@ ${entete("../../")}
 <nav class="fil" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../../#romans">Romans-photos</a> › ${e(r.titre)}</nav>
 <h1>${e(r.titre)}</h1>
 <p>${e(r.description)}</p>
-<p><img class="couv" width="480" alt="Couverture floutée de « ${e(r.titre)} »" src="../../${e(r.couverture)}"></p>
-${lignes.length ? `<h2>Aperçu de l’histoire</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
-<p class="actions"><a class="cta big" href="../../#${e(r.id)}">Ouvrir l’aperçu en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">🔒 Version complète sur Fanvue</a></p>
+<p><img class="couv" width="480" alt="Couverture de « ${e(r.titre)} »" src="../../${e(r.couverture)}"></p>
+${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
+<p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a></p>
 <h2>À propos de cette histoire</h2>
-<p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Ce site présente un aperçu : les premières planches en clair et les dernières floutées. Les images complètes sont réservées aux abonnés sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
+<p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier ; seules les scènes de baiser ou d’intimité sont floutées. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
 ${autres ? `<h2>Autres histoires</h2>\n<ul>${autres}</ul>` : ""}
 </main>
 ${pied("../../")}
@@ -131,9 +131,9 @@ ecrire("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
 
 ecrire("llms.txt", `# ${NOM}
 
-> ${DESC_SITE} Site d'aperçu : les images complètes sont réservées aux abonnés sur Fanvue (${fanvue}).
+> ${DESC_SITE} Toutes les histoires sont lisibles en entier ; seules les scènes de baiser ou d'intimité sont floutées. Plus de contenus sur Fanvue (${fanvue}).
 
-${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site montre un aperçu de chaque histoire (premières planches en clair, dernières floutées) ; les versions complètes sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
+${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site publie chaque histoire en entier (seules les scènes de baiser ou d'intimité sont floutées) ; des contenus supplémentaires sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
 
 ## Pages
 - [Accueil](${base}): films et romans-photos
@@ -148,7 +148,7 @@ ${S.films.map(f => `- [${f.titre}](https://www.youtube.com/watch?v=${f.id}): ${f
 
 ## Liens
 - [Chaîne YouTube](https://www.youtube.com/@newTGstories)
-- [Version complète sur Fanvue](${fanvue})
+- [Plus de contenus sur Fanvue](${fanvue})
 `);
 
 console.log(`${n} pages d'histoire, accueil mis à jour, robots.txt, sitemap.xml et llms.txt créés.`);
