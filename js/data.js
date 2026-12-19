@@ -3,7 +3,7 @@ window.SITE = {
   titre: "New TG Stories",
   accroche: "Films, romans-photos et histoires.",
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
-  urlSite: "https://clarteweb35.github.io/new-tg-stories-site/",
+  urlSite: "https://www.nyxswap.fr/",
 
   // Page Fanvue : toutes les images complètes sont là-bas. Le site ne montre que des aperçus floutés.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
