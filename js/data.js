@@ -14,7 +14,7 @@ window.SITE = {
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
     { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },
-    { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, description: "Bande-annonce 100 % IA (format vertical)." },
+    { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, description: "Bande-annonce réalisée par IA (format vertical)." },
   ],
 
   // Romans-photos : chaque image est une planche qui défile
