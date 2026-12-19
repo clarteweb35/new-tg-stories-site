@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://img.youtube.com https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<meta property="og:site_name" content="New TG Stories"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="New TG Stories"><meta property="og:description" content="Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.">
+<meta property="og:url" content="https://clarteweb35.github.io/new-tg-stories-site/"><meta property="og:image" content="https://clarteweb35.github.io/new-tg-stories-site/romans/elle-est-rentree-plus-tot/couverture.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>New TG Stories</title>
 <meta name="description" content="New TG Stories : films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.">
@@ -14,7 +18,14 @@
 <section id="romans"><h2>Romans-photos</h2><div class="grid"></div></section>
 </main>
 <div id="reader" role="dialog" aria-modal="true" aria-labelledby="lecteur-titre">
-<div class="bar"><h3 id="lecteur-titre"></h3><span class="btns"><button id="auto" type="button" aria-pressed="false">▶ Lecture auto</button><button id="fermer" type="button">Fermer ✕</button></span></div>
+<div class="bar"><h3 id="lecteur-titre"></h3><span class="btns"><button id="partager" type="button" aria-expanded="false" aria-controls="partage">↗ Partager</button><button id="auto" type="button" aria-pressed="false">▶ Lecture auto</button><button id="fermer" type="button">Fermer ✕</button></span></div>
+<div id="partage" role="group" aria-labelledby="partage-titre" hidden>
+<h4 id="partage-titre">Partager cette histoire</h4>
+<input id="partage-lien" type="text" readonly aria-label="Lien de l’histoire">
+<div class="actions"><button id="partage-natif" type="button" hidden>Partager…</button><button id="partage-copier" type="button">Copier le lien</button><button id="partage-planche" type="button">Copier le lien de cette planche</button></div>
+<div class="reseaux"><a id="partage-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a><a id="partage-tg" target="_blank" rel="noopener noreferrer">Telegram</a><a id="partage-fb" target="_blank" rel="noopener noreferrer">Facebook</a><a id="partage-x" target="_blank" rel="noopener noreferrer">X</a><a id="partage-mail">E-mail</a></div>
+<p id="partage-etat" aria-live="polite"></p>
+<button id="partage-fermer" type="button">Fermer</button></div>
 <div class="carousel"><button id="prev" class="nav-btn" type="button" aria-label="Planche précédente">‹</button><div class="track" role="region" aria-roledescription="carrousel" aria-label="Planches du roman-photo" tabindex="0"></div><button id="next" class="nav-btn" type="button" aria-label="Planche suivante">›</button></div>
 <div class="counter" id="slideNum" aria-live="polite"></div></div>
 <footer>© New TG Stories · Œuvres de fiction, personnages fictifs et adultes. · <a href="https://www.youtube.com/@newTGstories" target="_blank" rel="noopener noreferrer">Chaîne YouTube</a> · <a href="mentions-legales.html">Mentions légales</a></footer>

@@ -7,8 +7,16 @@ Site statique : aucune installation, aucun outil de construction.
 - `js/app.js`, `js/outils.js` : affichage de l'accueil et petits outils.
 - `css/style.css`, `css/lecteur.css` : le style.
 - `mentions-legales.html` : les mentions légales.
+- `histoires/` : pages d'aperçu pour le partage (générées par `creer-pages.js`, ne pas modifier à la main).
+- `creer-pages.js` : script facultatif (Node) qui génère `histoires/`.
 
 Ajouter un film : `{ titre, id, description }` (l'id est la fin de l'adresse YouTube, après `v=`).
-Ajouter un roman-photo : mettre les images dans `romans/nom-du-roman/` et les lister dans `planches`.
+Ajouter un roman-photo : mettre les images dans `romans/nom-du-roman/`, créer une vignette `couverture.jpg` (640 px de large), puis le décrire dans `planches` avec un `id` (lettres minuscules, chiffres et tirets).
+Ensuite, lancer `node creer-pages.js` : cela crée la page d'aperçu `histoires/<id>/` utilisée pour le partage sur les réseaux.
+
+Adresses de partage :
+- `.../histoires/<id>/` : lien à partager (aperçu avec titre, description et image, puis ouverture du lecteur) ;
+- `.../#<id>/<numéro>` : lien direct vers une planche (ex. `#makeover-patrick/5`).
+Le bouton « Partager » du lecteur propose le partage du téléphone, la copie du lien et des liens WhatsApp, Telegram, Facebook, X et e-mail. Aucun script ni traceur tiers n'est chargé.
 
 Mise en ligne : chaque `git push` sur `main` met à jour https://clarteweb35.github.io/new-tg-stories-site/

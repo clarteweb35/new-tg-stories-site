@@ -21,13 +21,23 @@ S.films.forEach((f, i) => {
 });
 
 // Romans-photos : une couverture qui ouvre le lecteur
-const gr = $("#romans .grid");
+const gr = $("#romans .grid"), boutons = {};
 if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, "Les romans-photos arrivent bientôt."));
 S.romans.forEach(r => {
   const card = el("article", { className: "card" });
   const m = el("button", { className: "media portrait", type: "button", title: "Lire" },
     `<img loading="lazy" alt="${esc(r.titre)}" src="${esc(r.couverture)}"><span class="play">📖</span>`);
+  boutons[r.id] = m;
   m.onclick = () => window.Lecteur.ouvrir(r, m);
   card.append(m, el("div", { className: "body" }, `<h3>${esc(r.titre)}</h3><p>${esc(r.description)}</p>`));
   gr.append(card);
 });
+
+// Adresse d'un roman-photo : #identifiant ou #identifiant/numéro (ex. #makeover-patrick/5)
+function depuisAdresse() {
+  const m = /^#([a-z0-9-]+)(?:\/(\d+))?$/.exec(location.hash);
+  const r = m && S.romans.find(x => x.id === m[1]);
+  if (r) window.Lecteur.ouvrir(r, boutons[r.id], (+m[2] || 1) - 1);
+}
+addEventListener("hashchange", depuisAdresse);
+depuisAdresse();

@@ -18,3 +18,14 @@
 /* Masquer les deux cartouches intégrés aux photos originales. */
 #reader img[src$="la-fiole-interdite-v2/001.jpg"]{clip-path:inset(10% 0 0)}
 #reader img[src$="la-fiole-interdite-v2/003.jpg"]{clip-path:inset(0 0 16%)}
+
+/* Panneau de partage */
+#partage{position:absolute;top:3.4rem;right:1rem;z-index:6;width:min(23rem,calc(100% - 2rem));background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;box-shadow:0 8px 30px #000a}
+#partage[hidden]{display:none}
+#partage h4{margin:0 0 .6rem;font-size:1rem}
+#partage input{width:100%;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:.5rem;font:inherit;font-size:.85rem}
+#partage .actions,#partage .reseaux{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+#partage a{background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:.45rem .8rem;text-decoration:none}
+#partage a:hover,#partage button:hover{border-color:var(--acc)}
+#partage-etat{min-height:1.4em;margin:.6rem 0 .4rem;color:var(--acc);font-size:.9rem}
+#partage a:focus-visible,#partage input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}

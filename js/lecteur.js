@@ -1,13 +1,20 @@
 // Lecteur de roman-photo : diaporama plein écran qui défile de côté
 // Clavier : flèches, espace, Échap · Tactile : balayage · Souris : molette
+// Adresse : #identifiant/numéro de planche (ex. #makeover-patrick/5), mise à jour pendant la lecture.
+// Partage : lien de l'histoire (page d'aperçu pour les réseaux) ou lien direct vers la planche.
 window.Lecteur = (() => {
   const { $, esc } = window.Outils;
   const reader = $("#reader"), track = $("#reader .track"), num = $("#slideNum");
+  const panneau = $("#partage"), champ = $("#partage-lien"), etat = $("#partage-etat"), bPartager = $("#partager");
   const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let cur = null, idx = 0, timer = null, wheelOk = true, declencheur = null;
 
   const largeur = () => track.clientWidth || 1;
   const fond = () => document.querySelectorAll("header, main, footer");
+  const base = () => window.SITE.urlSite || new URL(".", location.href).href;
+  const lienHistoire = () => base() + "histoires/" + cur.id + "/";
+  const lienPlanche = () => base() + "#" + cur.id + "/" + (idx + 1);
+  const texte = () => cur.titre + " — New TG Stories";
 
   function precharger() {
     const n = cur.planches.length;
@@ -15,7 +22,7 @@ window.Lecteur = (() => {
   }
   function majCompteur() {
     num.textContent = cur ? (idx + 1) + " sur " + cur.planches.length : "";
-    if (cur) precharger();
+    if (cur) { precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
     if (!cur) return;
@@ -28,22 +35,63 @@ window.Lecteur = (() => {
     const b = $("#auto"); b.textContent = on ? "⏸ Pause" : "▶ Lecture auto"; b.setAttribute("aria-pressed", String(on));
     if (on) timer = setInterval(() => aller(1), 4000);
   }
-  function ouvrir(roman, bouton) {
-    cur = roman; idx = 0; declencheur = bouton || null;
-    $("#lecteur-titre").textContent = roman.titre;
+  function ouvrir(roman, bouton, planche = 0) {
+    cur = roman; declencheur = bouton || null;
     const n = roman.planches.length;
+    idx = Math.min(Math.max(planche | 0, 0), n - 1);
+    $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${i > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.alt || p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
+      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.alt || p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
-    track.scrollTo({ left: 0, behavior: "auto" }); majCompteur(); lecture(false);
+    track.scrollTo({ left: idx * largeur(), behavior: "auto" }); majCompteur(); lecture(false);
+    fermerPartage(false);
     $("#fermer").focus();
   }
   function fermer() {
-    lecture(false); reader.classList.remove("open"); document.body.style.overflow = "";
+    lecture(false); fermerPartage(false);
+    reader.classList.remove("open"); document.body.style.overflow = "";
     fond().forEach(e => { e.inert = false; });
-    cur = null; if (declencheur) declencheur.focus();
+    cur = null; history.replaceState(null, "", location.pathname + location.search);
+    if (declencheur) declencheur.focus();
   }
+
+  // ----- Partage : aucun script ni bouton tiers, seulement des liens et le presse-papiers -----
+  function ouvrirPartage() {
+    if (!cur) return;
+    lecture(false);
+    const u = encodeURIComponent(lienHistoire()), t = encodeURIComponent(texte());
+    champ.value = lienHistoire(); etat.textContent = "";
+    $("#partage-natif").hidden = !navigator.share;
+    const liens = {
+      wa: "https://wa.me/?text=" + t + "%20" + u,
+      tg: "https://t.me/share/url?url=" + u + "&text=" + t,
+      fb: "https://www.facebook.com/sharer/sharer.php?u=" + u,
+      x: "https://twitter.com/intent/tweet?url=" + u + "&text=" + t,
+      mail: "mailto:?subject=" + t + "&body=" + u
+    };
+    Object.entries(liens).forEach(([k, v]) => { $("#partage-" + k).href = v; });
+    panneau.hidden = false; bPartager.setAttribute("aria-expanded", "true");
+    $("#partage-copier").focus();
+  }
+  function fermerPartage(rendreFocus = true) {
+    if (panneau.hidden) return;
+    panneau.hidden = true; bPartager.setAttribute("aria-expanded", "false");
+    if (rendreFocus) bPartager.focus();
+  }
+  async function copier(valeur, message) {
+    champ.value = valeur;
+    try { await navigator.clipboard.writeText(valeur); }
+    catch { champ.select(); document.execCommand("copy"); }
+    etat.textContent = message;
+  }
+
+  bPartager.onclick = () => (panneau.hidden ? ouvrirPartage() : fermerPartage());
+  $("#partage-fermer").onclick = () => fermerPartage();
+  $("#partage-copier").onclick = () => copier(lienHistoire(), "Lien de l’histoire copié.");
+  $("#partage-planche").onclick = () => copier(lienPlanche(), "Lien de la planche " + (idx + 1) + " copié.");
+  $("#partage-natif").onclick = () =>
+    navigator.share({ title: cur.titre, text: texte(), url: lienHistoire() }).catch(() => {});
 
   $("#fermer").onclick = fermer;
   $("#auto").onclick = () => lecture(!timer);
@@ -63,7 +111,8 @@ window.Lecteur = (() => {
   }, { passive: false });
   addEventListener("keydown", e => {
     if (!cur) return;
-    if (e.key === "Escape") fermer();
+    if (e.key === "Escape") { panneau.hidden ? fermer() : fermerPartage(); }
+    else if (!panneau.hidden) return;
     else if (e.key === "ArrowRight") { lecture(false); aller(1); }
     else if (e.key === "ArrowLeft") { lecture(false); aller(-1); }
   });

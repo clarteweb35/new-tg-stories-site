@@ -2,6 +2,8 @@
 window.SITE = {
   titre: "New TG Stories",
   accroche: "Films, romans-photos et histoires.",
+  // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
+  urlSite: "https://clarteweb35.github.io/new-tg-stories-site/",
 
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
@@ -13,6 +15,7 @@ window.SITE = {
   // Mets tes images dans le dossier romans/nom-du-roman/
   romans: [
     {
+      id: "la-fiole-interdite-v2",
       titre: "La Fiole interdite (V2)",
       description: "Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 30 images.",
       couverture: "romans/la-fiole-interdite-v2/couverture.jpg",
@@ -30,6 +33,7 @@ window.SITE = {
       ])
     },
     {
+      id: "makeover-patrick",
       titre: "Makeover Patrick",
       description: "Du premier portrait à la robe bordeaux, le relooking de Patrick en 12 images.",
       couverture: "romans/makeover-patrick/couverture.jpg",
@@ -42,6 +46,7 @@ window.SITE = {
       ])
     },
     {
+      id: "dylan-ne-travaille-pas",
       titre: "Dylan ne travaille pas aujourd’hui",
       description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 21 images. Personnage fictif et adulte.",
       couverture: "romans/dylan-ne-travaille-pas/couverture.jpg",
@@ -57,6 +62,7 @@ window.SITE = {
       ])
     },
     {
+      id: "elle-est-rentree-plus-tot",
       titre: "Elle est rentrée plus tôt",
       description: "Roman-photo en 33 planches, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot/couverture.jpg",
@@ -97,6 +103,7 @@ window.SITE = {
       ]
     },
     {
+      id: "la-fiole-interdite-v1",
       titre: "La Fiole interdite (V1)",
       description: "Storyboard en 12 planches, réalisé par IA. Première version, les planches complètes arrivent. Personnages fictifs et adultes.",
       couverture: "romans/la-fiole-interdite-v1/003.jpg",
