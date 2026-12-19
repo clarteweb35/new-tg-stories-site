@@ -111,7 +111,7 @@ window.SITE = {
     {
       id: "elle-est-rentree-plus-tot-v3",
       titre: "Elle est rentrée plus tôt (V3)",
-      description: "Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 34 planches, version 3, réalisé par IA. Personnages fictifs et adultes.",
+      description: "Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 35 planches, version 3, réalisé par IA. Personnages fictifs et adultes.",
       couverture: "romans/elle-est-rentree-plus-tot-v3/couverture.jpg",
       planches: serie("elle-est-rentree-plus-tot-v3", [
         "Adrien règle le cadrage d’un téléphone posé sur la commode.",
@@ -147,7 +147,8 @@ window.SITE = {
         "Julie et Andréa éclatent de rire sur le lit.",
         "Malik, appuyé contre la porte.",
         "Un baiser sur le bord du lit.",
-        "Malik fait signe de garder le secret."
+        "Malik fait signe de garder le secret.",
+        "Fin."
       ])
     },
     {

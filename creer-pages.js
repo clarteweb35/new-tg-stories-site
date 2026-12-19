@@ -27,7 +27,7 @@ const romansHtml = romans.map(r =>
 ).join("\n");
 
 const nbPlanches = romans.reduce((n, r) => n + r.planches.length, 0);
-const statsHtml = `<ul class="stats" aria-label="Le site en chiffres"><li><b data-n="${romans.length}">${romans.length}</b><span>romans-photos</span></li><li><b data-n="${nbPlanches}">${nbPlanches}</b><span>planches</span></li><li><b data-n="${S.films.length}">${S.films.length}</b><span>films</span></li><li><b>100 %</b><span>générés par IA</span></li></ul>\n<p class="notice-ia">🤖 Toutes les images et vidéos de ce site sont générées par intelligence artificielle. Les personnages sont fictifs.</p>`;
+const statsHtml = `<ul class="stats" aria-label="Le site en chiffres"><li><b data-n="${romans.length}">${romans.length}</b><span>romans-photos</span></li><li><b data-n="${nbPlanches}">${nbPlanches}</b><span>planches</span></li><li><b data-n="${S.films.length}">${S.films.length}</b><span>films</span></li><li><b>100 %</b><span>générés par IA</span></li></ul>\n<p class="notice-ia">🤖 Toutes les images et vidéos de ce site sont générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Les personnages sont fictifs.</p>`;
 const une = romans.find(r => r.id === S.alaune) || romans[0];
 const uneHtml = une ? `\n<h2>À la une</h2>\n<article class="featured"><a class="media" href="histoires/${e(une.id)}/" data-id="${e(une.id)}" title="Lire l’histoire"><img loading="eager" alt="Couverture de « ${e(une.titre)} »" src="${e(une.couverture)}"><span class="badge">À la une</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Roman-photo · ${une.planches.length} planches</p><h3>${e(une.titre)}</h3><p>${e(une.description)}</p><p class="actions"><a class="cta big" href="histoires/${e(une.id)}/" data-id="${e(une.id)}">Lire l’histoire</a> <a class="cta big ghost" data-fanvue target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a></p></div></article>\n` : "";
 const accueilJsonLd = `<script type="application/ld+json">${json({
@@ -107,7 +107,7 @@ ${entete("../../")}
 <nav class="fil" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../../#romans">Romans-photos</a> › ${e(r.titre)}</nav>
 <h1>${e(r.titre)}</h1>
 <p>${e(r.description)}</p>
-<p class="notice-ia">🤖 Images générées par intelligence artificielle. Personnages fictifs et adultes.</p>
+<p class="notice-ia">🤖 Images générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Personnages fictifs et adultes.</p>
 <p><img class="couv" width="480" alt="Couverture de « ${e(r.titre)} » (image générée par IA)" src="../../${e(r.couverture)}"></p>
 ${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
 <p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a></p>
