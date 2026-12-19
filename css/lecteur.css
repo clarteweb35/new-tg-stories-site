@@ -33,3 +33,11 @@
 /* Renvoi vers Fanvue dans le lecteur */
 #reader a.cta{padding:.5rem .9rem;border-radius:8px}
 #reader .reader-cta{flex:none;text-align:center;margin:0;padding:0 1rem .8rem;color:var(--mut);font-size:.9rem}
+
+/* Habillage du lecteur */
+#reader{background:radial-gradient(800px 500px at 50% -10%,#3a1f5c66,transparent 60%),#0a0810}
+#reader button{border-radius:999px;transition:border-color .2s,background .2s}
+#reader button:hover{border-color:var(--acc2)}
+#reader .nav-btn{border-radius:50%;width:3rem;height:3rem;padding:0;display:grid;place-items:center;backdrop-filter:blur(4px)}
+#reader figure img{border-radius:14px;box-shadow:0 16px 50px #000c}
+#reader a.cta{border-radius:999px}

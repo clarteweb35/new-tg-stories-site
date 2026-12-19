@@ -33,8 +33,8 @@ S.romans.forEach(r => {
   let m = gr.querySelector(`[data-id="${r.id}"]`);
   if (!m) {
     const card = el("article", { className: "card" });
-    m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: "Lire l’aperçu" },
-      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="play">📖</span>`);
+    m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: "Lire l’histoire" },
+      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="play">📖 Lire l’histoire</span>`);
     m.dataset.id = r.id;
     card.append(m, el("div", { className: "body" }, `<h3><a href="histoires/${esc(r.id)}/">${esc(r.titre)}</a></h3><p>${esc(r.description)}</p>`));
     gr.append(card);

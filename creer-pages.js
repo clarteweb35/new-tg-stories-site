@@ -23,7 +23,7 @@ const filmsHtml = S.films.map((f, i) => {
 }).join("\n");
 
 const romansHtml = romans.map(r =>
-  `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’histoire"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="play">📖</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
+  `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’histoire"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="play">📖 Lire l’histoire</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
 ).join("\n");
 
 const accueilJsonLd = `<script type="application/ld+json">${json({
