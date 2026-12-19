@@ -14,7 +14,7 @@ S.films.forEach(f => {
   if (!m) {
     const card = el("article", { className: "card" });
     m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: "Lire la vidéo" },
-      `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="play">▶</span>`);
+      `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">Vidéo générée par IA</span><span class="play">▶</span>`);
     m.dataset.yt = id;
     card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
     gf.append(card);
@@ -34,7 +34,7 @@ S.romans.forEach(r => {
   if (!m) {
     const card = el("article", { className: "card" });
     m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: "Lire l’histoire" },
-      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="play">📖 Lire l’histoire</span>`);
+      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="ia-tag">Généré par IA</span><span class="play">📖 Lire l’histoire</span>`);
     m.dataset.id = r.id;
     card.append(m, el("div", { className: "body" }, `<h3><a href="histoires/${esc(r.id)}/">${esc(r.titre)}</a></h3><p>${esc(r.description)}</p>`));
     gr.append(card);
@@ -42,6 +42,21 @@ S.romans.forEach(r => {
   boutons[r.id] = m;
   m.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, m); });
 });
+
+// « À la une » : mêmes liens, ouvrent aussi le lecteur
+document.querySelectorAll("#alaune [data-id]").forEach(a => {
+  const r = S.romans.find(x => x.id === a.dataset.id);
+  if (r) a.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, a); });
+});
+
+// Compteurs : petite animation de 0 à la valeur (le HTML contient déjà la valeur finale)
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll(".stats b[data-n]").forEach(b => {
+    const fin = +b.dataset.n, t0 = performance.now(), duree = 900;
+    const pas = t => { const k = Math.min((t - t0) / duree, 1); b.textContent = Math.round(fin * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(pas); };
+    b.textContent = "0"; requestAnimationFrame(pas);
+  });
+}
 
 // Adresse d'un roman-photo : #identifiant ou #identifiant/numéro (ex. #makeover-patrick/5)
 function depuisAdresse() {

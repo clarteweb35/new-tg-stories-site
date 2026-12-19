@@ -5,6 +5,9 @@ window.SITE = {
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
   urlSite: "https://www.nyxswap.fr/",
 
+  // Roman-photo mis « à la une » sur l'accueil (identifiant du roman)
+  alaune: "dylan-ne-travaille-pas",
+
   // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires ; seules les scènes de baiser ou d'intimité sont floutées.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
 

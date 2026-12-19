@@ -41,7 +41,7 @@ window.Lecteur = (() => {
     idx = Math.min(Math.max(planche | 0, 0), n - 1);
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(p.alt || p.legende)}">${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
+      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
     track.scrollTo({ left: idx * largeur(), behavior: "auto" }); majCompteur(); lecture(false);
