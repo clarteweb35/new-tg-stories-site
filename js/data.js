@@ -106,6 +106,20 @@ window.SITE = {
       ]
     },
     {
+      id: "elle-est-rentree-plus-tot-v3",
+      titre: "Elle est rentrée plus tôt (V3)",
+      description: "Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 34 planches, version 3, réalisé par IA. Personnages fictifs et adultes.",
+      couverture: "romans/elle-est-rentree-plus-tot-v3/couverture.jpg",
+      // Aperçu seulement : les 34 planches complètes sont sur Fanvue (originaux dans Originaux_site/)
+      planches: [
+        { image: "romans/elle-est-rentree-plus-tot-v3/001.jpg", alt: "Adrien règle le cadrage d’un téléphone posé sur la commode." },
+        { image: "romans/elle-est-rentree-plus-tot-v3/002.jpg", alt: "Adrien retire sa casquette." },
+        { image: "romans/elle-est-rentree-plus-tot-v3/032.jpg", alt: "Une silhouette près de la porte de la chambre (image floutée)." },
+        { image: "romans/elle-est-rentree-plus-tot-v3/033.jpg", alt: "Deux silhouettes sur le bord du lit (image floutée)." },
+        { image: "romans/elle-est-rentree-plus-tot-v3/034.jpg", alt: "Un visage penché vers l’objectif (image floutée)." }
+      ]
+    },
+    {
       id: "la-fiole-interdite-v1",
       titre: "La Fiole interdite (V1)",
       description: "Storyboard en 12 planches, réalisé par IA. Première version, les planches complètes arrivent. Personnages fictifs et adultes.",
