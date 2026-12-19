@@ -1,7 +1,7 @@
 // ===== CONTENU DU SITE : modifie seulement ce fichier =====
 window.SITE = {
   titre: "New TG Stories",
-  accroche: "Films, romans-photos et histoires.",
+  accroche: "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.",
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
   urlSite: "https://www.nyxswap.fr/",
 

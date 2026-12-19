@@ -1,36 +1,46 @@
-// Page d'accueil : titre, films YouTube et couvertures des romans-photos
+// Page d'accueil : les cartes (films, romans-photos) sont déjà dans le HTML, générées par « node creer-pages.js »
+// pour que les moteurs de recherche et les robots d'IA les lisent sans JavaScript.
+// Ce script ne fait que les activer. Si une carte manque (data.js modifié sans relancer le générateur), il la crée.
 const { $, el, esc } = window.Outils, S = window.SITE;
 
-document.title = S.titre;
 $("#titre").textContent = S.titre; $("#accroche").textContent = S.accroche;
 
 // Films : la vidéo YouTube ne se charge qu'au clic (mode sans cookies)
 const gf = $("#films .grid");
 if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, "Les films arrivent bientôt."));
-S.films.forEach((f, i) => {
-  const card = el("article", { className: "card" });
-  const cls = f.vertical ? "media vertical" : "media";
-  // La première vignette est visible tout de suite : on la charge en priorité
-  const charge = i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
-  const m = el("button", { className: cls, type: "button", title: "Lire la vidéo" },
-    `<img ${charge} alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${encodeURIComponent(f.id)}/hqdefault.jpg"><span class="play">▶</span>`);
-  m.onclick = () => m.replaceWith(el("div", { className: cls },
-    `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.id)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(f.titre)}"></iframe>`));
-  card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
-  gf.append(card);
+S.films.forEach(f => {
+  const id = encodeURIComponent(f.id), cls = f.vertical ? "media vertical" : "media";
+  let m = gf.querySelector(`[data-yt="${id}"]`);
+  if (!m) {
+    const card = el("article", { className: "card" });
+    m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: "Lire la vidéo" },
+      `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="play">▶</span>`);
+    m.dataset.yt = id;
+    card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
+    gf.append(card);
+  }
+  m.addEventListener("click", ev => {
+    ev.preventDefault();
+    m.replaceWith(el("div", { className: cls },
+      `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(f.titre)}"></iframe>`));
+  });
 });
 
 // Romans-photos : une couverture qui ouvre le lecteur
 const gr = $("#romans .grid"), boutons = {};
 if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, "Les romans-photos arrivent bientôt."));
 S.romans.forEach(r => {
-  const card = el("article", { className: "card" });
-  const m = el("button", { className: "media portrait", type: "button", title: "Lire" },
-    `<img loading="lazy" alt="${esc(r.titre)}" src="${esc(r.couverture)}"><span class="play">📖</span>`);
+  let m = gr.querySelector(`[data-id="${r.id}"]`);
+  if (!m) {
+    const card = el("article", { className: "card" });
+    m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: "Lire l’aperçu" },
+      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="play">📖</span>`);
+    m.dataset.id = r.id;
+    card.append(m, el("div", { className: "body" }, `<h3><a href="histoires/${esc(r.id)}/">${esc(r.titre)}</a></h3><p>${esc(r.description)}</p>`));
+    gr.append(card);
+  }
   boutons[r.id] = m;
-  m.onclick = () => window.Lecteur.ouvrir(r, m);
-  card.append(m, el("div", { className: "body" }, `<h3>${esc(r.titre)}</h3><p>${esc(r.description)}</p>`));
-  gr.append(card);
+  m.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, m); });
 });
 
 // Adresse d'un roman-photo : #identifiant ou #identifiant/numéro (ex. #makeover-patrick/5)

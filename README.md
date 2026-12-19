@@ -20,3 +20,8 @@ Adresses de partage :
 Le bouton « Partager » du lecteur propose le partage du téléphone, la copie du lien et des liens WhatsApp, Telegram, Facebook, X et e-mail. Aucun script ni traceur tiers n'est chargé.
 
 Mise en ligne : chaque `git push` sur `main` met à jour https://www.nyxswap.fr/
+
+## Référencement (SEO / GEO)
+Après toute modification de `js/data.js`, lancer `node creer-pages.js`. Il régénère le contenu de l'accueil (cartes, titre, JSON-LD),
+les pages `histoires/<id>/`, `robots.txt`, `sitemap.xml` et `llms.txt`. Ne pas modifier à la main ce qui est entre les repères `<!--GEN:...-->` de `index.html`.
+`a-propos.html` (avec sa FAQ et son JSON-LD) se modifie à la main.
