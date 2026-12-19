@@ -41,3 +41,6 @@ function depuisAdresse() {
 }
 addEventListener("hashchange", depuisAdresse);
 depuisAdresse();
+
+// Tous les liens « Fanvue » pointent vers l'adresse définie dans data.js
+document.querySelectorAll("[data-fanvue]").forEach(a => { a.href = S.fanvue; });

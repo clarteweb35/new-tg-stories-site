@@ -5,6 +5,9 @@ window.SITE = {
   // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
   urlSite: "https://clarteweb35.github.io/new-tg-stories-site/",
 
+  // Page Fanvue : toutes les images complètes sont là-bas. Le site ne montre que des aperçus floutés.
+  fanvue: "https://www.fanvue.com/nyxswap.fr",
+
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
     { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },
@@ -131,3 +134,7 @@ function serie(dossier, descriptions) {
     alt
   }));
 }
+
+// Aperçu public : seules les 2 premières planches (nettes) et les 3 dernières (floues) sont publiées.
+// Tout le reste est réservé à Fanvue (les originaux sont conservés hors du dépôt public).
+window.SITE.romans.forEach(r => { r.planches = r.planches.slice(0, 2).concat(r.planches.slice(-3)); });

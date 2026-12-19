@@ -11,14 +11,14 @@
 <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/lecteur.css"></head>
 <body>
 <header><a class="logo" href="#">New TG Stories</a>
-<a class="nav" href="#films">Films</a><a class="nav" href="#romans">Romans-photos</a></header>
-<div class="hero"><h1 id="titre"></h1><p id="accroche"></p></div>
+<a class="nav" href="#films">Films</a><a class="nav" href="#romans">Romans-photos</a><a class="cta" data-fanvue target="_blank" rel="noopener noreferrer">Version complète · Fanvue</a></header>
+<div class="hero"><h1 id="titre"></h1><p id="accroche"></p><p class="hero-cta"><a class="cta big" data-fanvue target="_blank" rel="noopener noreferrer">🔒 Voir les images complètes sur Fanvue</a></p></div>
 <main>
 <section id="films"><h2>Films</h2><div class="grid"></div></section>
-<section id="romans"><h2>Romans-photos</h2><div class="grid"></div></section>
+<section id="romans"><h2>Romans-photos</h2><p class="apercu">Début de chaque histoire en clair, fin floutée : la suite et les images complètes sont réservées à nos abonnés sur <a data-fanvue target="_blank" rel="noopener noreferrer">Fanvue</a>.</p><div class="grid"></div></section>
 </main>
 <div id="reader" role="dialog" aria-modal="true" aria-labelledby="lecteur-titre">
-<div class="bar"><h3 id="lecteur-titre"></h3><span class="btns"><button id="partager" type="button" aria-expanded="false" aria-controls="partage">↗ Partager</button><button id="auto" type="button" aria-pressed="false">▶ Lecture auto</button><button id="fermer" type="button">Fermer ✕</button></span></div>
+<div class="bar"><h3 id="lecteur-titre"></h3><span class="btns"><a id="fanvue-lecteur" class="cta" data-fanvue target="_blank" rel="noopener noreferrer">🔒 Version complète</a><button id="partager" type="button" aria-expanded="false" aria-controls="partage">↗ Partager</button><button id="auto" type="button" aria-pressed="false">▶ Lecture auto</button><button id="fermer" type="button">Fermer ✕</button></span></div>
 <div id="partage" role="group" aria-labelledby="partage-titre" hidden>
 <h4 id="partage-titre">Partager cette histoire</h4>
 <input id="partage-lien" type="text" readonly aria-label="Lien de l’histoire">
@@ -27,7 +27,8 @@
 <p id="partage-etat" aria-live="polite"></p>
 <button id="partage-fermer" type="button">Fermer</button></div>
 <div class="carousel"><button id="prev" class="nav-btn" type="button" aria-label="Planche précédente">‹</button><div class="track" role="region" aria-roledescription="carrousel" aria-label="Planches du roman-photo" tabindex="0"></div><button id="next" class="nav-btn" type="button" aria-label="Planche suivante">›</button></div>
-<div class="counter" id="slideNum" aria-live="polite"></div></div>
-<footer>© New TG Stories · Œuvres de fiction, personnages fictifs et adultes. · <a href="https://www.youtube.com/@newTGstories" target="_blank" rel="noopener noreferrer">Chaîne YouTube</a> · <a href="mentions-legales.html">Mentions légales</a></footer>
+<div class="counter" id="slideNum" aria-live="polite"></div>
+<p class="reader-cta">Aperçu flouté · <a data-fanvue target="_blank" rel="noopener noreferrer">Voir les images complètes sur Fanvue</a></p></div>
+<footer>© New TG Stories · Œuvres de fiction, personnages fictifs et adultes. · <a href="https://www.youtube.com/@newTGstories" target="_blank" rel="noopener noreferrer">Chaîne YouTube</a> · <a data-fanvue target="_blank" rel="noopener noreferrer">Fanvue</a> · <a href="mentions-legales.html">Mentions légales</a></footer>
 <script src="js/outils.js"></script><script src="js/data.js"></script><script src="js/lecteur.js"></script><script src="js/app.js"></script>
 </body></html>

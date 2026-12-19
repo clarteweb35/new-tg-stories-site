@@ -29,3 +29,7 @@
 #partage a:hover,#partage button:hover{border-color:var(--acc)}
 #partage-etat{min-height:1.4em;margin:.6rem 0 .4rem;color:var(--acc);font-size:.9rem}
 #partage a:focus-visible,#partage input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* Renvoi vers Fanvue dans le lecteur */
+#reader a.cta{padding:.5rem .9rem;border-radius:8px}
+#reader .reader-cta{flex:none;text-align:center;margin:0;padding:0 1rem .8rem;color:var(--mut);font-size:.9rem}

@@ -26,3 +26,11 @@ footer{border-top:1px solid var(--line);padding:1.5rem 1.2rem;text-align:center;
 .legal .maj{color:var(--mut);margin-top:2rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* Renvoi vers Fanvue */
+a.cta{background:var(--acc);color:#1a1206;font-weight:600;text-decoration:none;padding:.4rem .9rem;border-radius:999px;white-space:nowrap}
+a.cta:hover{filter:brightness(1.1)}
+a.cta.big{display:inline-block;padding:.7rem 1.4rem;font-size:1.05rem;margin-top:1.2rem}
+.hero .hero-cta{min-height:0}
+.apercu{color:var(--mut);margin:.8rem 0 1rem}
+@media (max-width:560px){header{flex-wrap:wrap;gap:.6rem 1rem}header .cta{order:3}}
