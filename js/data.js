@@ -68,6 +68,18 @@ window.SITE = {
       ])
     },
     {
+      id: "lana-une-nuit-en-club",
+      titre: "Lana, une nuit en club",
+      description: "Première sortie en public pour Lana : un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 12 images. Personnages fictifs et adultes.",
+      couverture: "romans/lana-une-nuit-en-club/couverture.jpg",
+      planches: serie("lana-une-nuit-en-club", [
+        "Un visage propre, une page blanche.", "Un trait d’eye-liner, et déjà quelqu’un d’autre.", "Prête. Presque.",
+        "Dernier coup d’œil avant de partir.", "La file d’attente. Un grand souffle.", "Allez. Un, deux, trois.",
+        "Première fois qu’elle se montre ainsi.", "Personne ne me reconnaît. Ou alors tout le monde.", "Une main sur l’épaule.",
+        "« Tu es superbe. »", "Lana, je te présente Lucas.", "Déjà complices."
+      ])
+    },
+    {
       id: "elle-est-rentree-plus-tot",
       titre: "Elle est rentrée plus tôt",
       description: "Roman-photo en 33 planches, réalisé par IA. Personnages fictifs et adultes.",
