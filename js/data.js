@@ -11,6 +11,11 @@ window.SITE = {
   // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires ; seules les scènes de baiser ou d'intimité sont floutées.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
 
+  // Écran de fin de chaque roman-photo : un bouton n'apparaît que si son adresse est renseignée.
+  // MYM : coller ici l'adresse de la page (ex. "https://mym.fans/..."). Laissé vide, le bouton MYM n'est pas affiché.
+  mym: "",
+  youtube: "https://www.youtube.com/@newTGstories",
+
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
     { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },

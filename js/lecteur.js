@@ -18,22 +18,28 @@ window.Lecteur = (() => {
 
   function precharger() {
     const n = cur.planches.length;
-    [idx - 1, idx + 1].forEach(j => { new Image().src = cur.planches[(j + n) % n].image; });
+    [idx - 1, idx + 1].forEach(j => { if (j >= 0 && j < n) new Image().src = cur.planches[j].image; });
+  }
+  // Écran de fin : renvoi vers Fanvue, MYM et YouTube (un bouton n'apparaît que si son adresse est renseignée dans data.js)
+  function ecranFin() {
+    const S = window.SITE;
+    const liens = [["Fanvue", S.fanvue], ["MYM", S.mym], ["YouTube", S.youtube]].filter(([, u]) => u);
+    return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="Fin de l’histoire"><div class="fin-carte"><h3>Fin</h3><p>La suite se passe ailleurs.</p><div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire l’histoire</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA</p></div></figure>`;
   }
   function majCompteur() {
-    num.textContent = cur ? (idx + 1) + " sur " + cur.planches.length : "";
+    num.textContent = cur ? (idx >= cur.planches.length ? "Fin" : (idx + 1) + " sur " + cur.planches.length) : "";
     if (cur) { precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
     if (!cur) return;
-    const n = cur.planches.length, suivant = (idx + d + n) % n, saut = Math.abs(suivant - idx) > 1;
+    const total = cur.planches.length + 1, suivant = Math.min(Math.max(idx + d, 0), total - 1), saut = Math.abs(suivant - idx) > 1;
     idx = suivant; majCompteur();
     track.scrollTo({ left: idx * largeur(), behavior: saut || reduit ? "auto" : "smooth" });
   }
   function lecture(on) {
     clearInterval(timer); timer = null;
     const b = $("#auto"); b.textContent = on ? "⏸ Pause" : "▶ Lecture auto"; b.setAttribute("aria-pressed", String(on));
-    if (on) timer = setInterval(() => aller(1), 4000);
+    if (on) timer = setInterval(() => { aller(1); if (idx >= cur.planches.length) lecture(false); }, 4000);
   }
   function ouvrir(roman, bouton, planche = 0) {
     cur = roman; declencheur = bouton || null;
@@ -41,7 +47,8 @@ window.Lecteur = (() => {
     idx = Math.min(Math.max(planche | 0, 0), n - 1);
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("");
+      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("") + ecranFin();
+    $("#relire").onclick = () => { lecture(false); aller(-cur.planches.length); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
     track.scrollTo({ left: idx * largeur(), behavior: "auto" }); majCompteur(); lecture(false);
