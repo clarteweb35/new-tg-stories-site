@@ -20,6 +20,7 @@ window.SITE = {
   films: [
     { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },
     { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, description: "Bande-annonce réalisée par IA (format vertical)." },
+    { titre: "Lana, une nuit en club : le prologue", id: "GYtknu5TPlU", vertical: true, description: "Le prologue en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
   ],
 
   // Romans-photos : chaque image est une planche qui défile
@@ -75,10 +76,10 @@ window.SITE = {
     {
       id: "lana-une-nuit-en-club",
       titre: "Lana, une nuit en club",
-      description: "Première sortie en public pour Lana : un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 12 images. Personnages fictifs et adultes.",
+      description: "Première sortie en public pour Lana : un réveil tardif, un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 13 images. Personnages fictifs et adultes.",
       couverture: "romans/lana-une-nuit-en-club/couverture.jpg",
       planches: serie("lana-une-nuit-en-club", [
-        "Un visage propre, une page blanche.", "Un trait d’eye-liner, et déjà quelqu’un d’autre.", "Prête. Presque.",
+        "Réveil. Elle hésite à rester au lit.", "Un visage propre, une page blanche.", "Un trait d’eye-liner, et déjà quelqu’un d’autre.", "Prête. Presque.",
         "Dernier coup d’œil avant de partir.", "La file d’attente. Un grand souffle.", "Allez. Un, deux, trois.",
         "Première fois qu’elle se montre ainsi.", "Personne ne me reconnaît. Ou alors tout le monde.", "Une main sur l’épaule.",
         "« Tu es superbe. »", "Lana, je te présente Lucas.", "Déjà complices."
