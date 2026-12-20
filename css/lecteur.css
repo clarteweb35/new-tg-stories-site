@@ -51,3 +51,14 @@
 #reader .nav-btn{border-radius:50%;width:3rem;height:3rem;padding:0;display:grid;place-items:center;backdrop-filter:blur(4px)}
 #reader figure img{border-radius:14px;box-shadow:0 16px 50px #000c}
 #reader a.cta{border-radius:999px}
+
+/* Plein écran immersif : image sur tout l'écran, seul le bouton « Quitter » reste visible */
+#sortir-plein{display:none}
+#reader.immersif{height:100vh;height:100dvh}
+#reader.immersif #sortir-plein{display:block;position:absolute;z-index:8;top:calc(env(safe-area-inset-top,0px) + .6rem);right:calc(env(safe-area-inset-right,0px) + .6rem);background:#0b0c10cc;backdrop-filter:blur(4px)}
+#reader.immersif .bar,#reader.immersif .counter,#reader.immersif .reader-cta,#reader.immersif .nav-btn,#reader.immersif #partage{display:none}
+#reader.immersif figure{padding:0;position:relative}
+#reader.immersif figure img{max-width:100%;max-height:100%;border-radius:0;box-shadow:none}
+#reader.immersif figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1rem calc(env(safe-area-inset-bottom,0px) + .8rem);background:linear-gradient(transparent,#000d);color:#fff;pointer-events:none}
+#reader.immersif .ia-tag-lecteur{position:absolute;left:calc(env(safe-area-inset-left,0px) + .6rem);top:calc(env(safe-area-inset-top,0px) + .6rem);margin:0}
+#reader.immersif figure.fin{padding:1rem}

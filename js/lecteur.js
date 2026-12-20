@@ -9,24 +9,34 @@ window.Lecteur = (() => {
   const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let cur = null, idx = 0, timer = null, wheelOk = true, declencheur = null;
 
-  // ----- Plein écran (API standard + préfixe Safari ; le bouton reste masqué si le navigateur ne le permet pas) -----
-  const plein = $("#plein");
+  // ----- Plein écran immersif : l'image occupe tout l'écran, seul un bouton « Quitter » reste visible -----
+  // Mode CSS (classe « immersif ») valable partout, y compris sur iPhone ; l'API plein écran du navigateur s'y ajoute quand elle existe.
+  const plein = $("#plein"), sortirPlein = $("#sortir-plein");
   const demanderPlein = reader.requestFullscreen || reader.webkitRequestFullscreen;
   const quitterPlein = document.exitFullscreen || document.webkitExitFullscreen;
   const enPlein = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const immersif = () => reader.classList.contains("immersif");
+  const recaler = () => { if (cur) track.scrollTo({ left: idx * largeur(), behavior: "auto" }); };
+  const ignorer = r => { if (r && r.catch) r.catch(() => {}); };
+  function entrerPlein() {
+    reader.classList.add("immersif"); fermerPartage(false);
+    plein.setAttribute("aria-pressed", "true");
+    if (demanderPlein) ignorer(demanderPlein.call(reader));
+    sortirPlein.focus(); recaler();
+  }
+  function quitterImmersif(rendreFocus = true) {
+    reader.classList.remove("immersif"); plein.setAttribute("aria-pressed", "false");
+    if (enPlein()) ignorer(quitterPlein.call(document));
+    if (rendreFocus) plein.focus();
+    recaler();
+  }
+  const basculerPlein = () => (immersif() ? quitterImmersif() : entrerPlein());
+  // Le navigateur a quitté le plein écran (Échap, geste de retour) : on quitte aussi le mode immersif
   function majPlein() {
-    const on = !!enPlein();
-    plein.textContent = on ? "⛶ Quitter le plein écran" : "⛶ Plein écran";
-    plein.setAttribute("aria-pressed", String(on));
-    if (cur) track.scrollTo({ left: idx * largeur(), behavior: "auto" });
+    if (!enPlein() && immersif()) { reader.classList.remove("immersif"); plein.setAttribute("aria-pressed", "false"); }
+    recaler();
   }
-  function basculerPlein() {
-    if (!demanderPlein) return;
-    const r = enPlein() ? quitterPlein.call(document) : demanderPlein.call(reader);
-    if (r && r.catch) r.catch(() => {});
-  }
-  plein.hidden = !(demanderPlein && quitterPlein);
-  plein.onclick = basculerPlein;
+  plein.onclick = basculerPlein; sortirPlein.onclick = () => quitterImmersif();
   document.addEventListener("fullscreenchange", majPlein);
   document.addEventListener("webkitfullscreenchange", majPlein);
 
@@ -78,7 +88,7 @@ window.Lecteur = (() => {
   }
   function fermer() {
     lecture(false); fermerPartage(false);
-    if (enPlein()) basculerPlein();
+    if (immersif()) quitterImmersif(false);
     reader.classList.remove("open"); document.body.style.overflow = "";
     fond().forEach(e => { e.inert = false; });
     cur = null; history.replaceState(null, "", location.pathname + location.search);
@@ -140,7 +150,7 @@ window.Lecteur = (() => {
   }, { passive: false });
   addEventListener("keydown", e => {
     if (!cur) return;
-    if (e.key === "Escape") { panneau.hidden ? fermer() : fermerPartage(); }
+    if (e.key === "Escape") { immersif() ? quitterImmersif() : panneau.hidden ? fermer() : fermerPartage(); }
     else if (!panneau.hidden) return;
     else if (e.key === "f" || e.key === "F") basculerPlein();
     else if (e.key === "ArrowRight") { lecture(false); aller(1); }
