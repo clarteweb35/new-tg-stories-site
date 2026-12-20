@@ -125,3 +125,18 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .featured .actions a.cta.big{margin-top:0}
 @media (max-width:640px){.featured{grid-template-columns:1fr}.featured .media{aspect-ratio:4/5}.featured .body{padding:1.3rem}}
 .hero p.notice-ia{margin:1.2rem auto 0;min-height:0}
+
+/* Page « Personnages » */
+.persos-page{max-width:980px;margin:0 auto;padding:2rem 1.2rem 4rem}
+.persos-page .intro{color:var(--mut)}
+.persos{display:grid;gap:1.6rem;margin-top:1.6rem}
+.perso{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem;display:grid;gap:1.1rem}
+.perso-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.6rem;align-content:start}
+.perso-photos figure{position:relative;margin:0;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:3/4}
+.perso-photos img{width:100%;height:100%;object-fit:cover;display:block}
+.perso-photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.2rem .6rem .5rem;font-size:.85rem;background:linear-gradient(transparent,#0d0b14e6)}
+.perso-texte h2{margin:0 0 .2rem;border:0;padding:0}
+.perso-texte .role{color:var(--acc);font-weight:600;margin:0 0 .8rem}
+.perso-texte p{margin:.5rem 0}
+.perso-texte .histoires{color:var(--mut);font-size:.92rem;margin-top:1rem}
+@media (min-width:760px){.perso{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);padding:1.4rem}.perso:nth-child(even) .perso-photos{order:2}}

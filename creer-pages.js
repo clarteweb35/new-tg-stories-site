@@ -61,8 +61,8 @@ remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a></header>`;
-const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a> · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
+const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}personnages.html">Personnages</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a></header>`;
+const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a> · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
 for (const r of romans) {
@@ -130,6 +130,7 @@ ecrire("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`)
 const pages = [
   { loc: base, prio: "1.0" },
   ...romans.map(r => ({ loc: base + "histoires/" + r.id + "/", prio: "0.8" })),
+  { loc: base + "personnages.html", prio: "0.6" },
   { loc: base + "a-propos.html", prio: "0.6" },
   { loc: base + "mentions-legales.html", prio: "0.2" }
 ];
@@ -144,6 +145,7 @@ ${NOM} publie des films et des romans-photos de fiction réalisés par intellige
 
 ## Pages
 - [Accueil](${base}): films et romans-photos
+- [Personnages](${base}personnages.html): Dylan (Lana), Théo, Lucas et Chloé, bio et photos
 - [À propos](${base}a-propos.html): qui, quoi, comment, questions fréquentes
 - [Mentions légales](${base}mentions-legales.html)
 
