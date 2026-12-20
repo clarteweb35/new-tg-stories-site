@@ -9,6 +9,27 @@ window.Lecteur = (() => {
   const reduit = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let cur = null, idx = 0, timer = null, wheelOk = true, declencheur = null;
 
+  // ----- Plein écran (API standard + préfixe Safari ; le bouton reste masqué si le navigateur ne le permet pas) -----
+  const plein = $("#plein");
+  const demanderPlein = reader.requestFullscreen || reader.webkitRequestFullscreen;
+  const quitterPlein = document.exitFullscreen || document.webkitExitFullscreen;
+  const enPlein = () => document.fullscreenElement || document.webkitFullscreenElement;
+  function majPlein() {
+    const on = !!enPlein();
+    plein.textContent = on ? "⛶ Quitter le plein écran" : "⛶ Plein écran";
+    plein.setAttribute("aria-pressed", String(on));
+    if (cur) track.scrollTo({ left: idx * largeur(), behavior: "auto" });
+  }
+  function basculerPlein() {
+    if (!demanderPlein) return;
+    const r = enPlein() ? quitterPlein.call(document) : demanderPlein.call(reader);
+    if (r && r.catch) r.catch(() => {});
+  }
+  plein.hidden = !(demanderPlein && quitterPlein);
+  plein.onclick = basculerPlein;
+  document.addEventListener("fullscreenchange", majPlein);
+  document.addEventListener("webkitfullscreenchange", majPlein);
+
   const largeur = () => track.clientWidth || 1;
   const fond = () => document.querySelectorAll("header, main, footer");
   const base = () => window.SITE.urlSite || new URL(".", location.href).href;
@@ -57,6 +78,7 @@ window.Lecteur = (() => {
   }
   function fermer() {
     lecture(false); fermerPartage(false);
+    if (enPlein()) basculerPlein();
     reader.classList.remove("open"); document.body.style.overflow = "";
     fond().forEach(e => { e.inert = false; });
     cur = null; history.replaceState(null, "", location.pathname + location.search);
@@ -120,6 +142,7 @@ window.Lecteur = (() => {
     if (!cur) return;
     if (e.key === "Escape") { panneau.hidden ? fermer() : fermerPartage(); }
     else if (!panneau.hidden) return;
+    else if (e.key === "f" || e.key === "F") basculerPlein();
     else if (e.key === "ArrowRight") { lecture(false); aller(1); }
     else if (e.key === "ArrowLeft") { lecture(false); aller(-1); }
   });
