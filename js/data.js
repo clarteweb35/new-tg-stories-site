@@ -60,17 +60,36 @@ window.SITE = {
     {
       id: "dylan-ne-travaille-pas",
       titre: "Dylan ne travaille pas aujourd’hui",
-      description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 21 images. Personnage fictif et adulte.",
+      description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 27 images, heure par heure. Personnage fictif et adulte.",
       couverture: "romans/dylan-ne-travaille-pas/couverture.jpg",
       planches: serie("dylan-ne-travaille-pas", [
-        "Dylan en T-shirt gris, dans le couloir.", "Même couloir, même regard.", "Les cheveux sont lissés en arrière.",
-        "Un léger sourire apparaît.", "Un trait d’eye-liner souligne les yeux.", "Le maquillage se précise.",
-        "Les lèvres prennent un rouge sombre.", "Une perruque blonde change le visage.", "Un grand sourire face à l’objectif.",
-        "Haut noir court et jupe violette.", "Résille et bottes noires.", "Portrait : le maquillage est terminé.",
-        "Un manteau de fausse fourrure sur les épaules.", "Assise sur une chaise, bottes croisées.", "Dehors, dans la rue, en fin de journée.",
-        "Elle s’approche d’une voiture.", "La nuit tombe sur la rue.", "Selfie de nuit, le 19 décembre à 3 h 42.",
-        "Perruque rousse et trench beige, le 20 décembre à 17 h 04.", "Dans une chambre d’hôtel, le 20 décembre à 20 h 07.",
-        "Perruque brune, la ville derrière la vitre, le 21 décembre à 21 h 14."
+        "Carte titre : Dylan ne travaille pas aujourd’hui.",
+        "Dylan en T-shirt gris, dans le couloir.",
+        "10 h 30 : Même couloir, même regard.",
+        "Même couloir, même regard.",
+        "10 h 45 : Les cheveux sont lissés en arrière.",
+        "Les cheveux sont lissés en arrière.",
+        "11 h 00 : Un léger sourire apparaît.",
+        "Un léger sourire apparaît.",
+        "11 h 20 : Un trait d’eye-liner souligne les yeux.",
+        "Un trait d’eye-liner souligne les yeux.",
+        "11 h 45 : Le maquillage se précise.",
+        "Le maquillage se précise.",
+        "12 h 10 : Les lèvres prennent un rouge sombre.",
+        "Les lèvres prennent un rouge sombre.",
+        "12 h 40 : Une perruque blonde change le visage.",
+        "Une perruque blonde change le visage.",
+        "13 h 15 : Le maquillage est terminé.",
+        "Le maquillage est terminé.",
+        "13 h 30 : Haut noir court et jupe violette.",
+        "Haut noir court et jupe violette.",
+        "13 h 50 : Résille et bottes noires.",
+        "Résille et bottes noires.",
+        "14 h 30 : Un manteau de fausse fourrure sur les épaules.",
+        "Un manteau de fausse fourrure sur les épaules.",
+        "16 h 30 : Dehors, en fin de journée.",
+        "Dehors, en fin de journée.",
+        "Dernière page : plus de contenus sur nyxswap.fr, liens Fanvue et MYM."
       ])
     },
     {
@@ -141,7 +160,6 @@ function serie(dossier, descriptions) {
 // Planches floutées (scènes de baiser ou d'intimité) : numéros des images dont le fichier est flouté.
 // Pour flouter ou dé-flouter une planche : changer ici ET remplacer le fichier .jpg correspondant.
 window.SITE.floutees = {
-  "dylan-ne-travaille-pas": [16, 17, 19, 20, 21],
   "la-fiole-interdite-v2": [22, 23, 24, 25, 26, 27],
   "makeover-patrick": [10, 11, 12],
   "elle-est-rentree-plus-tot-v3": [31, 32, 33, 34]
@@ -153,3 +171,6 @@ window.SITE.romans.forEach(r => {
     if (nums.includes(n)) { const k = p.alt ? "alt" : "legende"; p[k] = (p[k] || "") + " (image floutée)"; p.floutee = true; }
   });
 });
+
+// Dernière planche « page cliquable » : l'image est suivie des boutons Fanvue et MYM (pas d'écran de fin générique).
+window.SITE.romans.forEach(r => { if (r.id === "dylan-ne-travaille-pas") r.planches[r.planches.length - 1].liens = true; });

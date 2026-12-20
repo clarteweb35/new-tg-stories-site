@@ -57,13 +57,19 @@ window.Lecteur = (() => {
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym], ["YouTube", S.youtube]].filter(([, u]) => u);
     return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="La fin est ailleurs"><div class="fin-carte"><h3>La fin est ailleurs</h3><p class="fin-en" lang="en">The ending is elsewhere</p><p>Retrouvez la suite de l’histoire ici :<br><span lang="en">Find the rest of the story here:</span></p><p class="fin-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p><div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire depuis le début · Read again</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA<br><span lang="en">Fictional adult characters · AI-generated images</span></p></div></figure>`;
   }
+  // Dernière planche cliquable : boutons Fanvue et MYM sous l'image
+  function pageLiens() {
+    const S = window.SITE;
+    const liens = [["Fanvue", S.fanvue], ["MYM", S.mym]].filter(([, u]) => u);
+    return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>`;
+  }
   function majCompteur() {
     num.textContent = cur ? (idx >= cur.planches.length ? "La suite" : (idx + 1) + " sur " + cur.planches.length) : "";
     if (cur) { precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
     if (!cur) return;
-    const total = cur.planches.length + 1, suivant = Math.min(Math.max(idx + d, 0), total - 1), saut = Math.abs(suivant - idx) > 1;
+    const total = cur.planches.length + (cur.planches[cur.planches.length - 1].liens ? 0 : 1), suivant = Math.min(Math.max(idx + d, 0), total - 1), saut = Math.abs(suivant - idx) > 1;
     idx = suivant; majCompteur();
     track.scrollTo({ left: idx * largeur(), behavior: saut || reduit ? "auto" : "smooth" });
   }
@@ -78,8 +84,8 @@ window.Lecteur = (() => {
     idx = Math.min(Math.max(planche | 0, 0), n - 1);
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}</figure>`).join("") + ecranFin();
-    $("#relire").onclick = () => { lecture(false); aller(-cur.planches.length); };
+      `<figure${p.liens ? ' class="a-liens"' : ""} role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+    if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(-cur.planches.length); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
     track.scrollTo({ left: idx * largeur(), behavior: "auto" }); majCompteur(); lecture(false);
