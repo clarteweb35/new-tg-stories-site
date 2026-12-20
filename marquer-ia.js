@@ -1,4 +1,4 @@
-// Ajoute à chaque image .jpg du dossier romans/ et personnages/ une métadonnée XMP « généré par IA » (norme IPTC : trainedAlgorithmicMedia),
+// Ajoute à chaque image .jpg du dossier romans/ une métadonnée XMP « généré par IA » (norme IPTC : trainedAlgorithmicMedia),
 // lisible par les moteurs de recherche, les réseaux sociaux et les outils de détection.
 // Usage : node marquer-ia.js   (sans danger : on peut le relancer, à refaire après tout ajout d'image)
 const fs = require("fs"), path = require("path");
@@ -21,12 +21,11 @@ function marquer(buf) {
   return Buffer.concat(sortie);
 }
 let n = 0;
-function parcourir(d) {
+(function parcourir(d) {
   for (const f of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, f.name);
     if (f.isDirectory()) parcourir(p);
     else if (/\.jpe?g$/i.test(f.name)) { const r = marquer(fs.readFileSync(p)); if (r) { fs.writeFileSync(p, r); n++; } }
   }
-}
-["romans", "personnages"].forEach(d => { if (fs.existsSync(path.join(__dirname, d))) parcourir(path.join(__dirname, d)); });
+})(path.join(__dirname, "romans"));
 console.log(n + " images marquées « généré par IA » (XMP / IPTC).");

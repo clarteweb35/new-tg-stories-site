@@ -6,7 +6,6 @@ New TG Stories publie des films et des romans-photos de fiction réalisés par i
 
 ## Pages
 - [Accueil](https://www.nyxswap.fr/): films et romans-photos
-- [Personnages](https://www.nyxswap.fr/personnages.html): Dylan (Lana), Théo, Lucas et Chloé, bio et photos
 - [À propos](https://www.nyxswap.fr/a-propos.html): qui, quoi, comment, questions fréquentes
 - [Mentions légales](https://www.nyxswap.fr/mentions-legales.html)
 
