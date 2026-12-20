@@ -12,8 +12,8 @@ window.SITE = {
   fanvue: "https://www.fanvue.com/nyxswap.fr",
 
   // Écran de fin de chaque roman-photo : un bouton n'apparaît que si son adresse est renseignée.
-  // MYM : coller ici l'adresse de la page (ex. "https://mym.fans/..."). Laissé vide, le bouton MYM n'est pas affiché.
-  mym: "",
+  // MYM : page de la créatrice (le bouton MYM n’apparaît que si cette adresse est renseignée).
+  mym: "https://mym.fans/Nyxswap",
   youtube: "https://www.youtube.com/@newTGstories",
 
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
