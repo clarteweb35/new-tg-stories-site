@@ -69,3 +69,4 @@ depuisAdresse();
 
 // Tous les liens « Fanvue » pointent vers l'adresse définie dans data.js
 document.querySelectorAll("[data-fanvue]").forEach(a => { a.href = S.fanvue; });
+document.querySelectorAll("[data-mym]").forEach(a => { if (S.mym) a.href = S.mym; else a.hidden = true; });

@@ -29,7 +29,7 @@ const romansHtml = romans.map(r =>
 const nbPlanches = romans.reduce((n, r) => n + r.planches.length, 0);
 const statsHtml = `<ul class="stats" aria-label="Le site en chiffres"><li><b data-n="${romans.length}">${romans.length}</b><span>romans-photos</span></li><li><b data-n="${nbPlanches}">${nbPlanches}</b><span>planches</span></li><li><b data-n="${S.films.length}">${S.films.length}</b><span>films</span></li><li><b>100 %</b><span>fiction</span></li></ul>\n<p class="notice-ia">🤖 Toutes les images et vidéos de ce site sont générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Les personnages sont fictifs.</p>`;
 const une = romans.find(r => r.id === S.alaune) || romans[0];
-const uneHtml = une ? `\n<h2>À la une</h2>\n<article class="featured"><a class="media" href="histoires/${e(une.id)}/" data-id="${e(une.id)}" title="Lire l’histoire"><img loading="eager" alt="Couverture de « ${e(une.titre)} »" src="${e(une.couverture)}"><span class="badge">À la une</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Roman-photo · ${une.planches.length} planches</p><h3>${e(une.titre)}</h3><p>${e(une.description)}</p><p class="actions"><a class="cta big" href="histoires/${e(une.id)}/" data-id="${e(une.id)}">Lire l’histoire</a> <a class="cta big ghost" data-fanvue target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a></p></div></article>\n` : "";
+const uneHtml = une ? `\n<h2>À la une</h2>\n<article class="featured"><a class="media" href="histoires/${e(une.id)}/" data-id="${e(une.id)}" title="Lire l’histoire"><img loading="eager" alt="Couverture de « ${e(une.titre)} »" src="${e(une.couverture)}"><span class="badge">À la une</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Roman-photo · ${une.planches.length} planches</p><h3>${e(une.titre)}</h3><p>${e(une.description)}</p><p class="actions"><a class="cta big" href="histoires/${e(une.id)}/" data-id="${e(une.id)}">Lire l’histoire</a> <a class="cta big ghost" data-fanvue target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a> <a class="cta big ghost" data-mym target="_blank" rel="noopener noreferrer">MYM</a></p></div></article>\n` : "";
 const accueilJsonLd = `<script type="application/ld+json">${json({
   "@context": "https://schema.org",
   "@graph": [
@@ -61,8 +61,8 @@ remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a></header>`;
-const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a> · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
+const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
 for (const r of romans) {
@@ -110,7 +110,7 @@ ${entete("../../")}
 <p class="notice-ia">🤖 Images générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Personnages fictifs et adultes.</p>
 <p><img class="couv" width="480" alt="Couverture de « ${e(r.titre)} » (image générée par IA)" src="../../${e(r.couverture)}"></p>
 ${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
-<p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a></p>
+<p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a>${S.mym ? ` <a class="cta big" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</p>
 <h2>À propos de cette histoire</h2>
 <p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier ; seules les scènes de baiser ou d’intimité sont floutées. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
 ${autres ? `<h2>Autres histoires</h2>\n<ul>${autres}</ul>` : ""}
@@ -138,7 +138,7 @@ ecrire("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
 
 ecrire("llms.txt", `# ${NOM}
 
-> ${DESC_SITE} Toutes les histoires sont lisibles en entier ; seules les scènes de baiser ou d'intimité sont floutées. Plus de contenus sur Fanvue (${fanvue}).
+> ${DESC_SITE} Toutes les histoires sont lisibles en entier ; seules les scènes de baiser ou d'intimité sont floutées. Plus de contenus sur Fanvue (${fanvue})${S.mym ? " et sur MYM (" + S.mym + ")" : ""}.
 
 ${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site publie chaque histoire en entier (seules les scènes de baiser ou d'intimité sont floutées) ; des contenus supplémentaires sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
 
@@ -155,7 +155,8 @@ ${S.films.map(f => `- [${f.titre}](https://www.youtube.com/watch?v=${f.id}): ${f
 
 ## Liens
 - [Chaîne YouTube](https://www.youtube.com/@newTGstories)
-- [Plus de contenus sur Fanvue](${fanvue})
+- [Plus de contenus sur Fanvue](${fanvue})${S.mym ? `
+- [Plus de contenus sur MYM](${S.mym})` : ""}
 `);
 
 console.log(`${n} pages d'histoire, accueil mis à jour, robots.txt, sitemap.xml et llms.txt créés.`);
