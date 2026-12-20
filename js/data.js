@@ -29,7 +29,7 @@ window.SITE = {
     {
       id: "la-fiole-interdite-v2",
       titre: "La Fiole interdite (V2)",
-      description: "Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 30 images.",
+      description: "Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 27 images.",
       couverture: "romans/la-fiole-interdite-v2/couverture.jpg",
       planches: serie("la-fiole-interdite-v2", [
         "Élias marche vers la maison abandonnée.", "Il observe les fenêtres.", "Il hésite devant la porte.",
@@ -38,10 +38,10 @@ window.SITE = {
         "Une fiole repose entre les livres.", "Le liquide violet tourbillonne.", "Élias examine la fiole.",
         "Il hésite à boire.", "Il avale une gorgée.", "Des rubans violets entourent son torse.",
         "Sa silhouette change.", "Il touche sa joue.", "Sa barbe disparaît.",
-        "Ses boucles atteignent ses épaules.", "Le jean raccourcit.", "Le jean devient un short.",
+        "Ses boucles atteignent ses épaules.", "Le jean devient un short.",
         "Les manches se défont.", "Le haut devient un débardeur court.", "Élia lève les yeux.",
         "Une lueur traverse son visage.", "Élia rouvre les yeux.", "Elle franchit le seuil.",
-        "Elle court sur le sentier.", "Elle sourit.", "Trois chemins traversent la vallée devant elle."
+        "Elle court sur le sentier."
       ])
     },
     {
@@ -142,7 +142,7 @@ function serie(dossier, descriptions) {
 // Pour flouter ou dé-flouter une planche : changer ici ET remplacer le fichier .jpg correspondant.
 window.SITE.floutees = {
   "dylan-ne-travaille-pas": [16, 17, 19, 20, 21],
-  "la-fiole-interdite-v2": [24, 25, 26, 27, 28, 29, 30],
+  "la-fiole-interdite-v2": [22, 23, 24, 25, 26, 27],
   "makeover-patrick": [10, 11, 12],
   "elle-est-rentree-plus-tot-v3": [31, 32, 33, 34]
 };
