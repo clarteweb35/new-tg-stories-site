@@ -356,6 +356,20 @@ window.SITE = {
       ])
     },
     {
+      id: "lana-premier-jour-au-bureau",
+      titre: "Lana, premier jour au bureau",
+      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo en cours de publication (17 premières images). Personnages fictifs et adultes.",
+      couverture: "romans/lana-premier-jour-au-bureau/couverture.jpg",
+      planches: serie("lana-premier-jour-au-bureau", [
+        "Le réveil, en pyjama, les cheveux en bataille.", "Un visage propre, une page blanche.", "Un trait d’eye-liner, et déjà quelqu’un d’autre.",
+        "Le rouge.", "La perruque : elle apparaît.", "Les hanches : un nouveau galbe.",
+        "La tenue du premier jour, posée sur le lit.", "Le chemisier, bouton après bouton.", "Les bottes.",
+        "La veste.", "Prête.", "Un selfie rapide : « Ça va bien se passer. »",
+        "Devant l’immeuble, un grand souffle.", "À l’accueil, un badge au nom de Dylan JONES.", "Dans l’ascenseur, étage 4.",
+        "Elle entre dans l’open space.", "M. Vidal présente Lana à Camille."
+      ])
+    },
+    {
       id: "elle-est-rentree-plus-tot-v3",
       titre: "Elle est rentrée plus tôt (V3)",
       description: "Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 35 planches, version 3, réalisé par IA. Personnages fictifs et adultes.",
