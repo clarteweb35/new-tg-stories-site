@@ -61,7 +61,8 @@ window.Lecteur = (() => {
   function pageLiens() {
     const S = window.SITE;
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym]].filter(([, u]) => u);
-    return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>`;
+    const yt = S.youtube ? `<p class="plan-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>` : "";
+    return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${yt}`;
   }
   function majCompteur() {
     num.textContent = cur ? (idx >= cur.planches.length ? "La suite" : (idx + 1) + " sur " + cur.planches.length) : "";

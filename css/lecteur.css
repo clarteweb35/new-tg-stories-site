@@ -38,7 +38,9 @@
 #reader .fin-carte .fin-en{margin-top:-.6rem;font-size:1.05rem;font-style:italic}
 #reader .fin-liens{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
 #reader figure .plan-liens{display:flex;gap:.7rem;justify-content:center;margin-top:.6rem}
-#reader figure.a-liens img{max-height:calc(100% - 7.8rem)}
+#reader figure.a-liens img{max-height:calc(100% - 11rem)}
+#reader .plan-yt{margin:.5rem 0 0;font-size:.85rem;text-align:center;color:var(--mut)}
+#reader .plan-yt a{color:var(--acc,#c9a6ff);text-decoration:underline}
 #reader .fin-relire{margin-top:.4rem}
 #reader .fin-yt a{color:var(--acc,#c9a6ff);text-decoration:underline}
 #reader .fin-ia{font-size:.8rem}
