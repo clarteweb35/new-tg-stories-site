@@ -128,3 +128,70 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 
 /* En-tête mobile : les boutons Fanvue et MYM se partagent la 2e ligne */
 @media (max-width:560px){header .cta{flex:1 1 40%;text-align:center}}
+
+/* Page « Personnages » : petites fiches discrètes */
+.persos-page{max-width:900px;margin:0 auto;padding:2rem 1.2rem 4rem}
+.persos-page .intro{color:var(--mut);font-size:.95rem}
+.perso-grille{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
+.perso-mini{display:flex;flex-direction:column;gap:.45rem;color:inherit;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.5rem;transition:border-color .2s,transform .2s}
+.perso-mini:hover,.perso-mini:focus-visible{border-color:#e86aa066;transform:translateY(-3px)}
+.perso-mini .vignette{position:relative;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:#000}
+.perso-mini img{width:100%;height:100%;object-fit:cover;display:block}
+.perso-mini .ia-tag{top:.35rem;right:.35rem;font-size:.6rem;padding:.1rem .4rem}
+.perso-mini .nom{font-weight:700;font-size:.98rem}
+.perso-mini .nom small{font-weight:400;color:var(--mut)}
+.perso-mini .acc{color:var(--mut);font-size:.8rem;line-height:1.3}
+.perso-page{max-width:820px;margin:0 auto;padding:1.6rem 1.2rem 4rem}
+.perso-page .alias{color:var(--acc);font-weight:600;margin:-.4rem 0 .4rem}
+.perso-page .acc{color:var(--mut)}
+.perso-haut{display:grid;gap:1.2rem;margin:1rem 0 1.4rem}
+.perso-photos{display:flex;gap:.6rem;flex-wrap:wrap;align-content:flex-start}
+.perso-photos figure{position:relative;margin:0;width:150px;border-radius:10px;overflow:hidden;background:#000;aspect-ratio:3/4}
+.perso-photos img{width:100%;height:100%;object-fit:cover;display:block}
+.perso-photos .ia-tag{top:.35rem;right:.35rem;font-size:.6rem;padding:.1rem .4rem}
+.perso-photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:1rem .5rem .35rem;font-size:.75rem;background:linear-gradient(transparent,#0d0b14e6)}
+.fiche{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:.6rem 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.92rem}
+.fiche dt{color:var(--mut)}.fiche dd{margin:0}
+.liens-perso{list-style:none;padding:0;margin:.6rem 0;display:grid;gap:.6rem}
+.liens-perso a{display:flex;gap:.8rem;align-items:center;color:inherit;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem}
+.liens-perso a:hover{border-color:#e86aa066}
+.liens-perso img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.liens-perso b{display:block}.liens-perso span{color:var(--mut);font-size:.88rem}
+@media (min-width:720px){.perso-haut{grid-template-columns:auto 1fr;align-items:start}.perso-photos figure{width:170px}}
+
+/* Fiches : proches du personnage */
+.autres{list-style:none;margin:.6rem 0;padding:0;display:grid;gap:.7rem}
+.autre{display:grid;grid-template-columns:72px 1fr;gap:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem}
+.autre .avatar{position:relative;width:72px;height:96px;border-radius:8px;overflow:hidden;background:#000}
+.autre .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.autre .avatar .ia-tag{top:.25rem;right:.25rem;font-size:.55rem;padding:.08rem .35rem}
+.autre .sans-photo{width:100%;height:100%;display:grid;place-items:center;background:#ffffff0d;border:1px dashed #ffffff33;border-radius:8px;font-size:1.8rem;color:var(--mut)}
+.autre .txt{display:flex;flex-direction:column;gap:.2rem;font-size:.9rem}
+.autre b small{font-weight:400;color:var(--mut)}
+.autre em{color:var(--acc);font-style:normal;font-weight:600}
+.autre .liens{color:var(--mut);font-size:.82rem}
+@media (min-width:720px){.perso-haut{grid-template-columns:370px minmax(0,1fr)}.perso-photos figure{width:calc(50% - .3rem)}}
+
+/* Sélecteur de langue FR | EN */
+.langs{display:inline-flex;gap:.1rem;font-size:.8rem;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.langs a{padding:.2rem .6rem;color:var(--mut);text-decoration:none}
+.langs a[aria-current]{background:var(--grad);color:#14100d;font-weight:700}
+
+/* Pièce d’identité fictive */
+.doc{position:relative;margin:.6rem 0;max-width:560px}
+.doc img{width:100%;height:auto;border-radius:10px;display:block;border:1px solid var(--line)}
+.doc .ia-tag{top:.5rem;right:.5rem}
+.doc figcaption{color:var(--mut);font-size:.85rem;margin-top:.4rem}
+.car-aide{color:var(--mut);font-size:.9rem;margin:-.2rem 0 .7rem}
+.carrousel{position:relative}
+.car-piste{list-style:none;margin:0;padding:0 0 .6rem;display:flex;gap:.7rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.car-piste li{flex:0 0 min(46%,190px);scroll-snap-align:start;position:relative}
+.car-piste a{display:block;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);color:inherit;text-decoration:none}
+.car-piste img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.car-piste .ia-tag{top:.4rem;right:.4rem;font-size:.62rem;padding:.1rem .45rem}
+.car-leg{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .55rem .45rem;font-size:.75rem;line-height:1.2;background:linear-gradient(transparent,#000c);color:#fff}
+.car-piste a:hover,.car-piste a:focus-visible{border-color:#e86aa0}
+.car-btn{position:absolute;top:calc(50% - 1.5rem);width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid #ffffff40;background:#000b;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;padding:0 0 .2rem}
+.car-prec{left:-.5rem}.car-suiv{right:-.5rem}
+@media (hover:hover) and (pointer:fine){.car-btn{display:flex}}
+@media (min-width:720px){.car-piste li{flex-basis:190px}}

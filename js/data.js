@@ -24,6 +24,256 @@ window.SITE = {
     { titre: "Dylan ne travaille pas aujourd’hui", id: "5HFBBmYPg8Y", vertical: true, description: "Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
   ],
 
+  // Personnages : la grille de personnages.html et une fiche par personnage principal (personnage/<id>/) sont générées par creer-pages.js.
+  // « autres » : les proches du personnage, présentés dans sa fiche (photo facultative : sans photo, une pastille avec l'initiale s'affiche).
+  // « histoires » : ids de romans-photos. Âges, bios et liens : à relire.
+  personnages: [
+    {
+      id: "andrea", nom: "Andréa", alias: "Adrien", age: "28 ans",
+      accroche: "Adrien, seul à la maison, devient Andréa.",
+      vignette: "personnages/andrea-visage.jpg",
+      photos: [
+        { src: "personnages/adrien.jpg", alt: "Portrait d’Adrien, cheveux bruns, fine barbichette, T-shirt noir", legende: "Adrien" },
+        { src: "personnages/andrea-visage.jpg", alt: "Portrait d’Andréa, perruque blonde mi-longue, maquillage appuyé, chemisier écru", legende: "Andréa" },
+        { src: "personnages/andrea-trois-quarts.jpg", alt: "Andréa de trois quarts, perruque blonde, boucles d’oreilles argentées", legende: "Andréa, de trois quarts" },
+        { src: "personnages/andrea-en-pied.jpg", alt: "Andréa en pied, chemisier écru, jupe bleu ardoise, ballerines noires", legende: "Andréa, en pied" }
+      ],
+      infos: [
+        ["Âge", "28 ans"], ["Prénom d’usage", "Andréa"],
+        ["Origine", "Lyon"],
+        ["Vit à", "Paris, dans un appartement lumineux avec sa compagne Julie"],
+        ["Métier", "Graphiste freelance, en télétravail"],
+        ["Situation", "En couple avec Julie"],
+        ["Cheveux", "Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)"],
+        ["Yeux", "Bruns"],
+        ["Silhouette", "Fine et élancée"],
+        ["Style d’Andréa", "Chemisier écru, jupe bleu ardoise, ballerines noires, boucles d’oreilles en boules argentées, bracelet fin"]
+      ],
+      bio: [
+        { titre: "Origines.", texte: "Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher." },
+        { titre: "Parcours et installation.", texte: "Monté à Paris après des études de design graphique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé." },
+        { titre: "Ce qu’il fait.", texte: "Graphiste freelance : identités visuelles, affiches et mises en page pour de petites associations. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide." },
+        { titre: "Double facette.", texte: "Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
+        { titre: "Routine et QG.", texte: "Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout." },
+        { titre: "Petits travers.", texte: "Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait." },
+        { titre: "Vie à deux.", texte: "Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance." }
+      ],
+      histoires: ["elle-est-rentree-plus-tot-v3"],
+      carrousel: [
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/001.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/003.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/006.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/007.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/009.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/010.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/013.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/014.jpg" },
+        { roman: "elle-est-rentree-plus-tot-v3", image: "romans/elle-est-rentree-plus-tot-v3/024.jpg" }
+      ],
+      autres: [
+        { nom: "Julie", age: "29 ans", role: "Sa compagne", photo: "personnages/julie.jpg", alt: "Portrait de Julie, cheveux châtains ondulés, pull vert sauge",
+          texte: "Cheffe de projet dans une agence de communication, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler.",
+          liens: "Compagne d’Adrien. Rentre avec son collègue Malik." },
+        { nom: "Malik", age: "31 ans", role: "Collègue de Julie", photo: "personnages/malik.jpg", alt: "Portrait de Malik, barbe soignée, chemise bleu marine",
+          texte: "Directeur artistique dans la même agence que Julie, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance.",
+          liens: "Collègue de Julie, qui l’invite à la maison. Il rencontre Andréa le jour même." }
+      ]
+    },
+    {
+      id: "patrick", nom: "Patrick", age: "54 ans",
+      accroche: "Artisan le jour, bordeaux le week-end.",
+      vignette: "personnages/patrick-veste.jpg",
+      photos: [
+        { src: "personnages/patrick-naturel.jpg", alt: "Portrait de Patrick, cheveux gris ondulés, T-shirt gris, couloir lumineux", legende: "Patrick" },
+        { src: "personnages/patrick-boucles.jpg", alt: "Patrick, cheveux bouclés, maquillé, T-shirt gris", legende: "Les boucles" },
+        { src: "personnages/patrick-veste.jpg", alt: "Patrick en veste noire sur chemise noire, couloir lumineux", legende: "En veste noire" }
+      ],
+      infos: [
+        ["Âge", "54 ans"], ["Origine", "Nantes"],
+        ["Vit à", "Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage"],
+        ["Métier", "Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel"],
+        ["Famille", "Marié à Christine depuis vingt ans, deux adolescents"],
+        ["Cheveux", "Bouclés, un peu clairsemés ; barbe de trois jours"],
+        ["Style", "T-shirt gris délavé le jour ; robe bordeaux ajustée, collants opaques, bottes hautes en cuir et bijoux dorés le soir"],
+        ["Goûts", "Playlists rock et synth-pop des années 80, brocantes du dimanche"]
+      ],
+      bio: [
+        { titre: "Origines.", texte: "Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique." },
+        { titre: "Parcours et installation.", texte: "Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères." },
+        { titre: "Ce qu’il fait.", texte: "Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis." },
+        { titre: "Double facette.", texte: "Au quotidien, T-shirt gris délavé, barbe de trois jours, cheveux bouclés un peu clairsemés et pragmatisme calme. Le soir ou le week-end, il assume un registre beaucoup plus affirmé : robe bordeaux ajustée, collants opaques, bottes hautes en cuir, bijoux dorés et rouge à lèvres, pour des soirées privées, des cabarets ou des shootings où il retrouve un autre rapport à l’espace et au regard." },
+        { titre: "Routine et QG.", texte: "Café serré tôt le matin, brocantes du dimanche, apéros tardifs chez des amis et longues playlists rock ou synth-pop des années 80." },
+        { titre: "Petits travers.", texte: "Garde des vis et des chutes de câble « au cas où » dans trois boîtes différentes, hésite toujours avant de jeter un pot de peinture entamé et passe un temps fou à régler la hauteur de ses cadres." },
+        { titre: "Vie de famille.", texte: "Marié depuis vingt ans avec Christine, qu’il a rencontrée à l’époque où il travaillait encore sur les chantiers industriels. Ils ont deux adolescents." },
+        { titre: "Organisation du quotidien.", texte: "La maison tourne autour des emplois du temps du lycée, des entraînements de sport et des repas du soir. Patrick gère les devis, les petits chantiers de rénovation et les imprévus logistiques de la famille sans faire de vagues." },
+        { titre: "L’équilibre avec sa double facette.", texte: "Christine est dans la confidence depuis des années et respecte totalement ce jardin secret. Pour les ados, Patrick reste surtout le père en T-shirt gris un peu fatigué qui bricole, râle sur la vaisselle dans l’évier et fait des blagues plates. Il réserve ses sorties en robe bordeaux et bottes en cuir aux week-ends où les enfants sont chez leurs grands-parents ou en soirée chez des amis, afin de garder une séparation claire entre sa vie de père et son espace personnel." },
+        { titre: "Ambiance à la maison.", texte: "Pragmatique et bienveillante. Il écoute ses playlists des années 80 dans le salon pendant que les ados lèvent les yeux au ciel avec leurs casques sur les oreilles, et il trouve toujours une excuse technique pour vérifier le niveau de l’étagère du couloir juste à côté du tableau de la plage." }
+      ],
+      histoires: ["makeover-patrick"],
+      carrousel: [
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/001.jpg" },
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/005.jpg" },
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/006.jpg" },
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/007.jpg" },
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/008.jpg" },
+        { roman: "makeover-patrick", image: "romans/makeover-patrick/009.jpg" }
+      ],
+      autres: [
+        { nom: "Christine", age: "", role: "La femme de Patrick", photo: "personnages/christine.jpg", alt: "Christine, portrait",
+          texte: "Mariée à Patrick depuis vingt ans, rencontrée à l’époque où il travaillait sur les chantiers industriels. Dans la confidence depuis des années, elle respecte totalement son jardin secret.",
+          liens: "Épouse de Patrick, mère de leurs deux adolescents." }
+      ]
+    },
+    {
+      id: "dylan", nom: "Dylan Jones", alias: "Lana", age: "26 ans",
+      accroche: "Monteur vidéo le jour, Lana quand la nuit tombe.",
+      vignette: "personnages/lana-blonde.jpg",
+      photos: [
+        { src: "personnages/dylan-naturel.jpg", alt: "Portrait de Dylan, au naturel, en T-shirt gris", legende: "Dylan, au naturel" },
+        { src: "personnages/lana-blonde.jpg", alt: "Portrait de Lana, perruque blond platine, maquillage violet, créoles", legende: "Lana, perruque blond platine" }
+      ],
+      infos: [
+        ["Âge", "26 ans (né le 14 mars 2000)"], ["Nom d’usage", "Dylan JONES (ou Lana)"],
+        ["Origine", "Portland, Oregon"],
+        ["Vit à", "Paris, dans un petit studio à Belleville (depuis trois semaines)"],
+        ["Métier", "Monteur vidéo indépendant, designer de génériques"],
+        ["Famille", "Père technicien son, mère professeure d’arts plastiques, frère Théo"],
+        ["Cheveux", "Mi-longs, bruns, souvent en bataille (perruque blond platine le soir)"],
+        ["Yeux", "Marron-noisette"],
+        ["Signes distinctifs", "En soirée : maquillage assumé, créoles, rouge sombre, faux ongles noirs"]
+      ],
+      bio: [
+        { titre: "Origines.", texte: "Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques." },
+        { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par une mission freelance, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville." },
+        { titre: "Ce qu’il fait.", texte: "Monteur vidéo indépendant et designer de génériques pour de petits studios américains, des documentaires et des projets musicaux. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours sans commande, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien." },
+        { titre: "Double facette.", texte: "En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre." },
+        { titre: "Routine et QG.", texte: "Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme." }
+      ],
+      histoires: ["dylan-ne-travaille-pas", "lana-une-nuit-en-club"],
+      carrousel: [
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/002.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/010.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/016.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/018.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/020.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/022.jpg" },
+        { roman: "dylan-ne-travaille-pas", image: "romans/dylan-ne-travaille-pas/026.jpg" },
+        { roman: "lana-une-nuit-en-club", image: "romans/lana-une-nuit-en-club/003.jpg" },
+        { roman: "lana-une-nuit-en-club", image: "romans/lana-une-nuit-en-club/004.jpg" },
+        { roman: "lana-une-nuit-en-club", image: "romans/lana-une-nuit-en-club/006.jpg" },
+        { roman: "lana-une-nuit-en-club", image: "romans/lana-une-nuit-en-club/008.jpg" }
+      ],
+      documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
+      autres: [
+        { nom: "Théo", age: "29 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
+          texte: "Responsable de salle dans un restaurant du 11e, installé à Paris depuis trois ans. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir.",
+          liens: "Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé." },
+        { nom: "Lucas", age: "33 ans", role: "L’ami de Théo", photo: "personnages/lucas.jpg", alt: "Portrait de Lucas, barbe courte soignée, blazer anthracite sur chemise blanche",
+          texte: "Architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo.",
+          liens: "Ami de Théo. Rencontre Dylan (Lana) au club." },
+        { nom: "Chloé", age: "26 ans", role: "La rencontre de Théo", photo: "personnages/chloe.jpg", alt: "Chloé, longue chevelure blonde ondulée, robe rouge cerise",
+          texte: "Assistante de production dans une agence de mode : elle jongle entre shootings, essayages et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe.",
+          liens: "Croisée au club avec Théo. Amie de la fin de soirée de Dylan." }
+      ]
+    }
+  ],
+
+  // Version anglaise des personnages (pages /en/). Même clés que « personnages » : traduire les textes, pas les identifiants.
+  personnagesEn: {
+    andrea: {
+      accroche: "Alone at home, Adrien becomes Andréa.", age: "28 years old",
+      photos: [
+        { alt: "Portrait of Adrien, dark hair, thin goatee, black T-shirt", legende: "Adrien" },
+        { alt: "Portrait of Andréa, shoulder-length blond wig, bold makeup, cream blouse", legende: "Andréa" },
+        { alt: "Andréa in three-quarter view, blond wig, silver ball earrings", legende: "Andréa, three-quarter view" },
+        { alt: "Andréa full length, cream blouse, slate-blue skirt, black ballet flats", legende: "Andréa, full length" }
+      ],
+      infos: [
+        ["Age", "28"], ["Name used", "Andréa"], ["Origin", "Lyon"],
+        ["Lives in", "Paris, in a bright apartment with his partner Julie"],
+        ["Job", "Freelance graphic designer, working from home"],
+        ["Relationship", "With Julie"],
+        ["Hair", "Dark brown, short at the sides, longer and wavy on top (shoulder-length wavy blond wig for Andréa)"],
+        ["Eyes", "Brown"], ["Build", "Slim and slender"],
+        ["Andréa’s style", "Cream blouse, slate-blue skirt, black ballet flats, silver ball earrings, thin bracelet"]
+      ],
+      bio: [
+        { titre: "Origins.", texte: "Lyon, between a railway-worker father and a seamstress mother: she taught him to recognise a fabric by touch." },
+        { titre: "Background and home.", texte: "He moved to Paris after studying graphic design and has lived for two years with his partner Julie in a bright apartment. The bedroom, with its light parquet floor, big window and mirror in the corner, doubles as an improvised film set." },
+        { titre: "What he does.", texte: "Freelance graphic designer: visual identities, posters and layouts for small associations. He works from home, which sometimes leaves him whole afternoons of silence in an empty house." },
+        { titre: "Two sides.", texte: "Adrien is the black T-shirt, the grey joggers, the cap worn backwards, the slim build, the thin moustache and the little goatee. Andréa is the clean-shaven face, the shoulder-length wavy blond wig, the bold makeup, the cream blouse, the slate-blue skirt, the black ballet flats, the silver ball earrings and the thin bracelet. He films himself to see himself from the outside, before one day showing himself to others." },
+        { titre: "Routine and HQ.", texte: "Saturday market, thrift shops, a long coffee in front of the screen and calm playlists while he works. His HQ: the bedroom dresser, from which his phone sees everything." },
+        { titre: "Little quirks.", texte: "Folds his clothes into perfect squares, always puts the same cap back in the same place, and redoes every take until the framing is perfect." },
+        { titre: "Life together.", texte: "Julie is his partner. She knows nothing about Andréa until the afternoon she comes home earlier than planned, with her colleague Malik. The discovery is awkward, then the conversation opens up with curiosity and kindness." }
+      ],
+      autres: [
+        { role: "His partner", texte: "Project manager at a communications agency, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk.", liens: "Adrien’s partner. Comes home with her colleague Malik." },
+        { role: "Julie’s colleague", texte: "Art director at the same agency as Julie, with a passion for photography. He comes along that day and takes the situation with kindness.", liens: "Julie’s colleague, whom she invites over. He meets Andréa the same day." }
+      ]
+    },
+    patrick: {
+      accroche: "Craftsman by day, burgundy at the weekend.", age: "54 years old",
+      photos: [
+        { alt: "Portrait of Patrick, wavy grey hair, grey T-shirt, bright hallway", legende: "Patrick" },
+        { alt: "Patrick with curly hair, made up, grey T-shirt", legende: "The curls" },
+        { alt: "Patrick in a black jacket over a black shirt, bright hallway", legende: "In a black jacket" }
+      ],
+      infos: [
+        ["Age", "54"], ["Origin", "Nantes"],
+        ["Lives in", "A bright through-apartment, at the end of a hallway hung with a beach painting"],
+        ["Job", "Jack-of-all-trades craftsman (light renovation, fitting-out), occasional stage manager"],
+        ["Family", "Married to Christine for twenty years, two teenagers"],
+        ["Hair", "Curly and a little thin; three-day stubble"],
+        ["Style", "Faded grey T-shirt by day; fitted burgundy dress, opaque tights, high leather boots and gold jewellery in the evening"],
+        ["Tastes", "80s rock and synth-pop playlists, Sunday flea markets"]
+      ],
+      bio: [
+        { titre: "Origins.", texte: "Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast." },
+        { titre: "Background and home.", texte: "A former industrial maintenance technician who retrained in light renovation and fitting-out. He now lives in a bright through-apartment, at the end of a hallway where a beach painting reminds him of his bearings." },
+        { titre: "What he does.", texte: "Jack-of-all-trades craftsman and occasional stage manager for film shoots, exhibitions and private receptions. During the week he handles quotes, small building jobs and no-fuss repairs." },
+        { titre: "Two sides.", texte: "Day to day: faded grey T-shirt, three-day stubble, curly, slightly thinning hair and calm pragmatism. In the evening or at the weekend he takes on a much bolder look: fitted burgundy dress, opaque tights, high leather boots, gold jewellery and lipstick, for private parties, cabarets or photo shoots where he finds a different relationship to space and to being looked at." },
+        { titre: "Routine and HQ.", texte: "Strong coffee early in the morning, Sunday flea markets, late drinks at friends’ places and long 80s rock or synth-pop playlists." },
+        { titre: "Little quirks.", texte: "Keeps screws and offcuts of cable “just in case” in three different boxes, always hesitates before throwing away a half-used tin of paint, and spends ages adjusting the height of his picture frames." },
+        { titre: "Family life.", texte: "Married for twenty years to Christine, whom he met back when he still worked on industrial sites. They have two teenagers." },
+        { titre: "Running the day.", texte: "The house revolves around school timetables, sports practice and evening meals. Patrick deals with the quotes, the small renovation jobs and the family’s logistical surprises without making waves." },
+        { titre: "Balancing his two sides.", texte: "Christine has been in on it for years and fully respects this secret garden. To the kids, Patrick is mostly the slightly tired dad in a grey T-shirt who tinkers, grumbles about the dishes in the sink and tells flat jokes. He keeps his outings in the burgundy dress and leather boots for weekends when the kids are at their grandparents’ or out with friends, to keep a clear line between his life as a father and his personal space." },
+        { titre: "Atmosphere at home.", texte: "Practical and kind. He plays his 80s playlists in the living room while the teenagers roll their eyes behind their headphones, and he always finds a technical excuse to check the level of the hallway shelf right next to the beach painting." }
+      ],
+      autres: [
+        { role: "Patrick’s wife", texte: "Married to Patrick for twenty years; they met when he still worked on industrial sites. She has been in on his secret for years and fully respects it.", liens: "Patrick’s wife, mother of their two teenagers." }
+      ]
+    },
+    dylan: {
+      accroche: "Video editor by day, Lana when night falls.", age: "26 years old",
+      documents: [{ alt: "Fictional American ID card for Dylan Jones, number and barcode masked, “AI-generated” watermark", legende: "Fictional ID card for Dylan Jones. An imaginary, invalid, AI-generated document; number and barcode masked." }],
+      photos: [
+        { alt: "Portrait of Dylan, natural look, grey T-shirt", legende: "Dylan, natural look" },
+        { alt: "Portrait of Lana, platinum blond wig, purple eye makeup, hoop earrings", legende: "Lana, platinum blond wig" }
+      ],
+      infos: [
+        ["Age", "26 (born 14 March 2000)"], ["Name used", "Dylan JONES (or Lana)"], ["Origin", "Portland, Oregon"],
+        ["Lives in", "Paris, in a small studio in Belleville (for three weeks)"],
+        ["Job", "Freelance video editor and title-sequence designer"],
+        ["Family", "Father a sound technician, mother an art teacher, brother Théo"],
+        ["Hair", "Shoulder-length, brown, usually messy (platinum blond wig at night)"],
+        ["Eyes", "Hazel-brown"],
+        ["Distinguishing features", "In the evening: bold makeup, hoop earrings, dark red lips, black false nails"]
+      ],
+      bio: [
+        { titre: "Origins.", texte: "Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother." },
+        { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by a freelance assignment, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville." },
+        { titre: "What he does.", texte: "Freelance video editor and title-sequence designer for small American studios, documentaries and music projects. He left the United States because he wanted to change his life. On days without orders, he does photo retouching, experimental sound design and location scouting in eastern Paris." },
+        { titre: "Two sides.", texte: "By day he lives in a faded grey T-shirt, messy hair, cold coffee on the desk and the dark circles of the end of an edit. In the evening or at the weekend he gladly switches to a far more polished look: bold makeup, platinum blond wig, hoops and dark red lips, for alternative drag and clubbing nights, performances or shoots with friends in Pigalle and République. Now and then he also sells himself." },
+        { titre: "Routine and HQ.", texte: "Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down." }
+      ],
+      autres: [
+        { role: "His brother", texte: "Floor manager at a restaurant in the 11th arrondissement, in Paris for three years. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him.", liens: "Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé." },
+        { role: "Théo’s friend", texte: "Freelance interior architect: his days go between building sites, quotes and client meetings, his evenings among friends. He meets Dylan one night at a club, introduced by Théo.", liens: "Théo’s friend. Meets Dylan (Lana) at the club." },
+        { role: "Théo’s date", texte: "Production assistant at a fashion agency, juggling photo shoots, fittings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie.", liens: "Met at the club with Théo. A friend of Dylan’s end of the night." }
+      ]
+    }
+  },
+
   // Romans-photos : chaque image est une planche qui défile
   // Mets tes images dans le dossier romans/nom-du-roman/
   romans: [
