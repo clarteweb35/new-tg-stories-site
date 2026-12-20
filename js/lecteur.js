@@ -24,10 +24,10 @@ window.Lecteur = (() => {
   function ecranFin() {
     const S = window.SITE;
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym], ["YouTube", S.youtube]].filter(([, u]) => u);
-    return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="Fin de l’histoire"><div class="fin-carte"><h3>Fin</h3><p>La suite se passe ailleurs.</p><div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire l’histoire</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA</p></div></figure>`;
+    return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="La fin est ailleurs"><div class="fin-carte"><h3>La fin est ailleurs</h3><p class="fin-en" lang="en">The ending is elsewhere</p><p>Retrouvez la suite de l’histoire ici :<br><span lang="en">Find the rest of the story here:</span></p><div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire depuis le début · Read again</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA<br><span lang="en">Fictional adult characters · AI-generated images</span></p></div></figure>`;
   }
   function majCompteur() {
-    num.textContent = cur ? (idx >= cur.planches.length ? "Fin" : (idx + 1) + " sur " + cur.planches.length) : "";
+    num.textContent = cur ? (idx >= cur.planches.length ? "La suite" : (idx + 1) + " sur " + cur.planches.length) : "";
     if (cur) { precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
