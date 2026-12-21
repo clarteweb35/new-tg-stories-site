@@ -2112,6 +2112,14 @@ window.SITE.arbre = {
   en.autres.push({ role: roleEn, texte: texteEn, liens: lienEn });
 });
 
+// Et Marcel sur la fiche de Bruno
+(() => {
+  const p = window.SITE.personnages.find(x => x.id === "bruno"), en = window.SITE.personnagesEn.bruno;
+  p.autres = p.autres || []; en.autres = en.autres || [];
+  p.autres.push({ nom: "Marcel", age: "39 ans en 1925", role: "Son arrière-grand-père", photo: "personnages/marcel.jpg", alt: "Portrait de Marcel", texte: "Soldat de 1914, puis artiste de cabaret à Paris sous le nom de Madeleine.", liens: "Père de Louis, le grand-père de Bruno.", fiche: "marcel" });
+  en.autres.push({ age: "39 in 1925", role: "His great-grandfather", texte: "A soldier in 1914, then a cabaret artist in Paris under the name Madeleine.", liens: "Father of Louis, Bruno’s grandfather." });
+})();
+
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
 window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom); if (f) a.fiche = f.id; }));
 
