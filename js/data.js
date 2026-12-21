@@ -358,7 +358,7 @@ window.SITE = {
     {
       id: "lana-premier-jour-au-bureau",
       titre: "Lana, premier jour au bureau",
-      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, en cours de publication. Personnages fictifs et adultes.",
+      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure : un aperçu de la journée et de son dénouement. Personnages fictifs et adultes.",
       couverture: "romans/lana-premier-jour-au-bureau/couverture.jpg",
       planches: serie("lana-premier-jour-au-bureau", [
         "Carte titre : Lana, premier jour au bureau.",
@@ -396,7 +396,12 @@ window.SITE = {
         "Elle entre dans l’open space.",
         "9 h 15 : « Camille, voici Lana. »",
         "M. Vidal présente Lana à Camille.",
-        "La suite bientôt : plus sur nyxswap.fr, Fanvue et MYM."
+        "La suite n’est pas disponible ici : plus sur nyxswap.fr, Fanvue et MYM.",
+        "18 h 10 : Demain aussi.",
+        "Elle quitte le bureau.",
+        "19 h 30 : La perruque sur les genoux. Le sourire reste.",
+        "De retour au studio, sans la perruque.",
+        "Dernière page : plus sur nyxswap.fr, liens Fanvue et MYM."
       ])
     },
     {
