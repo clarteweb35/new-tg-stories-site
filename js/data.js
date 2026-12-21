@@ -2060,6 +2060,17 @@ window.SITE.personnagesEn["marcel-3"] = {
   bio: [{ titre: "Taking over.", texte: "In the 1970s he gradually took over the business his father had founded." }]
 };
 
+// Portraits de Marcel II et de Marcel III
+[
+  ["marcel-2", "Marcel II", "Marcel Le Goff (II), cheveux bruns bouclés, chemise rayée aux manches retroussées, gilet brun et foulard gris", "Marcel Le Goff (II), curly brown hair, striped shirt with rolled-up sleeves, brown waistcoat and grey neckerchief"],
+  ["marcel-3", "Marcel III", "Marcel Le Goff (III), moustache grise, casquette, long manteau sombre et canne", "Marcel Le Goff (III), grey moustache, flat cap, long dark coat and walking stick"]
+].forEach(([id, legende, alt, altEn]) => {
+  const p = window.SITE.personnages.find(x => x.id === id);
+  p.vignette = "personnages/" + id + ".jpg";
+  p.photos = [{ src: p.vignette, alt, legende }];
+  window.SITE.personnagesEn[id].photos = [{ alt: altEn, legende }];
+});
+
 // Bruno en 1972
 window.SITE.personnages.find(x => x.id === "bruno").photos.push({ src: "personnages/bruno-1972.jpg", alt: "Bruno en 1972, veste en velours côtelé et pantalon évasé", legende: "Bruno, 1972" });
 (window.SITE.personnagesEn.bruno.photos ||= []).push({ alt: "Bruno in 1972, corduroy jacket and flared trousers", legende: "Bruno, 1972" });
@@ -2071,8 +2082,8 @@ window.SITE.arbre = {
     {"id":"camille","nom":"Camille","x":380,"y":860,"photo":"personnages/camille.jpg","cadre":[15,10,70],"fiche":"camille"},
     {"id":"vidal","nom":"M. Vidal","x":540,"y":860,"photo":"personnages/vidal.jpg","cadre":[15,10,70],"fiche":"vidal"},
     {"id":"marcel","nom":"Marcel I","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
-    {"id":"marcel-2","nom":"Marcel II","x":560,"y":60,"fiche":"marcel-2"},
-    {"id":"marcel-3","nom":"Marcel III","x":730,"y":60,"fiche":"marcel-3"},
+    {"id":"marcel-2","nom":"Marcel II","photo":"personnages/marcel-2.jpg","cadre":[34,3,34],"x":560,"y":60,"fiche":"marcel-2"},
+    {"id":"marcel-3","nom":"Marcel III","photo":"personnages/marcel-3.jpg","cadre":[31,3,34],"x":730,"y":60,"fiche":"marcel-3"},
     {"id":"patrick","nom":"Patrick","x":80,"y":220,"photo":"personnages/patrick-veste.jpg","cadre":[22,8,56],"fiche":"patrick"},
     {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"christiane"},
     {"id":"bruno","nom":"Bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28],"fiche":"bruno"},
@@ -2144,8 +2155,8 @@ window.SITE.arbre = {
   const p = window.SITE.personnages.find(x => x.id === "bruno"), en = window.SITE.personnagesEn.bruno;
   p.autres = p.autres || []; en.autres = en.autres || [];
   p.autres.push({ nom: "Marcel Le Goff (I)", age: "39 ans en 1925", role: "Son arrière-grand-père", photo: "personnages/marcel.jpg", alt: "Portrait de Marcel", texte: "Soldat de 1914, puis artiste de cabaret à Paris sous le nom de Madeleine.", liens: "Père de Marcel II, le grand-père de Bruno.", fiche: "marcel" });
-  p.autres.push({ nom: "Marcel Le Goff (II)", age: "", role: "Son grand-père", photo: "", alt: "", texte: "Il a fondé la fortune familiale dans le transport à Nantes.", liens: "Fils de Marcel I, père de Marcel III.", fiche: "marcel-2" });
-  p.autres.push({ nom: "Marcel Le Goff (III)", age: "", role: "Son père", photo: "", alt: "", texte: "Il reprend les affaires familiales dans les années 1970.", liens: "Fils de Marcel II, père de Bruno.", fiche: "marcel-3" });
+  p.autres.push({ nom: "Marcel Le Goff (II)", age: "", role: "Son grand-père", photo: "personnages/marcel-2.jpg", alt: "Portrait de Marcel II", texte: "Il a fondé la fortune familiale dans le transport à Nantes.", liens: "Fils de Marcel I, père de Marcel III.", fiche: "marcel-2" });
+  p.autres.push({ nom: "Marcel Le Goff (III)", age: "", role: "Son père", photo: "personnages/marcel-3.jpg", alt: "Portrait de Marcel III", texte: "Il reprend les affaires familiales dans les années 1970.", liens: "Fils de Marcel II, père de Bruno.", fiche: "marcel-3" });
   en.autres.push({ age: "39 in 1925", role: "His great-grandfather", texte: "A soldier in 1914, then a cabaret artist in Paris under the name Madeleine.", liens: "Father of Marcel II, Bruno’s grandfather." });
   en.autres.push({ role: "His grandfather", texte: "He built the family fortune in transport in Nantes.", liens: "Son of Marcel I, father of Marcel III." });
   en.autres.push({ role: "His father", texte: "He took over the family business in the 1970s.", liens: "Son of Marcel II, father of Bruno." });
