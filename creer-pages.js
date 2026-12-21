@@ -206,6 +206,23 @@ ${pied(l, pre, "personnages.html")}
     ecrire((en ? "en/" : "") + "betisier.html", html);
   }
 
+  // Maillage interne : dans la bio et la fiche d'un personnage, la première mention d'un autre
+  // personnage renvoie vers sa fiche. Les noms les plus longs passent d'abord (« Marcel III » avant « Marcel »).
+  const NOMS = {
+    "Adrien": "andrea", "Andréa": "andrea", "Andrea": "andrea", "Patrick": "patrick", "Dylan": "dylan", "Lana": "dylan",
+    "Laurence": "laurence", "Noé": "noe", "Jade": "noe", "Sofiane": "sofiane", "Gabriel": "gabriel",
+    "Marcel III": "marcel-3", "Marcel II": "marcel-2", "Marcel I": "marcel", "Marcel": "marcel", "Madeleine": "marcel",
+    "Bruno": "bruno", "Julie": "julie", "Malik": "malik", "Christiane": "christiane", "Chloé": "chloe", "Théo": "theo",
+    "Lucas": "lucas", "Jeanne": "jeanne", "Camille": "camille", "M. Vidal": "vidal", "Mr Vidal": "vidal", "Élias": "elias", "Élia": "elias"
+  };
+  const reNoms = new RegExp("(?<![\\p{L}-])(" + Object.keys(NOMS).sort((a, b) => b.length - a.length).map(x => x.replace(/\./g, "\\.")).join("|") + ")(?![\\p{L}-])", "gu");
+  const mailler = (texte, moi, vus) => e(texte).replace(reNoms, nom => {
+    const id = NOMS[nom];
+    if (id === moi || vus.has(id) || !persos.some(p => p.id === id)) return nom;
+    vus.add(id);
+    return `<a href="../${id}/">${nom}</a>`;
+  });
+
   for (const l of ["fr", "en"]) {
     const T = TXT[l], autreL = l === "fr" ? "en" : "fr";
     const dossier = l === "en" ? path.join(__dirname, "en") : __dirname;
@@ -254,7 +271,7 @@ ${p.photos.length ? `<div class="perso-photos">
 ${p.photos.map(f => `<figure><img loading="lazy" width="360" height="480" alt="${e(f.alt)}" src="${preF}${e(f.src)}"><span class="ia-tag">${T.tag}</span><figcaption>${e(f.legende)}</figcaption></figure>`).join("\n")}
 </div>` : ""}
 <div class="perso-bio">
-${p.bio.map(t => typeof t === "string" ? `<p>${e(t)}</p>` : `<p><strong>${e(t.titre)}</strong> ${e(t.texte)}</p>`).join("\n")}
+${(vus => p.bio.map(t => typeof t === "string" ? `<p>${mailler(t, p.id, vus)}</p>` : `<p><strong>${e(t.titre)}</strong> ${mailler(t.texte, p.id, vus)}</p>`).join("\n"))(new Set())}
 </div>
 </div>
 ${(p.carrousel || []).length ? `<h2>${T.car}</h2>
@@ -263,7 +280,7 @@ ${(p.carrousel || []).length ? `<h2>${T.car}</h2>
 ${p.galerie ? `<h2>${e(l === "fr" ? p.galerie.titre : p.galerie.titreEn)}</h2>
 <div class="carrousel selfies" data-prec="${e(T.prec)}" data-suiv="${e(T.suiv)}"><ul class="car-piste">${p.galerie.photos.map(f => `<li><figure><img loading="lazy" width="270" height="360" alt="${e(f[l])}" src="${preF}${e(f.src)}"><span class="ia-tag">${T.tag}</span><figcaption class="car-leg">${e(f[l])}</figcaption></figure></li>`).join("")}</ul></div>` : ""}
 <h2>${T.fiche}</h2>
-<dl class="fiche">${p.infos.map(([k, v]) => `<dt>${e(k)}</dt><dd>${e(v)}</dd>`).join("")}</dl>
+<dl class="fiche">${(vus => p.infos.map(([k, v]) => `<dt>${e(k)}</dt><dd>${mailler(v, p.id, vus)}</dd>`).join(""))(new Set())}</dl>
 ${(p.documents || []).length ? `<h2>${T.doc}</h2>
 ${p.documents.map(x => `<figure class="doc"><img loading="lazy" width="900" height="568" alt="${e(x.alt)}" src="${preF}${e(x.src)}"><span class="ia-tag">${T.tag}</span><figcaption>${e(x.legende)}</figcaption></figure>`).join("")}` : ""}
 ${(p.autres || []).length ? `<h2>${e(T.autour(p.nom))}</h2>
