@@ -260,6 +260,8 @@ ${p.bio.map(t => typeof t === "string" ? `<p>${e(t)}</p>` : `<p><strong>${e(t.ti
 ${(p.carrousel || []).length ? `<h2>${T.car}</h2>
 <p class="car-aide">${T.carAide}</p>
 <div class="carrousel" data-prec="${e(T.prec)}" data-suiv="${e(T.suiv)}"><ul class="car-piste">${p.carrousel.map(c => { const r = romans.find(x => x.id === c.roman); return r ? `<li><a href="${preF}histoires/${e(r.id)}/"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}><img loading="lazy" width="270" height="360" alt="${e(p.nom + " — " + r.titre)}" src="${preF}${e(c.image)}"><span class="ia-tag">${T.tag}</span><span class="car-leg"><b>${e(r.titre)}</b><i>${T.lireH}</i></span></a></li>` : ""; }).join("")}</ul></div>` : ""}
+${p.galerie ? `<h2>${e(l === "fr" ? p.galerie.titre : p.galerie.titreEn)}</h2>
+<div class="carrousel selfies" data-prec="${e(T.prec)}" data-suiv="${e(T.suiv)}"><ul class="car-piste">${p.galerie.photos.map(f => `<li><figure><img loading="lazy" width="270" height="360" alt="${e(f[l])}" src="${preF}${e(f.src)}"><span class="ia-tag">${T.tag}</span><figcaption class="car-leg">${e(f[l])}</figcaption></figure></li>`).join("")}</ul></div>` : ""}
 <h2>${T.fiche}</h2>
 <dl class="fiche">${p.infos.map(([k, v]) => `<dt>${e(k)}</dt><dd>${e(v)}</dd>`).join("")}</dl>
 ${(p.documents || []).length ? `<h2>${T.doc}</h2>

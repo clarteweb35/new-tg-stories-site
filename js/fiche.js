@@ -7,7 +7,7 @@
     : { fermer: "Fermer", prec: "Photo précédente", suiv: "Photo suivante", grand: "Agrandir la photo", vue: "Photo en grand", fiche: "Voir la fiche →", choisir: "Cliquez sur une personne pour voir ses relations.", arbre: "Arbre des relations" };
 
   // ----- Photos en grand -----
-  const images = [...document.querySelectorAll(".perso-photos img, .autres .avatar img, .doc img")];
+  const images = [...document.querySelectorAll(".perso-photos img, .autres .avatar img, .doc img, .selfies img")];
   if (images.length) {
     const boite = document.createElement("dialog");
     boite.className = "grand";
