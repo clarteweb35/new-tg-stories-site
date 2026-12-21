@@ -358,15 +358,45 @@ window.SITE = {
     {
       id: "lana-premier-jour-au-bureau",
       titre: "Lana, premier jour au bureau",
-      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo en cours de publication (17 premières images). Personnages fictifs et adultes.",
+      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, en cours de publication. Personnages fictifs et adultes.",
       couverture: "romans/lana-premier-jour-au-bureau/couverture.jpg",
       planches: serie("lana-premier-jour-au-bureau", [
-        "Le réveil, en pyjama, les cheveux en bataille.", "Un visage propre, une page blanche.", "Un trait d’eye-liner, et déjà quelqu’un d’autre.",
-        "Le rouge.", "La perruque : elle apparaît.", "Les hanches : un nouveau galbe.",
-        "La tenue du premier jour, posée sur le lit.", "Le chemisier, bouton après bouton.", "Les bottes.",
-        "La veste.", "Prête.", "Un selfie rapide : « Ça va bien se passer. »",
-        "Devant l’immeuble, un grand souffle.", "À l’accueil, un badge au nom de Dylan JONES.", "Dans l’ascenseur, étage 4.",
-        "Elle entre dans l’open space.", "M. Vidal présente Lana à Camille."
+        "Carte titre : Lana, premier jour au bureau.",
+        "6 h 50 : Il fallait se rendre à l’évidence : Dylan ne pouvait plus faire marche arrière.",
+        "Le réveil, en pyjama, les cheveux en bataille.",
+        "7 h 00 : Une page blanche.",
+        "Le fond de teint, devant le miroir.",
+        "7 h 10 : Un trait, et déjà quelqu’un d’autre.",
+        "Le trait d’eye-liner.",
+        "7 h 20 : Le rouge. La touche qui change tout.",
+        "Le rouge à lèvres.",
+        "7 h 25 : Lana est prête à affronter un nouveau monde.",
+        "La perruque.",
+        "7 h 30 : Les fausses hanches, pour être en confiance.",
+        "Les fausses hanches, en tenue de sport devant le miroir.",
+        "7 h 35 : Tout est prêt. Sauf elle.",
+        "La tenue du premier jour, posée sur le lit.",
+        "7 h 40 : Les boutons, un à un.",
+        "Le chemisier, bouton après bouton.",
+        "7 h 45 : Les bottes. Elle prend de la hauteur.",
+        "Les bottes.",
+        "7 h 50 : La veste. Presque.",
+        "La veste.",
+        "7 h 55 : Cette fois, elle y va.",
+        "En tenue complète, le sac à l’épaule.",
+        "8 h 10 : « Ça va bien se passer. »",
+        "Un selfie rapide avant de partir.",
+        "8 h 40 : Un grand souffle.",
+        "Devant l’immeuble.",
+        "8 h 55 : Lana doit encore assumer un peu d’être un garçon.",
+        "À l’accueil, un badge au nom de Dylan JONES.",
+        "9 h 00 : Quatre étages pour faire demi-tour.",
+        "Dans l’ascenseur.",
+        "9 h 05 : Personne ne lève les yeux.",
+        "Elle entre dans l’open space.",
+        "9 h 15 : « Camille, voici Lana. »",
+        "M. Vidal présente Lana à Camille.",
+        "La suite bientôt : plus sur nyxswap.fr, Fanvue et MYM."
       ])
     },
     {
@@ -438,4 +468,4 @@ window.SITE.romans.forEach(r => {
 });
 
 // Dernière planche « page cliquable » : l'image est suivie des boutons Fanvue et MYM (pas d'écran de fin générique).
-window.SITE.romans.forEach(r => { if (r.id === "dylan-ne-travaille-pas") r.planches[r.planches.length - 1].liens = true; });
+window.SITE.romans.forEach(r => { if (r.id === "dylan-ne-travaille-pas" || r.id === "lana-premier-jour-au-bureau") r.planches[r.planches.length - 1].liens = true; });
