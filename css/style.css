@@ -239,3 +239,11 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 @media (prefers-reduced-motion:reduce){.arbre .actif .lien.anime{animation:none}}
 .autre .txt b a{color:var(--acc)}
 .perso-mini .vignette .sans-photo{display:grid;place-items:center;width:100%;aspect-ratio:3/4;font-size:3rem;background:#1d1730;border-radius:8px}
+
+.betisier{list-style:none;margin:1.2rem 0;padding:0;display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.betisier li{background:#14131d;border:1px solid var(--line);border-radius:14px;padding:.7rem}
+.betisier figure{margin:0;position:relative}
+.betisier img{display:block;width:100%;height:auto;border-radius:10px}
+.betisier .ia-tag{top:.5rem;right:.5rem}
+.betisier h2{font-size:1.05rem;margin:.7rem 0 .4rem}
+.betisier p{font-size:.9rem;margin:.3rem 0;color:var(--mut)}

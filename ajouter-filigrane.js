@@ -17,6 +17,7 @@ const toutes = [];
   }
 })(path.join(__dirname, "romans"));
 (function parcourir(d) { if (fs.existsSync(d)) for (const x of fs.readdirSync(d)) if (/\.jpe?g$/i.test(x)) toutes.push("personnages/" + x); })(path.join(__dirname, "personnages"));
+(function parcourir(d) { if (fs.existsSync(d)) for (const x of fs.readdirSync(d)) if (/\.jpe?g$/i.test(x)) toutes.push("betisier/" + x); })(path.join(__dirname, "betisier"));
 let n = 0;
 for (const f of toutes) {
   if (faits.has(f)) continue;

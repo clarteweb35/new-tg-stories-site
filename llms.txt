@@ -7,6 +7,7 @@ New TG Stories publie des films et des romans-photos de fiction réalisés par i
 ## Pages
 - [Accueil](https://www.nyxswap.fr/): films et romans-photos
 - [Personnages](https://www.nyxswap.fr/personnages.html): Andréa (Adrien), Patrick et Dylan (Lana) et leurs proches, bio et photos (version anglaise : https://www.nyxswap.fr/en/personnages.html)
+- [Bêtisier](https://www.nyxswap.fr/betisier.html): les ratés de l’IA pendant la création des histoires
 - [À propos](https://www.nyxswap.fr/a-propos.html): qui, quoi, comment, questions fréquentes
 - [Mentions légales](https://www.nyxswap.fr/mentions-legales.html)
 

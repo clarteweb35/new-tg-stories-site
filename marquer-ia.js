@@ -28,5 +28,5 @@ function parcourir(d) {
     else if (/\.jpe?g$/i.test(f.name)) { const r = marquer(fs.readFileSync(p)); if (r) { fs.writeFileSync(p, r); n++; } }
   }
 }
-["romans", "personnages"].forEach(d => { if (fs.existsSync(path.join(__dirname, d))) parcourir(path.join(__dirname, d)); });
+["romans", "personnages", "betisier"].forEach(d => { if (fs.existsSync(path.join(__dirname, d))) parcourir(path.join(__dirname, d)); });
 console.log(n + " images marquées « généré par IA » (XMP / IPTC).");
