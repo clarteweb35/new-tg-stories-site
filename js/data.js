@@ -396,7 +396,7 @@ window.SITE = {
         "Elle entre dans l’open space.",
         "9 h 15 : « Camille, voici Lana. »",
         "M. Vidal présente Lana à Camille.",
-        "La suite n’est pas disponible ici : plus sur nyxswap.fr, Fanvue et MYM.",
+        "La suite n’est pas disponible ici : plus sur nyxswap.fr, sur Fanvue et MYM.",
         "18 h 10 : Demain aussi.",
         "Elle quitte le bureau.",
         "19 h 30 : La perruque sur les genoux. Le sourire reste.",
