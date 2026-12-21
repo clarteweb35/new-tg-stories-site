@@ -247,7 +247,7 @@ window.SITE = {
     },
     {
       "id": "noe",
-      "nom": "Noé",
+      "nom": "Noé Le Goff",
       "alias": "Jade",
       "age": "24 ans",
       "accroche": "Informaticien réservé, Noé découvre Jade.",
@@ -653,7 +653,7 @@ window.SITE = {
     },
     {
       "id": "chloe",
-      "nom": "Chloé",
+      "nom": "Chloé Le Goff",
       "age": "26 ans",
       "accroche": "Secrétaire le jour, fille de Bruno.",
       "vignette": "personnages/chloe-portrait.jpg",
@@ -2213,7 +2213,7 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
 });
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
-window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom); if (f) a.fiche = f.id; }));
+window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom || x.nom === a.nom + " Le Goff"); if (f) a.fiche = f.id; }));
 
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
