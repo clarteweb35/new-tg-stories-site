@@ -2160,6 +2160,7 @@ window.SITE.arbre = {
     {"a":"dylan","b":"julie","cfr":"collègues","cen":"colleagues","fr":"Dylan et Julie travaillent dans la même entreprise.","en":"Dylan and Julie work at the same company."},
     {"a":"julie","b":"andrea","cfr":"en couple","cen":"couple","fr":"Julie et Andréa sont en couple.","en":"Julie and Andréa are a couple."},
     {"a":"camille","b":"julie","cfr":"ex-colocataires","cen":"former flatmates","fr":"Camille et Julie ont été colocataires à Portland.","en":"Camille and Julie were flatmates in Portland."},
+    {"a":"julie","b":"sofiane","cfr":"ex","cen":"exes","fr":"Sofiane est un ex de Julie.","en":"Sofiane is Julie’s ex."},
     {"a":"julie","b":"malik","cfr":"collègues","cen":"colleagues","fr":"Malik est le collègue de Julie.","en":"Malik is Julie’s colleague."},
     {"a":"andrea","b":"malik","cfr":"découverte","cen":"discovery","fr":"Malik découvre Andréa, avec Julie.","en":"Malik discovers Andréa, along with Julie."},
     {"a":"gabriel","b":"sofiane","cfr":"mentor","cen":"mentor","fr":"Gabriel est le mentor de Sofiane.","en":"Gabriel is Sofiane’s mentor."},
@@ -2235,6 +2236,22 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
     { role: "Her former flatmate", texte: "They shared a flat in Portland.", liens: "Now colleagues in Paris." });
   autour("julie", "camille", "Camille", { role: "Son ancienne colocataire", texte: "Elles ont partagé un appartement à Portland.", liens: "Aujourd’hui collègues à Paris." },
     { role: "Her former flatmate", texte: "They shared a flat in Portland.", liens: "Now colleagues in Paris." });
+})();
+
+// Sofiane est un ex de Julie
+(() => {
+  const fiche = id => [window.SITE.personnages.find(x => x.id === id), window.SITE.personnagesEn[id]];
+  const autour = (id, autreId, nom, fr, anglais) => {
+    const [p, en] = fiche(id), a = fiche(autreId)[0];
+    p.autres = p.autres || []; en.autres = en.autres || [];
+    while (en.autres.length < p.autres.length) en.autres.push({});
+    p.autres.push(Object.assign({ nom, age: a.age, photo: a.vignette, alt: nom + ", portrait", fiche: autreId }, fr));
+    en.autres.push(anglais);
+  };
+  autour("julie", "sofiane", "Sofiane", { role: "Son ex", texte: "Barbier à Marseille, ancien comédien.", liens: "Ancien compagnon de Julie." },
+    { role: "Her ex", texte: "A barber in Marseille and former actor.", liens: "Julie’s former partner." });
+  autour("sofiane", "julie", "Julie", { role: "Son ex", texte: "Chargée de projet marketing à Paris, aujourd’hui en couple avec Andréa.", liens: "Ancienne compagne de Sofiane." },
+    { role: "His ex", texte: "A marketing project manager in Paris, now in a relationship with Andréa.", liens: "Sofiane’s former partner." });
 })();
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
