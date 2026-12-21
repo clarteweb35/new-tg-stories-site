@@ -237,6 +237,7 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .arbre-detail{margin-top:.8rem;min-height:3rem;color:var(--mut)}
 .arbre-detail h3{margin:0 0 .3rem;color:var(--txt)}
 .arbre-detail ul{margin:0 0 .5rem;padding-left:1.2rem}
+.arbre-fiche{display:inline-block;margin:0 0 .5rem;font-weight:700}
 @media (prefers-reduced-motion:reduce){.arbre .actif .lien.anime{animation:none}}
 .autre .txt b a{color:var(--acc)}
 .perso-mini .vignette .sans-photo{display:grid;place-items:center;width:100%;aspect-ratio:3/4;font-size:3rem;background:#1d1730;border-radius:8px}

@@ -88,6 +88,13 @@
   svg.append(etiquettes);
   const cadre = document.createElement("div"); cadre.className = "arbre-cadre"; cadre.append(svg);
   const detail = document.createElement("div"); detail.className = "arbre-detail"; detail.setAttribute("aria-live", "polite");
+  // Maillage interne : dans les phrases de relation, les noms renvoient vers les fiches.
+  const NOMS = { Lana: "dylan", Adrien: "andrea", Jade: "noe", Madeleine: "marcel", Marcel: "marcel", "Mr Vidal": "vidal" };
+  A.personnes.forEach(p => { if (p.fiche) NOMS[p.nom] = p.fiche; });
+  const reNoms = new RegExp("(?<![\\p{L}-])(" + Object.keys(NOMS).sort((a, b) => b.length - a.length).map(x => x.replace(/\./g, "\\.")).join("|") + ")(?![\\p{L}-])", "u");
+  const lien = (fiche, texte) => { const a = document.createElement("a"); a.href = "../" + fiche + "/"; a.textContent = texte; return a; };
+  // Pas de lien vers la personne cliquée (bouton « Voir la fiche ») ni vers la fiche déjà ouverte.
+  const mailler = (texte, id) => texte.split(reNoms).map((bout, i) => i % 2 && NOMS[bout] !== id && NOMS[bout] !== ici ? lien(NOMS[bout], bout) : bout);
   let choisi = null;
   const choisir = id => {
     choisi = id === choisi ? null : id;
@@ -105,11 +112,10 @@
     if (!choisi) { detail.textContent = T.choisir; return; }
     const p = parId[choisi], titre = document.createElement("h3"), liste = document.createElement("ul");
     titre.textContent = p.nom;
-    liens.forEach(x => { const li = document.createElement("li"); li.textContent = en ? x.l.en : x.l.fr; liste.append(li); });
-    detail.append(titre, liste);
-    if (p.fiche && p.fiche !== ici) {
-      const a = document.createElement("a"); a.href = "../" + p.fiche + "/"; a.textContent = T.fiche; detail.append(a);
-    }
+    liens.forEach(x => { const li = document.createElement("li"); li.append(...mailler(en ? x.l.en : x.l.fr, p.fiche)); liste.append(li); });
+    detail.append(titre);
+    if (p.fiche && p.fiche !== ici) { const a = lien(p.fiche, T.fiche); a.className = "arbre-fiche"; detail.append(a); }
+    detail.append(liste);
   };
   noeuds.forEach(({ p, g }) => {
     g.addEventListener("click", () => choisir(p.id));
