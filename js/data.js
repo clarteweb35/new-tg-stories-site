@@ -175,11 +175,555 @@ window.SITE = {
           texte: "Secrétaire du patron dans l’entreprise où travaille Dylan : elle jongle entre agendas, rendez-vous et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe.",
           liens: "Croisée au club avec Théo. Amie de la fin de soirée de Dylan." }
       ]
+    },
+    {
+      "id": "laurence",
+      "nom": "Laurence",
+      "alias": "Lady Extravaganza",
+      "age": "72 ans",
+      "accroche": "Femme d’affaires le jour, Lady Extravaganza sur scène.",
+      "vignette": "personnages/laurence.jpg",
+      "photos": [
+        {
+          "src": "personnages/laurence.jpg",
+          "alt": "Portrait de Laurence, cheveux blancs relevés, gilet beige",
+          "legende": "Laurence"
+        },
+        {
+          "src": "personnages/lady-extravaganza.jpg",
+          "alt": "Lady Extravaganza, perruque blonde, plumes roses, maquillage de scène",
+          "legende": "Lady Extravaganza"
+        },
+        {
+          "src": "personnages/laurence-1994.jpg",
+          "alt": "Laurence en 1994, tailleur bordeaux et chemisier en satin",
+          "legende": "En 1994"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "72 ans"
+        ],
+        [
+          "Vit à",
+          "Lyon"
+        ],
+        [
+          "Métier",
+          "Patronne du cabaret L’Extravagance, ancienne scénariste et productrice"
+        ],
+        [
+          "Situation",
+          "Mariée à Bruno"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Les débuts.",
+          "texte": "Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza. Sa transition commence en 1982."
+        },
+        {
+          "titre": "La réussite.",
+          "texte": "Montée à Paris, elle devient scénariste puis productrice de séries, et construit sa fortune par elle-même."
+        },
+        {
+          "titre": "Aujourd’hui.",
+          "texte": "Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "noe",
+      "nom": "Noé",
+      "alias": "Jade",
+      "age": "24 ans",
+      "accroche": "Informaticien réservé, Noé découvre Jade.",
+      "vignette": "personnages/noe.jpg",
+      "photos": [
+        {
+          "src": "personnages/noe.jpg",
+          "alt": "Noé, cheveux bruns mi-longs, lunettes, pull gris",
+          "legende": "Noé"
+        }, { "src": "personnages/noe-pied.jpg", "alt": "Noé en pied, pull gris, pantalon sombre et baskets", "legende": "Noé, en pied" },
+        {
+          "src": "personnages/jade.jpg",
+          "alt": "Jade, longue chevelure blonde, robe fuchsia en velours",
+          "legende": "Jade"
+        },
+        {
+          "src": "personnages/jade-scene.jpg",
+          "alt": "Jade en tenue de scène rose, plumes et strass",
+          "legende": "Jade sur scène"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "24 ans"
+        ],
+        [
+          "Vit à",
+          "Lyon"
+        ],
+        [
+          "Métier",
+          "Informaticien"
+        ],
+        [
+          "Famille",
+          "Demi-frère de Chloé"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Qui est Noé.",
+          "texte": "Réservé, androgyne, peu à l’aise avec les sentiments, il passe plus de temps devant ses écrans que dehors."
+        },
+        {
+          "titre": "La rencontre.",
+          "texte": "Dans un cadre associatif LGBTQIA+, il rencontre Laurence et découvre peu à peu sa féminité sous le prénom de Jade."
+        },
+        {
+          "titre": "Les premiers pas.",
+          "texte": "Laurence l’accompagne dans ses premières sorties, puis vers sa transition et la découverte du drag."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "sofiane",
+      "nom": "Sofiane",
+      "age": "29 ans",
+      "accroche": "Barbier à Marseille, il rêve de devenir drag queen.",
+      "vignette": "personnages/sofiane.jpg",
+      "photos": [
+        {
+          "src": "personnages/sofiane.jpg",
+          "alt": "Sofiane, cheveux noirs bouclés, barbe soignée, tenue noire de barbier",
+          "legende": "Sofiane"
+        },
+        {
+          "src": "personnages/sofiane-salon.jpg",
+          "alt": "Sofiane dans son salon de coiffure, bras croisés",
+          "legende": "Au salon"
+        },
+        {
+          "src": "personnages/sofiane-drag.jpg",
+          "alt": "Sofiane en drag, costume violet à paillettes et plumes",
+          "legende": "En drag"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "29 ans"
+        ],
+        [
+          "Vit à",
+          "Marseille"
+        ],
+        [
+          "Métier",
+          "Barbier, ancien comédien"
+        ],
+        [
+          "Silhouette",
+          "Athlétique"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Origines.",
+          "texte": "Français d’origine algérienne, il a grandi dans un quartier de Marseille où vivent toujours ses parents, attachés aux traditions."
+        },
+        {
+          "titre": "Parcours.",
+          "texte": "Comédien, il a joué dans une série de Laurence sans percer, avant de se reconvertir dans la coiffure."
+        },
+        {
+          "titre": "Le rêve.",
+          "texte": "Il veut monter sur scène en drag queen. Gabriel, son client et ami, devient son mentor."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "gabriel",
+      "nom": "Gabriel",
+      "age": "32 ans",
+      "accroche": "Ancien maçon, drag queen professionnelle.",
+      "vignette": "personnages/gabriel.jpg",
+      "photos": [
+        {
+          "src": "personnages/gabriel.jpg",
+          "alt": "Gabriel, cheveux courts, chemise et pantalon noirs, chez le barbier",
+          "legende": "Gabriel"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "32 ans"
+        ],
+        [
+          "Vit à",
+          "Marseille"
+        ],
+        [
+          "Métier",
+          "Drag queen à L’Arc en Ciel Club"
+        ],
+        [
+          "Silhouette",
+          "Athlétique"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Parcours.",
+          "texte": "Ancien maçon, il a traversé bien des difficultés avant de vivre de son art."
+        },
+        {
+          "titre": "Transmission.",
+          "texte": "Il transmet son expérience à Sofiane, sans enjoliver les difficultés du métier."
+        },
+        {
+          "titre": "Amitiés.",
+          "texte": "Avec Malik et Lucas, amis de Marseille, il partage un projet musical."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "marcel",
+      "nom": "Marcel",
+      "alias": "Madeleine de Montmartre",
+      "age": "39 ans en 1925",
+      "accroche": "Soldat de 1914, puis artiste de cabaret sous le nom de Madeleine.",
+      "vignette": "personnages/marcel.jpg",
+      "photos": [
+        {
+          "src": "personnages/marcel.jpg",
+          "alt": "Marcel, casquette, veste et gilet bruns",
+          "legende": "Marcel"
+        },
+        {
+          "src": "personnages/marcel-soldat.jpg",
+          "alt": "Marcel en uniforme de soldat français, casque et fusil",
+          "legende": "Soldat, 1914"
+        },
+        {
+          "src": "personnages/marcel-blesse.jpg",
+          "alt": "Marcel blessé, tête bandée, bras en écharpe, appuyé sur une canne",
+          "legende": "Blessé, 1916"
+        }
+      ],
+      "infos": [
+        [
+          "Époque",
+          "Années 1906-1925"
+        ],
+        [
+          "Origine",
+          "Saint-Mars-du-Désert (Loire-Inférieure)"
+        ],
+        [
+          "Vit à",
+          "Paris"
+        ],
+        [
+          "Métier",
+          "Garçon de café, costumier, puis artiste de cabaret"
+        ],
+        [
+          "Famille",
+          "Veuf, un fils ; arrière-grand-père de Bruno"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Origines.",
+          "texte": "Né dans une famille de laboureurs, il quitte la Bretagne à 20 ans pour Paris. Devenu veuf, il confie son fils à ses parents."
+        },
+        {
+          "titre": "La guerre.",
+          "texte": "Mobilisé en 1914 et blessé à Verdun, il est réformé en 1917 et en garde une légère claudication."
+        },
+        {
+          "titre": "Madeleine.",
+          "texte": "Costumier au Moulin Bleu, il se produit à partir de 1921 sous le nom de Madeleine : chansons sentimentales, imitations de vedettes, et une vie modeste."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
     }
   ],
 
   // Version anglaise des personnages (pages /en/). Même clés que « personnages » : traduire les textes, pas les identifiants.
   personnagesEn: {
+    laurence: {
+      "accroche": "A businesswoman by day, Lady Extravaganza on stage.",
+      "age": "72 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Laurence, white hair pinned up, beige cardigan",
+          "legende": "Laurence"
+        },
+        {
+          "alt": "Lady Extravaganza, blond wig, pink feathers, stage makeup",
+          "legende": "Lady Extravaganza"
+        },
+        {
+          "alt": "Laurence in 1994, burgundy suit and satin blouse",
+          "legende": "In 1994"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "72"
+        ],
+        [
+          "Lives in",
+          "Lyon"
+        ],
+        [
+          "Job",
+          "Owner of the L’Extravagance cabaret, former screenwriter and producer"
+        ],
+        [
+          "Relationship",
+          "Married to Bruno"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Beginnings.",
+          "texte": "A literature student in Nantes in the early 1970s, she went on stage at Le Perroquet Rose as Lady Extravaganza. Her transition began in 1982."
+        },
+        {
+          "titre": "Success.",
+          "texte": "In Paris she became a screenwriter, then a series producer, and built her own fortune."
+        },
+        {
+          "titre": "Today.",
+          "texte": "Living in Lyon and married to Bruno, her youthful love, she runs L’Extravagance and guides Noé towards Jade."
+        }
+      ],
+      "autres": []
+    },
+    noe: {
+      "accroche": "A reserved IT developer, Noé discovers Jade.",
+      "age": "24 years old",
+      "photos": [
+        {
+          "alt": "Noé, shoulder-length dark hair, glasses, grey sweater",
+      "legende": "Noé" }, { "alt": "Noé full length, grey sweater, dark trousers and trainers",
+          "legende": "Noé, full length"
+        },
+        {
+          "alt": "Jade, long blond hair, fuchsia velvet dress",
+          "legende": "Jade"
+        },
+        {
+          "alt": "Jade in a pink stage costume with feathers and rhinestones",
+          "legende": "Jade on stage"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "24"
+        ],
+        [
+          "Lives in",
+          "Lyon"
+        ],
+        [
+          "Job",
+          "IT developer"
+        ],
+        [
+          "Family",
+          "Chloé’s half-brother"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Who Noé is.",
+          "texte": "Reserved, androgynous and unsure with feelings, he spends more time at his screens than outside."
+        },
+        {
+          "titre": "The meeting.",
+          "texte": "Through an LGBTQIA+ group he meets Laurence and gradually discovers his femininity under the name Jade."
+        },
+        {
+          "titre": "First steps.",
+          "texte": "Laurence goes with Jade on the first outings, then through her transition and her discovery of drag."
+        }
+      ],
+      "autres": []
+    },
+    sofiane: {
+      "accroche": "A Marseille barber who dreams of becoming a drag queen.",
+      "age": "29 years old",
+      "photos": [
+        {
+          "alt": "Sofiane, curly black hair, neat beard, black barber’s outfit",
+          "legende": "Sofiane"
+        },
+        {
+          "alt": "Sofiane in his barbershop, arms folded",
+          "legende": "At the shop"
+        },
+        {
+          "alt": "Sofiane in drag, purple sequinned costume with feathers",
+          "legende": "In drag"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "29"
+        ],
+        [
+          "Lives in",
+          "Marseille"
+        ],
+        [
+          "Job",
+          "Barber, former actor"
+        ],
+        [
+          "Build",
+          "Athletic"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Origins.",
+          "texte": "French of Algerian descent, he grew up in a Marseille neighbourhood where his parents, attached to tradition, still live."
+        },
+        {
+          "titre": "Background.",
+          "texte": "As an actor he appeared in one of Laurence’s series without breaking through, then retrained as a barber."
+        },
+        {
+          "titre": "The dream.",
+          "texte": "He wants to go on stage as a drag queen. Gabriel, his customer and friend, becomes his mentor."
+        }
+      ],
+      "autres": []
+    },
+    gabriel: {
+      "accroche": "A former bricklayer, now a professional drag queen.",
+      "age": "32 years old",
+      "photos": [
+        {
+          "alt": "Gabriel, short hair, black shirt and trousers, at the barber’s",
+          "legende": "Gabriel"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "32"
+        ],
+        [
+          "Lives in",
+          "Marseille"
+        ],
+        [
+          "Job",
+          "Drag queen at L’Arc en Ciel Club"
+        ],
+        [
+          "Build",
+          "Athletic"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Background.",
+          "texte": "A former bricklayer, he went through many hardships before making a living from his art."
+        },
+        {
+          "titre": "Passing it on.",
+          "texte": "He passes his experience on to Sofiane, without sugar-coating how hard the job is."
+        },
+        {
+          "titre": "Friendships.",
+          "texte": "With Malik and Lucas, friends from Marseille, he shares a music project."
+        }
+      ],
+      "autres": []
+    },
+    marcel: {
+      "accroche": "A soldier of 1914, then a cabaret artist named Madeleine.",
+      "age": "39 in 1925",
+      "photos": [
+        {
+          "alt": "Marcel, flat cap, brown jacket and waistcoat",
+          "legende": "Marcel"
+        },
+        {
+          "alt": "Marcel in French army uniform with helmet and rifle",
+          "legende": "Soldier, 1914"
+        },
+        {
+          "alt": "Marcel wounded, head bandaged, arm in a sling, leaning on a stick",
+          "legende": "Wounded, 1916"
+        }
+      ],
+      "infos": [
+        [
+          "Period",
+          "1906-1925"
+        ],
+        [
+          "Origin",
+          "Saint-Mars-du-Désert, western France"
+        ],
+        [
+          "Lives in",
+          "Paris"
+        ],
+        [
+          "Job",
+          "Waiter, costume maker, then cabaret artist"
+        ],
+        [
+          "Family",
+          "Widower with a son; Bruno’s great-grandfather"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Origins.",
+          "texte": "Born to a family of farm labourers, he left Brittany for Paris at 20. After being widowed, he entrusted his son to his parents."
+        },
+        {
+          "titre": "The war.",
+          "texte": "Called up in 1914 and wounded at Verdun, he was discharged in 1917 and kept a slight limp."
+        },
+        {
+          "titre": "Madeleine.",
+          "texte": "A costume maker at Le Moulin Bleu, he began performing as Madeleine in 1921: sentimental songs, impressions of stars, and a modest life."
+        }
+      ],
+      "autres": []
+    },
     andrea: {
       accroche: "Alone at home, Adrien becomes Andréa.", age: "28 years old",
       photos: [
@@ -471,6 +1015,55 @@ window.SITE.romans.forEach(r => {
     if (nums.includes(n)) { const k = p.alt ? "alt" : "legende"; p[k] = (p[k] || "") + " (image floutée)"; p.floutee = true; }
   });
 });
+
+// Arbre des relations affiché sur les fiches personnages (x sur 1000, y sur 800 ; cadre = visage dans la photo, en % de sa largeur).
+window.SITE.arbre = {
+  personnes: [
+    {"id":"marcel","nom":"Marcel","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
+    {"id":"louis","nom":"Louis","x":560,"y":60},
+    {"id":"patrick","nom":"Patrick","x":80,"y":220,"photo":"personnages/patrick-veste.jpg","cadre":[22,8,56],"fiche":"patrick"},
+    {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"patrick"},
+    {"id":"bruno","nom":"Bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28]},
+    {"id":"laurence","nom":"Laurence","x":720,"y":220,"photo":"personnages/laurence.jpg","cadre":[21,16,66],"fiche":"laurence"},
+    {"id":"chloe","nom":"Chloé","x":320,"y":390,"photo":"personnages/chloe.jpg","cadre":[40,2,22],"fiche":"dylan"},
+    {"id":"noe","nom":"Noé","x":620,"y":390,"photo":"personnages/noe.jpg","cadre":[8,16,84],"fiche":"noe"},
+    {"id":"sofiane","nom":"Sofiane","x":900,"y":390,"photo":"personnages/sofiane.jpg","cadre":[39,1,22],"fiche":"sofiane"},
+    {"id":"theo","nom":"Théo","x":120,"y":540,"photo":"personnages/theo.jpg","cadre":[37,3,32],"fiche":"dylan"},
+    {"id":"dylan","nom":"Dylan","x":340,"y":560,"photo":"personnages/lana-blonde.jpg","cadre":[15,8,70],"fiche":"dylan"},
+    {"id":"julie","nom":"Julie","x":540,"y":560,"photo":"personnages/julie.jpg","cadre":[17,24,66],"fiche":"andrea"},
+    {"id":"andrea","nom":"Andréa","x":730,"y":560,"photo":"personnages/andrea-visage.jpg","cadre":[15,10,70],"fiche":"andrea"},
+    {"id":"gabriel","nom":"Gabriel","x":900,"y":600,"photo":"personnages/gabriel.jpg","cadre":[36,1,23],"fiche":"gabriel"},
+    {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"dylan"},
+    {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"andrea"}
+  ],
+  liens: [
+    {"a":"marcel","b":"louis","fr":"Marcel est le père de Louis.","en":"Marcel is Louis’s father."},
+    {"a":"louis","b":"bruno","fr":"Louis est le grand-père de Bruno.","en":"Louis is Bruno’s grandfather."},
+    {"a":"bruno","b":"laurence","fr":"Bruno et Laurence sont mariés.","en":"Bruno and Laurence are married."},
+    {"a":"bruno","b":"chloe","fr":"Bruno est le père de Chloé.","en":"Bruno is Chloé’s father."},
+    {"a":"bruno","b":"noe","fr":"Bruno est le père de Noé.","en":"Bruno is Noé’s father."},
+    {"a":"christiane","b":"chloe","fr":"Christiane est la mère de Chloé.","en":"Christiane is Chloé’s mother."},
+    {"a":"patrick","b":"christiane","fr":"Patrick et Christiane sont mariés.","en":"Patrick and Christiane are married."},
+    {"a":"patrick","b":"chloe","fr":"Patrick est le beau-père de Chloé.","en":"Patrick is Chloé’s stepfather.","pli":70},
+    {"a":"chloe","b":"noe","fr":"Chloé et Noé sont demi-sœur et demi-frère.","en":"Chloé and Noé are half-siblings."},
+    {"a":"laurence","b":"noe","fr":"Laurence, belle-mère de Noé, l’accompagne vers Jade.","en":"Laurence, Noé’s stepmother, guides Noé towards Jade."},
+    {"a":"laurence","b":"sofiane","fr":"Sofiane a joué dans une série de Laurence.","en":"Sofiane acted in one of Laurence’s series."},
+    {"a":"bruno","b":"dylan","fr":"Dylan travaille dans l’entreprise de Bruno.","en":"Dylan works at Bruno’s company."},
+    {"a":"chloe","b":"dylan","fr":"Chloé est la secrétaire du patron de Dylan.","en":"Chloé is secretary to Dylan’s boss."},
+    {"a":"chloe","b":"theo","fr":"Chloé et Théo se rencontrent au club.","en":"Chloé and Théo meet at the club.","pli":-40},
+    {"a":"theo","b":"dylan","fr":"Théo est le frère de Dylan.","en":"Théo is Dylan’s brother."},
+    {"a":"theo","b":"lucas","fr":"Théo et Lucas sont amis.","en":"Théo and Lucas are friends."},
+    {"a":"dylan","b":"lucas","fr":"Dylan et Lucas : une histoire qui commence.","en":"Dylan and Lucas: a relationship is beginning."},
+    {"a":"dylan","b":"julie","fr":"Dylan et Julie travaillent dans la même entreprise.","en":"Dylan and Julie work at the same company."},
+    {"a":"julie","b":"andrea","fr":"Julie et Andréa sont en couple.","en":"Julie and Andréa are a couple."},
+    {"a":"julie","b":"malik","fr":"Malik est le collègue de Julie.","en":"Malik is Julie’s colleague."},
+    {"a":"andrea","b":"malik","fr":"Malik découvre Andréa, avec Julie.","en":"Malik discovers Andréa, along with Julie."},
+    {"a":"gabriel","b":"sofiane","fr":"Gabriel est le mentor de Sofiane.","en":"Gabriel is Sofiane’s mentor."},
+    {"a":"gabriel","b":"malik","fr":"Gabriel et Malik : amis et projet musical.","en":"Gabriel and Malik: friends with a music project.","pli":50},
+    {"a":"gabriel","b":"lucas","fr":"Gabriel et Lucas : amis et projet musical.","en":"Gabriel and Lucas: friends with a music project.","pli":230},
+    {"a":"malik","b":"lucas","fr":"Malik et Lucas : amis et projet musical.","en":"Malik and Lucas: friends with a music project.","pli":-30}
+  ]
+};
 
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.

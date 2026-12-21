@@ -207,3 +207,33 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .hasard figcaption strong{color:var(--txt);font-size:1.05rem}
 .hasard-autre{font:inherit;cursor:pointer;background:transparent;color:var(--txt);border:1px solid #ffffff40;border-radius:999px;padding:.6rem 1.2rem}
 .hasard-autre:hover{border-color:var(--acc2);background:#ffffff0d}
+
+.agrandir{cursor:zoom-in}
+.grand{border:0;padding:0;background:transparent;color:#fff;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh}
+.grand[open]{display:flex;align-items:center;justify-content:center;gap:.5rem}
+.grand::backdrop{background:#07060cf2}
+.grand figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.6rem;min-width:0;pointer-events:none}
+.grand figure img{max-width:calc(100vw - 7rem);max-height:calc(100dvh - 5rem);object-fit:contain;border-radius:10px}
+.grand figcaption{font-size:.95rem;color:#ddd;text-align:center}
+.grand button{font:inherit;font-size:1.6rem;line-height:1;cursor:pointer;color:#fff;background:#ffffff14;border:1px solid #ffffff40;border-radius:999px;width:2.8rem;height:2.8rem;flex:none}
+.grand .g-fermer{position:absolute;top:.8rem;right:.8rem;font-size:1.1rem;z-index:1}
+.arbre-cadre{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:#ffffff05}
+.arbre-cadre svg{display:block;width:100%;min-width:720px;height:auto}
+.arbre .lien{fill:none;stroke:#ffffff26;stroke-width:2;transition:stroke .25s,opacity .25s}
+.arbre .actif .lien{opacity:.25}
+.arbre .actif .lien.anime{opacity:1;stroke:var(--acc2);stroke-width:4;stroke-dasharray:12 8;animation:flux 1s linear infinite}
+@keyframes flux{to{stroke-dashoffset:-20}}
+.arbre .noeud{cursor:pointer;outline:none;transition:opacity .25s}
+.arbre .actif .noeud:not(.proche){opacity:.3}
+.arbre .fond{fill:#1d1730}
+.arbre .bord{fill:none;stroke:#ffffff55;stroke-width:2}
+.arbre .ici .bord{stroke:var(--acc);stroke-width:5}
+.arbre .choisi .bord{stroke:var(--acc2);stroke-width:6}
+.arbre .noeud:focus-visible .bord{stroke:#fff;stroke-width:5}
+.arbre .nom-noeud,.arbre .initiale{fill:var(--txt);text-anchor:middle;font-size:18px;font-weight:600}
+.arbre .nom-noeud{paint-order:stroke;stroke:#0d0b14;stroke-width:5px}
+.arbre .initiale{font-size:34px}
+.arbre-detail{margin-top:.8rem;min-height:3rem;color:var(--mut)}
+.arbre-detail h3{margin:0 0 .3rem;color:var(--txt)}
+.arbre-detail ul{margin:0 0 .5rem;padding-left:1.2rem}
+@media (prefers-reduced-motion:reduce){.arbre .actif .lien.anime{animation:none}}
