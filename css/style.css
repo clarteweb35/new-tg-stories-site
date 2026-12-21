@@ -237,3 +237,4 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .arbre-detail h3{margin:0 0 .3rem;color:var(--txt)}
 .arbre-detail ul{margin:0 0 .5rem;padding-left:1.2rem}
 @media (prefers-reduced-motion:reduce){.arbre .actif .lien.anime{animation:none}}
+.autre .txt b a{color:var(--acc)}

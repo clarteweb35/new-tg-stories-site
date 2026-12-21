@@ -42,7 +42,7 @@ window.SITE = {
         ["Âge", "28 ans"], ["Prénom d’usage", "Andréa"],
         ["Origine", "Lyon"],
         ["Vit à", "Paris, dans un appartement lumineux avec sa compagne Julie"],
-        ["Métier", "Informaticien, en télétravail"],
+        ["Métier", "Informaticien dans l’entreprise fondée par Bruno, en télétravail"],
         ["Situation", "En couple avec Julie"],
         ["Cheveux", "Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)"],
         ["Yeux", "Bruns"],
@@ -52,7 +52,7 @@ window.SITE = {
       bio: [
         { titre: "Origines.", texte: "Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher." },
         { titre: "Parcours et installation.", texte: "Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé." },
-        { titre: "Ce qu’il fait.", texte: "Informaticien : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide." },
+        { titre: "Ce qu’il fait.", texte: "Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide." },
         { titre: "Double facette.", texte: "Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
         { titre: "Routine et QG.", texte: "Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout." },
         { titre: "Petits travers.", texte: "Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait." },
@@ -72,7 +72,7 @@ window.SITE = {
       ],
       autres: [
         { nom: "Julie", age: "29 ans", role: "Sa compagne", photo: "personnages/julie.jpg", alt: "Portrait de Julie, cheveux châtains ondulés, pull vert sauge",
-          texte: "Chargée de projet marketing dans une entreprise parisienne, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler.",
+          texte: "Chargée de projet marketing dans l’entreprise fondée par Bruno, à Paris, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler.",
           liens: "Compagne d’Adrien. Rentre avec son collègue Malik." },
         { nom: "Malik", age: "32 ans", role: "Collègue de Julie", photo: "personnages/malik.jpg", alt: "Portrait de Malik, barbe soignée, chemise bleu marine",
           texte: "Directeur artistique dans la même entreprise que Julie. Originaire de Marseille, musicien, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance.",
@@ -136,7 +136,7 @@ window.SITE = {
         ["Âge", "26 ans (né le 14 mars 2000)"], ["Nom d’usage", "Dylan JONES (ou Lana)"],
         ["Origine", "Portland, Oregon"],
         ["Vit à", "Paris, dans un petit studio à Belleville (depuis trois semaines)"],
-        ["Métier", "Monteur vidéo dans une entreprise parisienne, designer de génériques"],
+        ["Métier", "Monteur vidéo dans l’entreprise fondée par Bruno, designer de génériques"],
         ["Famille", "Père technicien son, mère professeure d’arts plastiques, frère Théo"],
         ["Cheveux", "Mi-longs, bruns, souvent en bataille (perruque blond platine le soir)"],
         ["Yeux", "Marron-noisette"],
@@ -145,7 +145,7 @@ window.SITE = {
       bio: [
         { titre: "Origines.", texte: "Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques." },
         { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville." },
-        { titre: "Ce qu’il fait.", texte: "Monteur vidéo et designer de génériques dans une entreprise parisienne. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien." },
+        { titre: "Ce qu’il fait.", texte: "Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien." },
         { titre: "Double facette.", texte: "En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre." },
         { titre: "Routine et QG.", texte: "Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme." }
       ],
@@ -467,11 +467,119 @@ window.SITE = {
       "histoires": [],
       "carrousel": [],
       "autres": []
+    },
+    {
+      "id": "bruno",
+      "nom": "Bruno",
+      "age": "76 ans",
+      "accroche": "Héritier, chef d’entreprise, et mari de Laurence.",
+      "vignette": "personnages/bruno.jpg",
+      "photos": [
+        {
+          "src": "personnages/bruno.jpg",
+          "alt": "Portrait de Bruno, cheveux gris, costume sombre, dans sa bibliothèque",
+          "legende": "Bruno"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "76 ans"
+        ],
+        [
+          "Origine",
+          "Famille fortunée de Nantes"
+        ],
+        [
+          "Métier",
+          "Fondateur d’une entreprise dont le siège est à Paris"
+        ],
+        [
+          "Situation",
+          "Marié à Laurence, après trois premiers mariages"
+        ],
+        [
+          "Famille",
+          "Père de Chloé et de Noé"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "La famille.",
+          "texte": "Arrière-petit-fils de Marcel, petit-fils de Louis, qui a bâti la fortune familiale dans le transport à Nantes."
+        },
+        {
+          "titre": "La jeunesse.",
+          "texte": "Charmeur et provocateur, il préfère les soirées étudiantes aux cours. En lettres, à Nantes, il rencontre Laurence, son amour de jeunesse."
+        },
+        {
+          "titre": "L’entreprise.",
+          "texte": "Il fonde sa propre entreprise, installée à Paris. Andréa, Julie et Dylan y travaillent."
+        },
+        {
+          "titre": "Les retrouvailles.",
+          "texte": "En 2016, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
     }
   ],
 
   // Version anglaise des personnages (pages /en/). Même clés que « personnages » : traduire les textes, pas les identifiants.
   personnagesEn: {
+    bruno: {
+      "accroche": "An heir, a company founder, and Laurence’s husband.",
+      "age": "76 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Bruno, grey hair, dark suit, in his library",
+          "legende": "Bruno"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "76"
+        ],
+        [
+          "Origin",
+          "A wealthy family from Nantes"
+        ],
+        [
+          "Job",
+          "Founder of a company headquartered in Paris"
+        ],
+        [
+          "Relationship",
+          "Married to Laurence, after three earlier marriages"
+        ],
+        [
+          "Family",
+          "Father of Chloé and Noé"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Family.",
+          "texte": "Great-grandson of Marcel and grandson of Louis, who built the family fortune in transport in Nantes."
+        },
+        {
+          "titre": "Youth.",
+          "texte": "Charming and provocative, he preferred student parties to classes. Studying literature in Nantes, he met Laurence, his youthful love."
+        },
+        {
+          "titre": "The company.",
+          "texte": "He founded his own company, based in Paris. Andréa, Julie and Dylan work there."
+        },
+        {
+          "titre": "Reunion.",
+          "texte": "In 2016, buying a Paris building for his headquarters brought him back to Laurence. They are now married."
+        }
+      ],
+      "autres": []
+    },
     laurence: {
       "accroche": "A businesswoman by day, Lady Extravaganza on stage.",
       "age": "72 years old",
@@ -735,7 +843,7 @@ window.SITE = {
       infos: [
         ["Age", "28"], ["Name used", "Andréa"], ["Origin", "Lyon"],
         ["Lives in", "Paris, in a bright apartment with his partner Julie"],
-        ["Job", "IT developer, working from home"],
+        ["Job", "IT developer at the company founded by Bruno, working from home"],
         ["Relationship", "With Julie"],
         ["Hair", "Dark brown, short at the sides, longer and wavy on top (shoulder-length wavy blond wig for Andréa)"],
         ["Eyes", "Brown"], ["Build", "Slim and slender"],
@@ -744,14 +852,14 @@ window.SITE = {
       bio: [
         { titre: "Origins.", texte: "Lyon, between a railway-worker father and a seamstress mother: she taught him to recognise a fabric by touch." },
         { titre: "Background and home.", texte: "He moved to Paris after studying computer science and has lived for two years with his partner Julie in a bright apartment. The bedroom, with its light parquet floor, big window and mirror in the corner, doubles as an improvised film set." },
-        { titre: "What he does.", texte: "IT developer: he builds and fixes websites and applications. He works from home, which sometimes leaves him whole afternoons of silence in an empty house." },
+        { titre: "What he does.", texte: "IT developer at the company founded by Bruno: he builds and fixes websites and applications. He works from home, which sometimes leaves him whole afternoons of silence in an empty house." },
         { titre: "Two sides.", texte: "Adrien is the black T-shirt, the grey joggers, the cap worn backwards, the slim build, the thin moustache and the little goatee. Andréa is the clean-shaven face, the shoulder-length wavy blond wig, the bold makeup, the cream blouse, the slate-blue skirt, the black ballet flats, the silver ball earrings and the thin bracelet. He films himself to see himself from the outside, before one day showing himself to others." },
         { titre: "Routine and HQ.", texte: "Saturday market, thrift shops, a long coffee in front of the screen and calm playlists while he works. His HQ: the bedroom dresser, from which his phone sees everything." },
         { titre: "Little quirks.", texte: "Folds his clothes into perfect squares, always puts the same cap back in the same place, and redoes every take until the framing is perfect." },
         { titre: "Life together.", texte: "Julie is his partner. She knows nothing about Andréa until the afternoon she comes home earlier than planned, with her colleague Malik. The discovery is awkward, then the conversation opens up with curiosity and kindness." }
       ],
       autres: [
-        { role: "His partner", texte: "Marketing project manager at a Paris company, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk.", liens: "Adrien’s partner. Comes home with her colleague Malik." },
+        { role: "His partner", texte: "Marketing project manager at the Paris company founded by Bruno, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk.", liens: "Adrien’s partner. Comes home with her colleague Malik." },
         { role: "Julie’s colleague", texte: "Art director at the same company as Julie. From Marseille, a musician with a passion for photography. He comes along that day and takes the situation with kindness.", liens: "Julie’s colleague, whom she invites over. He meets Andréa the same day." }
       ]
     },
@@ -797,7 +905,7 @@ window.SITE = {
       infos: [
         ["Age", "26 (born 14 March 2000)"], ["Name used", "Dylan JONES (or Lana)"], ["Origin", "Portland, Oregon"],
         ["Lives in", "Paris, in a small studio in Belleville (for three weeks)"],
-        ["Job", "Video editor at a Paris company, title-sequence designer"],
+        ["Job", "Video editor at the company founded by Bruno, title-sequence designer"],
         ["Family", "Father a sound technician, mother an art teacher, brother Théo"],
         ["Hair", "Shoulder-length, brown, usually messy (platinum blond wig at night)"],
         ["Eyes", "Hazel-brown"],
@@ -806,7 +914,7 @@ window.SITE = {
       bio: [
         { titre: "Origins.", texte: "Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother." },
         { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville." },
-        { titre: "What he does.", texte: "Video editor and title-sequence designer at a Paris company. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris." },
+        { titre: "What he does.", texte: "Video editor and title-sequence designer at the Paris company founded by Bruno. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris." },
         { titre: "Two sides.", texte: "By day he lives in a faded grey T-shirt, messy hair, cold coffee on the desk and the dark circles of the end of an edit. In the evening or at the weekend he gladly switches to a far more polished look: bold makeup, platinum blond wig, hoops and dark red lips, for alternative drag and clubbing nights, performances or shoots with friends in Pigalle and République. Now and then he also sells himself." },
         { titre: "Routine and HQ.", texte: "Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down." }
       ],
@@ -1023,7 +1131,7 @@ window.SITE.arbre = {
     {"id":"louis","nom":"Louis","x":560,"y":60},
     {"id":"patrick","nom":"Patrick","x":80,"y":220,"photo":"personnages/patrick-veste.jpg","cadre":[22,8,56],"fiche":"patrick"},
     {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"patrick"},
-    {"id":"bruno","nom":"Bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28]},
+    {"id":"bruno","nom":"Bruno","fiche":"bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28]},
     {"id":"laurence","nom":"Laurence","x":720,"y":220,"photo":"personnages/laurence.jpg","cadre":[21,16,66],"fiche":"laurence"},
     {"id":"chloe","nom":"Chloé","x":320,"y":390,"photo":"personnages/chloe.jpg","cadre":[40,2,22],"fiche":"dylan"},
     {"id":"noe","nom":"Noé","x":620,"y":390,"photo":"personnages/noe.jpg","cadre":[8,16,84],"fiche":"noe"},
@@ -1037,6 +1145,8 @@ window.SITE.arbre = {
     {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"andrea"}
   ],
   liens: [
+    {"a":"bruno","b":"julie","fr":"Bruno a fondé l’entreprise où travaille Julie.","en":"Bruno founded the company where Julie works.","pli":0},
+    {"a":"bruno","b":"andrea","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":-60},
     {"a":"marcel","b":"louis","fr":"Marcel est le père de Louis.","en":"Marcel is Louis’s father."},
     {"a":"louis","b":"bruno","fr":"Louis est le grand-père de Bruno.","en":"Louis is Bruno’s grandfather."},
     {"a":"bruno","b":"laurence","fr":"Bruno et Laurence sont mariés.","en":"Bruno and Laurence are married."},
@@ -1048,7 +1158,7 @@ window.SITE.arbre = {
     {"a":"chloe","b":"noe","fr":"Chloé et Noé sont demi-sœur et demi-frère.","en":"Chloé and Noé are half-siblings."},
     {"a":"laurence","b":"noe","fr":"Laurence, belle-mère de Noé, l’accompagne vers Jade.","en":"Laurence, Noé’s stepmother, guides Noé towards Jade."},
     {"a":"laurence","b":"sofiane","fr":"Sofiane a joué dans une série de Laurence.","en":"Sofiane acted in one of Laurence’s series."},
-    {"a":"bruno","b":"dylan","fr":"Dylan travaille dans l’entreprise de Bruno.","en":"Dylan works at Bruno’s company."},
+    {"a":"bruno","b":"dylan","fr":"Bruno a fondé l’entreprise où travaille Dylan.","en":"Dylan works at Bruno’s company."},
     {"a":"chloe","b":"dylan","fr":"Chloé est la secrétaire du patron de Dylan.","en":"Chloé is secretary to Dylan’s boss."},
     {"a":"chloe","b":"theo","fr":"Chloé et Théo se rencontrent au club.","en":"Chloé and Théo meet at the club.","pli":-40},
     {"a":"theo","b":"dylan","fr":"Théo est le frère de Dylan.","en":"Théo is Dylan’s brother."},
@@ -1064,6 +1174,21 @@ window.SITE.arbre = {
     {"a":"malik","b":"lucas","fr":"Malik et Lucas : amis et projet musical.","en":"Malik and Lucas: friends with a music project.","pli":-30}
   ]
 };
+
+// Bruno rattaché aux fiches des personnages qui lui sont liés (bloc « Autour de … »)
+[
+  ["andrea",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaillent Andréa et Julie.","He founded the company where Andréa and Julie work.","Employeur d’Andréa et de Julie.","Andréa’s and Julie’s employer."]],
+  ["dylan",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron.","He founded the company where Dylan works. His daughter Chloé is the boss’s secretary there.","Employeur de Dylan, père de Chloé.","Dylan’s employer, Chloé’s father."]],
+  ["laurence",["Son mari","Her husband","Son amour de jeunesse, retrouvé en 2016.","Her youthful love, found again in 2016.","Marié à Laurence.","Married to Laurence."]],
+  ["noe",["Son père","Noé’s father","Fondateur d’une entreprise à Paris, marié à Laurence.","Founder of a company in Paris, married to Laurence.","Père de Noé et de Chloé.","Father of Noé and Chloé."]],
+  ["marcel",["Son arrière-petit-fils","His great-grandson","Héritier de la fortune bâtie par Louis, le fils de Marcel.","Heir to the fortune built by Louis, Marcel’s son.","Petit-fils de Louis.","Louis’s grandson."]]
+].forEach(([id, [roleFr, roleEn, texteFr, texteEn, lienFr, lienEn]]) => {
+  const p = window.SITE.personnages.find(x => x.id === id), en = window.SITE.personnagesEn[id];
+  p.autres = p.autres || []; en.autres = en.autres || [];
+  while (en.autres.length < p.autres.length) en.autres.push({});
+  p.autres.push({ nom: "Bruno", age: "76 ans", role: roleFr, photo: "personnages/bruno.jpg", alt: "Portrait de Bruno", texte: texteFr, liens: lienFr, fiche: "bruno" });
+  en.autres.push({ role: roleEn, texte: texteEn, liens: lienEn });
+});
 
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
