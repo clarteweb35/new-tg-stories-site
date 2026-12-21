@@ -405,7 +405,7 @@ window.SITE = {
     },
     {
       "id": "marcel",
-      "nom": "Marcel",
+      "nom": "Marcel Le Goff (I)",
       "alias": "Madeleine de Montmartre",
       "age": "39 ans en 1925",
       "accroche": "Soldat de 1914, puis artiste de cabaret sous le nom de Madeleine.",
@@ -469,7 +469,7 @@ window.SITE = {
     },
     {
       "id": "bruno",
-      "nom": "Bruno",
+      "nom": "Bruno Le Goff",
       "age": "76 ans",
       "accroche": "Héritier, chef d’entreprise, et mari de Laurence.",
       "vignette": "personnages/bruno.jpg",
@@ -505,7 +505,7 @@ window.SITE = {
       "bio": [
         {
           "titre": "La famille.",
-          "texte": "Arrière-petit-fils de Marcel, petit-fils de Louis, qui a bâti la fortune familiale dans le transport à Nantes."
+          "texte": "Arrière-petit-fils de Marcel I, petit-fils de Marcel II, qui a bâti la fortune familiale dans le transport à Nantes, et fils de Marcel III."
         },
         {
           "titre": "La jeunesse.",
@@ -790,8 +790,8 @@ window.SITE = {
       "autres": []
     },
     {
-      "id": "louis",
-      "nom": "Louis",
+      "id": "marcel-2",
+      "nom": "Marcel Le Goff (II)",
       "age": "",
       "accroche": "Parti de rien, il a fondé la fortune familiale.",
       "vignette": "",
@@ -821,7 +821,7 @@ window.SITE = {
         },
         {
           "titre": "L’héritage.",
-          "texte": "Dans les années 1970, il transmet peu à peu ses affaires à son fils, le père de Bruno."
+          "texte": "Dans les années 1970, il transmet peu à peu ses affaires à son fils, Marcel III, le père de Bruno."
         }
       ],
       "histoires": [],
@@ -858,7 +858,7 @@ window.SITE = {
       "bio": [
         {
           "titre": "Une vie brève.",
-          "texte": "Née Jeanne Marie Renaud, elle épouse Marcel à Saint-Mars-du-Désert. Elle meurt des suites de son accouchement, laissant un fils, Louis."
+          "texte": "Née Jeanne Marie Renaud, elle épouse Marcel à Saint-Mars-du-Désert. Elle meurt des suites de son accouchement, laissant un fils, Marcel."
         }
       ],
       "histoires": [],
@@ -1221,7 +1221,7 @@ window.SITE = {
       ],
       "autres": []
     },
-    louis: {
+    "marcel-2": {
       "accroche": "He started with nothing and founded the family fortune.",
       "age": "",
       "photos": [],
@@ -1250,7 +1250,7 @@ window.SITE = {
         },
         {
           "titre": "Legacy.",
-          "texte": "In the 1970s he gradually handed the business to his son, Bruno’s father."
+          "texte": "In the 1970s he gradually handed the business to his son, Marcel III, Bruno’s father."
         }
       ],
       "autres": []
@@ -1281,7 +1281,7 @@ window.SITE = {
       "bio": [
         {
           "titre": "A short life.",
-          "texte": "Born Jeanne Marie Renaud, she married Marcel in Saint-Mars-du-Désert. She died after childbirth, leaving a son, Louis."
+          "texte": "Born Jeanne Marie Renaud, she married Marcel in Saint-Mars-du-Désert. She died after childbirth, leaving a son, Marcel."
         }
       ],
       "autres": []
@@ -1425,7 +1425,7 @@ window.SITE = {
       "bio": [
         {
           "titre": "Family.",
-          "texte": "Great-grandson of Marcel and grandson of Louis, who built the family fortune in transport in Nantes."
+          "texte": "Great-grandson of Marcel I, grandson of Marcel II, who built the family fortune in transport in Nantes, and son of Marcel III."
         },
         {
           "titre": "Youth.",
@@ -2048,14 +2048,31 @@ window.SITE.romans.forEach(r => {
   });
 });
 
+// Marcel Le Goff (III), père de Bruno
+window.SITE.personnages.splice(window.SITE.personnages.findIndex(x => x.id === "marcel-2") + 1, 0, {
+  id: "marcel-3", nom: "Marcel Le Goff (III)", age: "", accroche: "Le père de Bruno.", vignette: "", photos: [],
+  infos: [["Famille", "Fils de Marcel II, père de Bruno"]],
+  bio: [{ titre: "La succession.", texte: "Dans les années 1970, il reprend peu à peu les affaires fondées par son père." }],
+  histoires: [], carrousel: [], autres: []
+});
+window.SITE.personnagesEn["marcel-3"] = {
+  accroche: "Bruno’s father.", infos: [["Family", "Son of Marcel II, father of Bruno"]],
+  bio: [{ titre: "Taking over.", texte: "In the 1970s he gradually took over the business his father had founded." }]
+};
+
+// Bruno en 1972
+window.SITE.personnages.find(x => x.id === "bruno").photos.push({ src: "personnages/bruno-1972.jpg", alt: "Bruno en 1972, veste en velours côtelé et pantalon évasé", legende: "Bruno, 1972" });
+(window.SITE.personnagesEn.bruno.photos ||= []).push({ alt: "Bruno in 1972, corduroy jacket and flared trousers", legende: "Bruno, 1972" });
+
 // Arbre des relations affiché sur les fiches personnages (x sur 1000, y sur 800 ; cadre = visage dans la photo, en % de sa largeur).
 window.SITE.arbre = {
   personnes: [
     {"id":"jeanne","nom":"Jeanne","x":220,"y":60,"photo":"personnages/jeanne.jpg","cadre":[9,20,28],"fiche":"jeanne"},
     {"id":"camille","nom":"Camille","x":380,"y":860,"photo":"personnages/camille.jpg","cadre":[15,10,70],"fiche":"camille"},
     {"id":"vidal","nom":"M. Vidal","x":540,"y":860,"photo":"personnages/vidal.jpg","cadre":[15,10,70],"fiche":"vidal"},
-    {"id":"marcel","nom":"Marcel","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
-    {"id":"louis","nom":"Louis","x":560,"y":60,"fiche":"louis"},
+    {"id":"marcel","nom":"Marcel I","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
+    {"id":"marcel-2","nom":"Marcel II","x":560,"y":60,"fiche":"marcel-2"},
+    {"id":"marcel-3","nom":"Marcel III","x":730,"y":60,"fiche":"marcel-3"},
     {"id":"patrick","nom":"Patrick","x":80,"y":220,"photo":"personnages/patrick-veste.jpg","cadre":[22,8,56],"fiche":"patrick"},
     {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"christiane"},
     {"id":"bruno","nom":"Bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28],"fiche":"bruno"},
@@ -2078,8 +2095,9 @@ window.SITE.arbre = {
     {"a":"vidal","b":"camille","cfr":"présente Lana","cen":"introduces Lana","fr":"M. Vidal présente Lana à Camille.","en":"Mr Vidal introduces Lana to Camille."},
     {"a":"bruno","b":"julie","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Julie.","en":"Bruno founded the company where Julie works.","pli":0},
     {"a":"bruno","b":"andrea","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":210},
-    {"a":"marcel","b":"louis","cfr":"père","cen":"father","fr":"Marcel est le père de Louis.","en":"Marcel is Louis’s father."},
-    {"a":"louis","b":"bruno","cfr":"grand-père","cen":"grandfather","fr":"Louis est le grand-père de Bruno.","en":"Louis is Bruno’s grandfather."},
+    {"a":"marcel","b":"marcel-2","cfr":"père","cen":"father","fr":"Marcel I est le père de Marcel II.","en":"Marcel I is Marcel II’s father."},
+    {"a":"marcel-2","b":"marcel-3","cfr":"père","cen":"father","fr":"Marcel II est le père de Marcel III.","en":"Marcel II is Marcel III’s father."},
+    {"a":"marcel-3","b":"bruno","cfr":"père","cen":"father","fr":"Marcel III est le père de Bruno.","en":"Marcel III is Bruno’s father."},
     {"a":"bruno","b":"laurence","cfr":"mariés","cen":"married","fr":"Bruno et Laurence sont mariés.","en":"Bruno and Laurence are married."},
     {"a":"bruno","b":"chloe","cfr":"père","cen":"father","fr":"Bruno est le père de Chloé.","en":"Bruno is Chloé’s father."},
     {"a":"bruno","b":"noe","cfr":"père","cen":"father","fr":"Bruno est le père de Noé.","en":"Bruno is Noé’s father."},
@@ -2112,7 +2130,7 @@ window.SITE.arbre = {
   ["dylan",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron.","He founded the company where Dylan works. His daughter Chloé is the boss’s secretary there.","Employeur de Dylan, père de Chloé.","Dylan’s employer, Chloé’s father."]],
   ["laurence",["Son mari","Her husband","Son amour de jeunesse, retrouvé en 2016.","Her youthful love, found again in 2016.","Marié à Laurence.","Married to Laurence."]],
   ["noe",["Son père","Noé’s father","Fondateur d’une entreprise à Paris, marié à Laurence.","Founder of a company in Paris, married to Laurence.","Père de Noé et de Chloé.","Father of Noé and Chloé."]],
-  ["marcel",["Son arrière-petit-fils","His great-grandson","Héritier de la fortune bâtie par Louis, le fils de Marcel.","Heir to the fortune built by Louis, Marcel’s son.","Petit-fils de Louis.","Louis’s grandson."]]
+  ["marcel",["Son arrière-petit-fils","His great-grandson","Héritier de la fortune bâtie par Marcel II, le fils de Marcel I.","Heir to the fortune built by Marcel II, Marcel I’s son.","Petit-fils de Marcel II.","Marcel II’s grandson."]]
 ].forEach(([id, [roleFr, roleEn, texteFr, texteEn, lienFr, lienEn]]) => {
   const p = window.SITE.personnages.find(x => x.id === id), en = window.SITE.personnagesEn[id];
   p.autres = p.autres || []; en.autres = en.autres || [];
@@ -2125,8 +2143,12 @@ window.SITE.arbre = {
 (() => {
   const p = window.SITE.personnages.find(x => x.id === "bruno"), en = window.SITE.personnagesEn.bruno;
   p.autres = p.autres || []; en.autres = en.autres || [];
-  p.autres.push({ nom: "Marcel", age: "39 ans en 1925", role: "Son arrière-grand-père", photo: "personnages/marcel.jpg", alt: "Portrait de Marcel", texte: "Soldat de 1914, puis artiste de cabaret à Paris sous le nom de Madeleine.", liens: "Père de Louis, le grand-père de Bruno.", fiche: "marcel" });
-  en.autres.push({ age: "39 in 1925", role: "His great-grandfather", texte: "A soldier in 1914, then a cabaret artist in Paris under the name Madeleine.", liens: "Father of Louis, Bruno’s grandfather." });
+  p.autres.push({ nom: "Marcel Le Goff (I)", age: "39 ans en 1925", role: "Son arrière-grand-père", photo: "personnages/marcel.jpg", alt: "Portrait de Marcel", texte: "Soldat de 1914, puis artiste de cabaret à Paris sous le nom de Madeleine.", liens: "Père de Marcel II, le grand-père de Bruno.", fiche: "marcel" });
+  p.autres.push({ nom: "Marcel Le Goff (II)", age: "", role: "Son grand-père", photo: "", alt: "", texte: "Il a fondé la fortune familiale dans le transport à Nantes.", liens: "Fils de Marcel I, père de Marcel III.", fiche: "marcel-2" });
+  p.autres.push({ nom: "Marcel Le Goff (III)", age: "", role: "Son père", photo: "", alt: "", texte: "Il reprend les affaires familiales dans les années 1970.", liens: "Fils de Marcel II, père de Bruno.", fiche: "marcel-3" });
+  en.autres.push({ age: "39 in 1925", role: "His great-grandfather", texte: "A soldier in 1914, then a cabaret artist in Paris under the name Madeleine.", liens: "Father of Marcel II, Bruno’s grandfather." });
+  en.autres.push({ role: "His grandfather", texte: "He built the family fortune in transport in Nantes.", liens: "Son of Marcel I, father of Marcel III." });
+  en.autres.push({ role: "His father", texte: "He took over the family business in the 1970s.", liens: "Son of Marcel II, father of Bruno." });
 })();
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
