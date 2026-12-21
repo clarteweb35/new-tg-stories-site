@@ -647,8 +647,13 @@ window.SITE = {
       "nom": "Chloé",
       "age": "26 ans",
       "accroche": "Secrétaire le jour, fille de Bruno.",
-      "vignette": "personnages/chloe.jpg",
+      "vignette": "personnages/chloe-portrait.jpg",
       "photos": [
+        {
+          "src": "personnages/chloe-portrait.jpg",
+          "alt": "Chloé, portrait : longue chevelure blonde, yeux bleu-vert, taches de rousseur",
+          "legende": "Chloé, le portrait"
+        },
         {
           "src": "personnages/chloe.jpg",
           "alt": "Chloé, longue chevelure blonde ondulée, robe rouge cerise",
@@ -1098,6 +1103,10 @@ window.SITE = {
       "accroche": "A secretary by day, Bruno’s daughter.",
       "age": "26 years old",
       "photos": [
+        {
+          "alt": "Chloé, portrait: long blond hair, blue-green eyes, freckles",
+          "legende": "Chloé, close-up"
+        },
         {
           "alt": "Chloé, long wavy blond hair, cherry-red dress",
           "legende": "Chloé"
