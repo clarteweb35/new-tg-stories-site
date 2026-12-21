@@ -169,6 +169,7 @@ window.SITE = {
         { src: "personnages/lana-selfie-3.jpg", fr: "Au bar, un verre à la main", en: "At the bar, drink in hand" },
         { src: "personnages/lana-selfie-4.jpg", fr: "Au bar avec Théo", en: "At the bar with Théo" },
         { src: "personnages/lana-selfie-5.jpg", fr: "Premier selfie avec Lucas", en: "First selfie with Lucas" },
+        { src: "personnages/lana-selfie-7.jpg", fr: "Sur la piste avec Lucas", en: "On the dance floor with Lucas" },
         { src: "personnages/lana-selfie-6.jpg", fr: "Au vestiaire avec Théo, Chloé et Lucas", en: "At the cloakroom with Théo, Chloé and Lucas" }
       ] },
       documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
