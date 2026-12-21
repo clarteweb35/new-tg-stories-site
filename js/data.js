@@ -248,17 +248,7 @@ window.SITE = {
           "src": "personnages/noe.jpg",
           "alt": "Noé, cheveux bruns mi-longs, lunettes, pull gris",
           "legende": "Noé"
-        }, { "src": "personnages/noe-pied.jpg", "alt": "Noé en pied, pull gris, pantalon sombre et baskets", "legende": "Noé, en pied" },
-        {
-          "src": "personnages/jade.jpg",
-          "alt": "Jade, longue chevelure blonde, robe fuchsia en velours",
-          "legende": "Jade"
-        },
-        {
-          "src": "personnages/jade-scene.jpg",
-          "alt": "Jade en tenue de scène rose, plumes et strass",
-          "legende": "Jade sur scène"
-        }
+        }, { "src": "personnages/noe-pied.jpg", "alt": "Noé en pied, pull gris, pantalon sombre et baskets", "legende": "Noé, en pied" }
       ],
       "infos": [
         [
@@ -639,14 +629,6 @@ window.SITE = {
           "alt": "Noé, shoulder-length dark hair, glasses, grey sweater",
       "legende": "Noé" }, { "alt": "Noé full length, grey sweater, dark trousers and trainers",
           "legende": "Noé, full length"
-        },
-        {
-          "alt": "Jade, long blond hair, fuchsia velvet dress",
-          "legende": "Jade"
-        },
-        {
-          "alt": "Jade in a pink stage costume with feathers and rhinestones",
-          "legende": "Jade on stage"
         }
       ],
       "infos": [
