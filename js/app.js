@@ -49,6 +49,54 @@ document.querySelectorAll("#alaune [data-id]").forEach(a => {
   if (r) a.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, a); });
 });
 
+// Tirage au sort en évitant le résultat précédent. Seul le dernier choix est gardé, dans le navigateur (ni cookie ni envoi).
+function tirer(liste, cle, id) {
+  let avant = null;
+  try { avant = localStorage.getItem(cle); } catch {}
+  const choix = liste.filter(x => id(x) !== avant);
+  const pris = (choix.length ? choix : liste)[Math.floor(Math.random() * (choix.length || liste.length))];
+  try { localStorage.setItem(cle, id(pris)); } catch {}
+  return pris;
+}
+
+// « À la une » : un roman-photo différent à chaque visite (sans JavaScript, celui de data.js reste affiché)
+const une = document.querySelector("#alaune .featured");
+if (une && S.romans.length > 1) {
+  const r = tirer(S.romans, "alaune", x => x.id), lien = "histoires/" + r.id + "/";
+  const img = une.querySelector(".media img");
+  img.src = r.couverture; img.alt = "Couverture de « " + r.titre + " »";
+  une.querySelectorAll("[data-id]").forEach(a => {
+    const neuf = a.cloneNode(true); // retire le clic de l'ancien roman
+    neuf.href = lien; neuf.dataset.id = r.id;
+    neuf.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, neuf); });
+    a.replaceWith(neuf);
+  });
+  une.querySelector(".kicker").textContent = "Roman-photo · " + r.planches.length + " planches";
+  une.querySelector("h3").textContent = r.titre;
+  une.querySelector(".body p:not(.kicker):not(.actions)").textContent = r.description;
+}
+
+// « Au hasard » : une photo nette d'un des albums ; un clic ouvre l'histoire à cette photo
+const photos = S.romans.flatMap(r => r.planches.map((p, i) => ({ r, p, i })))
+  .filter(({ r, p, i }) => !p.floutee && !p.liens && !(S.cartons[r.id] || []).includes(i + 1));
+const hasard = $("#hasard");
+if (photos.length) {
+  hasard.hidden = false;
+  hasard.innerHTML = '<h2>Au hasard</h2><figure class="hasard"><a class="media" title="Lire l’histoire à partir de cette photo"><img alt=""><span class="ia-tag">Généré par IA</span></a><figcaption><strong></strong><span></span></figcaption><button type="button" class="hasard-autre">🎲 Une autre photo</button></figure>';
+  const a = hasard.querySelector("a"), img = a.querySelector("img");
+  let photo;
+  const montrer = () => {
+    photo = tirer(photos, "hasard", x => x.p.image);
+    img.src = photo.p.image; img.alt = "Image générée par IA. " + (photo.p.alt || photo.p.legende || "");
+    a.href = "#" + photo.r.id + "/" + (photo.i + 1);
+    hasard.querySelector("strong").textContent = photo.r.titre;
+    hasard.querySelector("figcaption span").textContent = "Photo " + (photo.i + 1) + " sur " + photo.r.planches.length;
+  };
+  a.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(photo.r, a, photo.i); });
+  hasard.querySelector("button").addEventListener("click", montrer);
+  montrer();
+}
+
 // Compteurs : petite animation de 0 à la valeur (le HTML contient déjà la valeur finale)
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.querySelectorAll(".stats b[data-n]").forEach(b => {

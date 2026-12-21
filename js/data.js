@@ -472,5 +472,13 @@ window.SITE.romans.forEach(r => {
   });
 });
 
+// Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
+// À compléter quand on ajoute un roman-photo.
+window.SITE.cartons = {
+  "dylan-ne-travaille-pas": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27],
+  "lana-premier-jour-au-bureau": [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 37, 39, 41],
+  "elle-est-rentree-plus-tot-v3": [35]
+};
+
 // Dernière planche « page cliquable » : l'image est suivie des boutons Fanvue et MYM (pas d'écran de fin générique).
 window.SITE.romans.forEach(r => { if (r.id === "dylan-ne-travaille-pas" || r.id === "lana-premier-jour-au-bureau") r.planches[r.planches.length - 1].liens = true; });

@@ -199,3 +199,11 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .car-points{display:flex;justify-content:center;gap:.4rem;margin-top:.6rem}
 .car-points button{width:.6rem;height:.6rem;border-radius:50%;border:0;padding:0;background:#ffffff40;cursor:pointer}
 .car-points button[aria-current="true"]{background:#e86aa0;transform:scale(1.25)}
+
+.hasard{margin:0 auto;max-width:360px;text-align:center}
+.hasard .media{position:relative;display:block;aspect-ratio:3/4;background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hasard .media img{width:100%;height:100%;object-fit:contain;display:block}
+.hasard figcaption{display:flex;flex-direction:column;margin:.7rem 0;color:var(--mut);font-size:.92rem}
+.hasard figcaption strong{color:var(--txt);font-size:1.05rem}
+.hasard-autre{font:inherit;cursor:pointer;background:transparent;color:var(--txt);border:1px solid #ffffff40;border-radius:999px;padding:.6rem 1.2rem}
+.hasard-autre:hover{border-color:var(--acc2);background:#ffffff0d}
