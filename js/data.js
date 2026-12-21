@@ -2071,6 +2071,18 @@ window.SITE.personnagesEn["marcel-3"] = {
   window.SITE.personnagesEn[id].photos = [{ alt: altEn, legende }];
 });
 
+// M. Vidal vient de Nantes et a fréquenté le même lycée que Patrick
+(() => {
+  const trouver = id => window.SITE.personnages.find(x => x.id === id), en = window.SITE.personnagesEn;
+  const vidal = trouver("vidal"), patrick = trouver("patrick");
+  vidal.infos.splice(1, 0, ["Origine", "Nantes"]);
+  en.vidal.infos.splice(1, 0, ["Origin", "Nantes"]);
+  vidal.bio.unshift({ titre: "Nantes.", texte: "Il vient de Nantes et a fréquenté le même lycée que Patrick." });
+  en.vidal.bio.unshift({ titre: "Nantes.", texte: "He comes from Nantes and went to the same high school as Patrick." });
+  patrick.bio[0].texte += " Il a fréquenté le même lycée que M. Vidal.";
+  en.patrick.bio[0].texte += " He went to the same high school as Mr Vidal.";
+})();
+
 // Bruno en 1972
 window.SITE.personnages.find(x => x.id === "bruno").photos.push({ src: "personnages/bruno-1972.jpg", alt: "Bruno en 1972, veste en velours côtelé et pantalon évasé", legende: "Bruno, 1972" });
 (window.SITE.personnagesEn.bruno.photos ||= []).push({ alt: "Bruno in 1972, corduroy jacket and flared trousers", legende: "Bruno, 1972" });
@@ -2106,6 +2118,7 @@ window.SITE.arbre = {
     {"a":"vidal","b":"camille","cfr":"présente Lana","cen":"introduces Lana","fr":"M. Vidal présente Lana à Camille.","en":"Mr Vidal introduces Lana to Camille."},
     {"a":"bruno","b":"julie","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Julie.","en":"Bruno founded the company where Julie works.","pli":0},
     {"a":"bruno","b":"andrea","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":210},
+    {"a":"patrick","b":"vidal","cfr":"même lycée","cen":"same high school","fr":"Patrick et M. Vidal ont fréquenté le même lycée à Nantes.","en":"Patrick and Mr Vidal went to the same high school in Nantes."},
     {"a":"marcel","b":"marcel-2","cfr":"père","cen":"father","fr":"Marcel I est le père de Marcel II.","en":"Marcel I is Marcel II’s father."},
     {"a":"marcel-2","b":"marcel-3","cfr":"père","cen":"father","fr":"Marcel II est le père de Marcel III.","en":"Marcel II is Marcel III’s father."},
     {"a":"marcel-3","b":"bruno","cfr":"père","cen":"father","fr":"Marcel III est le père de Bruno.","en":"Marcel III is Bruno’s father."},
