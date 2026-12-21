@@ -2161,6 +2161,9 @@ window.SITE.arbre = {
     {"a":"julie","b":"andrea","cfr":"en couple","cen":"couple","fr":"Julie et Andréa sont en couple.","en":"Julie and Andréa are a couple."},
     {"a":"camille","b":"julie","cfr":"ex-colocataires","cen":"former flatmates","fr":"Camille et Julie ont été colocataires à Portland.","en":"Camille and Julie were flatmates in Portland."},
     {"a":"julie","b":"sofiane","cfr":"ex","cen":"exes","fr":"Sofiane est un ex de Julie.","en":"Sofiane is Julie’s ex."},
+    {"a":"camille","b":"gabriel","cfr":"Pattaya","cen":"Pattaya","fr":"Camille et Gabriel se rencontrent en vacances à Pattaya.","en":"Camille and Gabriel met on holiday in Pattaya."},
+    {"a":"camille","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Camille et Théo étaient à Pattaya.","en":"Camille and Théo were in Pattaya."},
+    {"a":"gabriel","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Gabriel et Théo étaient à Pattaya.","en":"Gabriel and Théo were in Pattaya."},
     {"a":"julie","b":"malik","cfr":"collègues","cen":"colleagues","fr":"Malik est le collègue de Julie.","en":"Malik is Julie’s colleague."},
     {"a":"andrea","b":"malik","cfr":"découverte","cen":"discovery","fr":"Malik découvre Andréa, avec Julie.","en":"Malik discovers Andréa, along with Julie."},
     {"a":"gabriel","b":"sofiane","cfr":"mentor","cen":"mentor","fr":"Gabriel est le mentor de Sofiane.","en":"Gabriel is Sofiane’s mentor."},
@@ -2252,6 +2255,32 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
     { role: "Her ex", texte: "A barber in Marseille and former actor.", liens: "Julie’s former partner." });
   autour("sofiane", "julie", "Julie", { role: "Son ex", texte: "Chargée de projet marketing à Paris, aujourd’hui en couple avec Andréa.", liens: "Ancienne compagne de Sofiane." },
     { role: "His ex", texte: "A marketing project manager in Paris, now in a relationship with Andréa.", liens: "Sofiane’s former partner." });
+})();
+
+// Vacances à Pattaya : Gabriel et Camille s’y rencontrent, Théo est là aussi
+(() => {
+  const fiche = id => [window.SITE.personnages.find(x => x.id === id), window.SITE.personnagesEn[id]];
+  const bio = (id, texte, texteEn) => {
+    const [p, en] = fiche(id);
+    p.bio.push({ titre: "Pattaya.", texte }); en.bio = en.bio || []; en.bio.push({ titre: "Pattaya.", texte: texteEn });
+  };
+  const autour = (id, autreId, nom, fr, anglais) => {
+    const [p, en] = fiche(id), a = fiche(autreId)[0];
+    p.autres = p.autres || []; en.autres = en.autres || [];
+    while (en.autres.length < p.autres.length) en.autres.push({});
+    p.autres.push(Object.assign({ nom, age: a.age, photo: a.vignette, alt: nom + ", portrait", fiche: autreId }, fr));
+    en.autres.push(anglais);
+  };
+  bio("camille", "C’est pendant des vacances à Pattaya qu’elle rencontre Gabriel. Théo est là aussi.", "She met Gabriel on holiday in Pattaya. Théo was there too.");
+  bio("gabriel", "En vacances à Pattaya, il rencontre Camille. Théo est là aussi.", "On holiday in Pattaya, he met Camille. Théo was there too.");
+  bio("theo", "Il était à Pattaya lors des vacances où Camille et Gabriel se sont rencontrés.", "He was in Pattaya on the holiday where Camille and Gabriel met.");
+  const r = (role, texte, liens) => ({ role, texte, liens });
+  autour("camille", "gabriel", "Gabriel", r("Une rencontre de vacances", "Rencontré à Pattaya.", "Théo était là aussi."), r("A holiday encounter", "Met in Pattaya.", "Théo was there too."));
+  autour("gabriel", "camille", "Camille", r("Une rencontre de vacances", "Rencontrée à Pattaya.", "Théo était là aussi."), r("A holiday encounter", "Met in Pattaya.", "Théo was there too."));
+  autour("camille", "theo", "Théo", r("À Pattaya aussi", "Il était là pendant ces vacances.", "Frère de Dylan."), r("Also in Pattaya", "He was there on that holiday.", "Dylan’s brother."));
+  autour("theo", "camille", "Camille", r("Rencontrée à Pattaya", "Collègue de son frère Dylan.", "A rencontré Gabriel pendant ces vacances."), r("Met in Pattaya", "His brother Dylan’s colleague.", "Met Gabriel on that holiday."));
+  autour("theo", "gabriel", "Gabriel", r("À Pattaya aussi", "Présent lors des mêmes vacances.", "A rencontré Camille là-bas."), r("Also in Pattaya", "There on the same holiday.", "Met Camille there."));
+  autour("gabriel", "theo", "Théo", r("À Pattaya aussi", "Présent lors des mêmes vacances.", "Frère de Dylan."), r("Also in Pattaya", "There on the same holiday.", "Dylan’s brother."));
 })();
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
