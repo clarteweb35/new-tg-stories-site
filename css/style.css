@@ -256,3 +256,10 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .perso-photos figure{aspect-ratio:auto;background:#14131d}
 .perso-photos img{height:auto;aspect-ratio:3/4}
 .perso-photos figcaption{position:static;background:none;padding:.35rem .5rem .45rem}
+
+.blog-page{max-width:760px;margin:0 auto;padding:1rem}
+.blog-page article{display:flex;flex-wrap:wrap;gap:1rem;margin:0 0 2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+.blog-page figure{position:relative;margin:0;width:200px}
+.blog-page img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.blog-page article>div{flex:1 1 260px}
+.blog-page h2{margin:0 0 .2rem}.blog-page .date{margin:0 0 .6rem;color:var(--mut);font-size:.85rem}

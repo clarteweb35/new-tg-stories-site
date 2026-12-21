@@ -62,7 +62,7 @@ ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
 const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}personnages.html">Personnages</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
-const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}betisier.html">Bêtisier</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
+const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}blog.html">Blog</a> · <a href="${prefixe}betisier.html">Bêtisier</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
 for (const r of romans) {
@@ -180,7 +180,7 @@ if (persos.length) {
 <script type="application/ld+json">${json(ld)}</script>
 <link rel="stylesheet" href="${pre}css/style.css"></head>
 <body>
-<header><a class="logo" href="${pre}">${e(NOM)}</a><a class="nav" href="${pre}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${pre}a-propos.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+<header><a class="logo" href="${pre}">${e(NOM)}</a><a class="nav" href="${pre}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a><a class="nav" href="${pre}a-propos.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
   };
   const pied = (l, pre, grilleRel) => { const T = TXT[l]; return `<footer>© ${e(NOM)} · ${T.pied} · <a href="${grilleRel}">${T.nav[1]}</a> · <a href="${grilleRel.replace("personnages.html", "betisier.html")}">${l === "en" ? "Bloopers" : "Bêtisier"}</a> · <a href="${pre}a-propos.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}${l === "en" ? " (FR)" : ""}</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${pre}mentions-legales.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.legal}${l === "en" ? " (FR)" : ""}</a></footer>`; };
 
@@ -216,11 +216,11 @@ ${pied(l, pre, "personnages.html")}
     "Lucas": "lucas", "Jeanne": "jeanne", "Camille": "camille", "M. Vidal": "vidal", "Mr Vidal": "vidal", "Élias": "elias", "Élia": "elias"
   };
   const reNoms = new RegExp("(?<![\\p{L}-])(" + Object.keys(NOMS).sort((a, b) => b.length - a.length).map(x => x.replace(/\./g, "\\.")).join("|") + ")(?![\\p{L}-])", "gu");
-  const mailler = (texte, moi, vus) => e(texte).replace(reNoms, nom => {
+  const mailler = (texte, moi, vus, vers = "../") => e(texte).replace(reNoms, nom => {
     const id = NOMS[nom];
     if (id === moi || vus.has(id) || !persos.some(p => p.id === id)) return nom;
     vus.add(id);
-    return `<a href="../${id}/">${nom}</a>`;
+    return `<a href="${vers}${id}/">${nom}</a>`;
   });
 
   for (const l of ["fr", "en"]) {
@@ -246,6 +246,26 @@ ${pied(l, preG, "personnages.html")}
 </body></html>
 `;
     ecrire((l === "en" ? "en/" : "") + "personnages.html", grille);
+
+    // Blog
+    if ((S.blog || []).length) {
+      const en = l === "en", urlBlog = base + (en ? "en/" : "") + "blog.html";
+      const titre = "Blog — " + NOM, desc = en ? "News from the New TG Stories universe: characters, family ties and behind the photo stories." : "Les nouvelles de l’univers New TG Stories : personnages, liens et coulisses des romans-photos.";
+      const jour = d => new Date(d + "T12:00:00Z").toLocaleDateString(en ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      const ldB = { "@context": "https://schema.org", "@type": "Blog", url: urlBlog, name: titre, inLanguage: T.ld, blogPost: S.blog.map(b => ({ "@type": "BlogPosting", headline: (en ? b.en : b).titre, datePublished: b.date, url: urlBlog + "#" + b.id, image: base + b.image })) };
+      const autreB = { abs: base + (en ? "" : "en/") + "blog.html", rel: en ? "../blog.html" : "en/blog.html" };
+      const page = tete(l, titre, desc, urlBlog, base + S.blog[0].image, ldB, preG, "website", autreB, "personnages.html") + `
+<main class="blog-page">
+<h1>Blog</h1>
+<p class="intro">${e(desc)}</p>
+${S.blog.map(b => { const x = en ? b.en : b, vus = new Set(); return `<article id="${e(b.id)}"><figure><img loading="lazy" width="270" height="360" alt="${e(x.titre)}" src="${preG}${e(b.image)}"><span class="ia-tag">${T.tag}</span></figure><div><h2>${e(x.titre)}</h2><p class="date"><time datetime="${e(b.date)}">${e(jour(b.date))}</time></p>${x.texte.map(p => `<p>${mailler(p, "", vus, "personnage/")}</p>`).join("")}</div></article>`; }).join("\n")}
+<p class="notice-ia">${T.notice}</p>
+</main>
+${pied(l, preG, "personnages.html")}
+</body></html>
+`;
+      ecrire((en ? "en/" : "") + "blog.html", page);
+    }
 
     // Fiches
     for (const p of vs) {
@@ -312,6 +332,8 @@ const pages = [
   ...(S.personnages || []).map(p => ({ loc: base + "personnage/" + p.id + "/", prio: "0.5" })),
   { loc: base + "en/personnages.html", prio: "0.5" },
   ...(S.personnages || []).map(p => ({ loc: base + "en/personnage/" + p.id + "/", prio: "0.4" })),
+  { loc: base + "blog.html", prio: "0.6" },
+  { loc: base + "en/blog.html", prio: "0.5" },
   { loc: base + "betisier.html", prio: "0.5" },
   { loc: base + "en/betisier.html", prio: "0.4" },
   { loc: base + "a-propos.html", prio: "0.6" },
@@ -329,6 +351,7 @@ ${NOM} publie des films et des romans-photos de fiction réalisés par intellige
 ## Pages
 - [Accueil](${base}): films et romans-photos
 - [Personnages](${base}personnages.html): Andréa (Adrien), Patrick et Dylan (Lana) et leurs proches, bio et photos (version anglaise : ${base}en/personnages.html)
+- [Blog](${base}blog.html): les nouvelles de l’univers
 - [Bêtisier](${base}betisier.html): les ratés de l’IA pendant la création des histoires
 - [À propos](${base}a-propos.html): qui, quoi, comment, questions fréquentes
 - [Mentions légales](${base}mentions-legales.html)
