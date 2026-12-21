@@ -50,6 +50,20 @@
     return { l, t };
   });
 
+  // Étiquettes : la nature du lien, écrite sur le trait de la personne choisie (ajoutées après les pastilles pour rester lisibles).
+  const etiquettes = s("g", { class: "etiquettes" });
+  const etiqueter = liens => {
+    etiquettes.textContent = "";
+    liens.forEach(({ l }) => {
+      const a = parId[l.a], b = parId[l.b], texte = en ? l.cen : l.cfr;
+      if (!texte) return;
+      const u = l.a === choisi ? 0.52 : 0.48, v = 1 - u, cx = (a.x + b.x) / 2, cy = (a.y + b.y) / 2 + (l.pli || 0);
+      const t = s("text", { class: "etiquette", x: v * v * a.x + 2 * v * u * cx + u * u * b.x, y: v * v * a.y + 2 * v * u * cy + u * u * b.y });
+      t.textContent = texte;
+      etiquettes.append(t);
+    });
+  };
+
   const R = 40;
   const noeuds = A.personnes.map(p => {
     const g = s("g", { class: "noeud" + (p.id === ici ? " ici" : ""), transform: `translate(${p.x} ${p.y})`, tabindex: "0", role: "button", "aria-pressed": "false", "aria-label": p.nom });
@@ -71,6 +85,7 @@
     return { p, g };
   });
 
+  svg.append(etiquettes);
   const cadre = document.createElement("div"); cadre.className = "arbre-cadre"; cadre.append(svg);
   const detail = document.createElement("div"); detail.className = "arbre-detail"; detail.setAttribute("aria-live", "polite");
   let choisi = null;
@@ -85,6 +100,7 @@
       g.classList.toggle("choisi", p.id === choisi);
       g.setAttribute("aria-pressed", String(p.id === choisi));
     });
+    etiqueter(choisi ? liens : []);
     detail.textContent = "";
     if (!choisi) { detail.textContent = T.choisir; return; }
     const p = parId[choisi], titre = document.createElement("h3"), liste = document.createElement("ul");

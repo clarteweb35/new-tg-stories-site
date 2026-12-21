@@ -247,3 +247,10 @@ footer a{color:var(--mut)}footer a:hover{color:var(--txt)}
 .betisier .ia-tag{top:.5rem;right:.5rem}
 .betisier h2{font-size:1.05rem;margin:.7rem 0 .4rem}
 .betisier p{font-size:.9rem;margin:.3rem 0;color:var(--mut)}
+
+/* Arbre : nature du lien écrite sur le trait */
+.arbre .etiquette{fill:#fff;font-size:15px;font-weight:700;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#2a1b3d;stroke-width:6px;stroke-linejoin:round;pointer-events:none}
+/* Fiches : légende sous la photo, pour ne pas masquer le filigrane */
+.perso-photos figure{aspect-ratio:auto;background:#14131d}
+.perso-photos img{height:auto;aspect-ratio:3/4}
+.perso-photos figcaption{position:static;background:none;padding:.35rem .5rem .45rem}
