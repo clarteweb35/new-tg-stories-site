@@ -514,11 +514,865 @@ window.SITE = {
       "histoires": [],
       "carrousel": [],
       "autres": []
+    },
+    {
+      "id": "julie",
+      "nom": "Julie",
+      "age": "29 ans",
+      "accroche": "La compagne d’Andréa.",
+      "vignette": "personnages/julie.jpg",
+      "photos": [
+        {
+          "src": "personnages/julie.jpg",
+          "alt": "Portrait de Julie, cheveux châtains ondulés",
+          "legende": "Julie"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "29 ans"
+        ],
+        [
+          "Vit à",
+          "Paris"
+        ],
+        [
+          "Métier",
+          "Chargée de projet marketing dans l’entreprise fondée par Bruno"
+        ],
+        [
+          "Situation",
+          "En couple avec Andréa"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "La découverte.",
+          "texte": "Un après-midi, elle rentre plus tôt que prévu avec son collègue Malik et découvre Andréa. Après la surprise, elle demande son prénom et s’assoit pour parler."
+        }
+      ],
+      "histoires": [
+        "elle-est-rentree-plus-tot-v3"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "malik",
+      "nom": "Malik",
+      "age": "32 ans",
+      "accroche": "Collègue de Julie, musicien venu de Marseille.",
+      "vignette": "personnages/malik.jpg",
+      "photos": [
+        {
+          "src": "personnages/malik.jpg",
+          "alt": "Portrait de Malik, barbe soignée, chemise bleu marine",
+          "legende": "Malik"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "32 ans"
+        ],
+        [
+          "Origine",
+          "Marseille"
+        ],
+        [
+          "Métier",
+          "Directeur artistique, collègue de Julie"
+        ],
+        [
+          "Passions",
+          "Musique et photographie"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "La rencontre.",
+          "texte": "Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance."
+        },
+        {
+          "titre": "La musique.",
+          "texte": "Avec Gabriel et Lucas, ses amis de Marseille, il partage un projet musical."
+        }
+      ],
+      "histoires": [
+        "elle-est-rentree-plus-tot-v3"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "christiane",
+      "nom": "Christiane",
+      "age": "",
+      "accroche": "La mère de Chloé et la femme de Patrick.",
+      "vignette": "personnages/christine.jpg",
+      "photos": [
+        {
+          "src": "personnages/christine.jpg",
+          "alt": "Portrait de Christiane, cheveux mi-longs, chemisier clair",
+          "legende": "Christiane"
+        }
+      ],
+      "infos": [
+        [
+          "Famille",
+          "Mère de Chloé et d’autres enfants"
+        ],
+        [
+          "Situation",
+          "Mariée à Patrick"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Sa famille.",
+          "texte": "Elle a eu Chloé très jeune, puis d’autres enfants avec Patrick."
+        },
+        {
+          "titre": "La confidence.",
+          "texte": "Elle connaît depuis des années le jardin secret de Patrick et le respecte totalement."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "chloe",
+      "nom": "Chloé",
+      "age": "26 ans",
+      "accroche": "Secrétaire le jour, fille de Bruno.",
+      "vignette": "personnages/chloe.jpg",
+      "photos": [
+        {
+          "src": "personnages/chloe.jpg",
+          "alt": "Chloé, longue chevelure blonde ondulée, robe rouge cerise",
+          "legende": "Chloé"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "26 ans"
+        ],
+        [
+          "Métier",
+          "Secrétaire du patron dans l’entreprise fondée par Bruno"
+        ],
+        [
+          "Famille",
+          "Fille de Bruno et de Christiane, demi-sœur de Noé"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Au travail.",
+          "texte": "Son père l’a fait embaucher comme secrétaire du dirigeant."
+        },
+        {
+          "titre": "Au club.",
+          "texte": "Un soir, elle rencontre Théo et finit la nuit à rire avec lui, Dylan et Lucas."
+        }
+      ],
+      "histoires": [
+        "lana-une-nuit-en-club"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "theo",
+      "nom": "Théo",
+      "age": "29 ans",
+      "accroche": "Le frère de Dylan, son premier soutien.",
+      "vignette": "personnages/theo.jpg",
+      "photos": [
+        {
+          "src": "personnages/theo.jpg",
+          "alt": "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu",
+          "legende": "Théo"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "29 ans"
+        ],
+        [
+          "Origine",
+          "Portland, Oregon"
+        ],
+        [
+          "Vit à",
+          "Paris, depuis trois ans"
+        ],
+        [
+          "Métier",
+          "Responsable de salle dans un restaurant du 11e"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Le grand frère.",
+          "texte": "Il a aidé Dylan à s’installer à Paris et le soutient sans réserve."
+        },
+        {
+          "titre": "L’entremetteur.",
+          "texte": "C’est lui qui présente Lucas à Lana, sans prévenir ni l’un ni l’autre."
+        }
+      ],
+      "histoires": [
+        "lana-une-nuit-en-club"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "lucas",
+      "nom": "Lucas",
+      "age": "32 ans",
+      "accroche": "Architecte d’intérieur et musicien.",
+      "vignette": "personnages/lucas.jpg",
+      "photos": [
+        {
+          "src": "personnages/lucas.jpg",
+          "alt": "Portrait de Lucas, barbe courte soignée, blazer anthracite",
+          "legende": "Lucas"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "32 ans"
+        ],
+        [
+          "Origine",
+          "Marseille"
+        ],
+        [
+          "Métier",
+          "Architecte d’intérieur indépendant"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "La rencontre.",
+          "texte": "Ami de Théo, il fait la connaissance de Lana un soir dans un club."
+        },
+        {
+          "titre": "La musique.",
+          "texte": "Avec Gabriel et Malik, il partage un projet musical."
+        }
+      ],
+      "histoires": [
+        "lana-une-nuit-en-club"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "louis",
+      "nom": "Louis",
+      "age": "",
+      "accroche": "Parti de rien, il a fondé la fortune familiale.",
+      "vignette": "",
+      "photos": [],
+      "infos": [
+        [
+          "Origine",
+          "Loire-Inférieure"
+        ],
+        [
+          "Activité",
+          "Transport routier et logistique portuaire à Nantes"
+        ],
+        [
+          "Famille",
+          "Fils de Marcel et de Jeanne, grand-père de Bruno"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "L’enfance.",
+          "texte": "Élevé par ses grands-parents laboureurs, il apprend la mécanique à 14 ans."
+        },
+        {
+          "titre": "L’ascension.",
+          "texte": "Premier camion en 1932, entreprise de transport en 1936, forte croissance après la guerre."
+        },
+        {
+          "titre": "L’héritage.",
+          "texte": "Dans les années 1970, il transmet peu à peu ses affaires à son fils, le père de Bruno."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "jeanne",
+      "nom": "Jeanne",
+      "age": "",
+      "accroche": "L’épouse de Marcel.",
+      "vignette": "personnages/jeanne.jpg",
+      "photos": [
+        {
+          "src": "personnages/jeanne.jpg",
+          "alt": "Jeanne en robe de mariée en dentelle, bouquet blanc",
+          "legende": "Jeanne, le jour du mariage"
+        }
+      ],
+      "infos": [
+        [
+          "Époque",
+          "1888-1910"
+        ],
+        [
+          "Origine",
+          "Saint-Mars-du-Désert"
+        ],
+        [
+          "Situation",
+          "Mariée à Marcel en 1909"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Une vie brève.",
+          "texte": "Née Jeanne Marie Renaud, elle épouse Marcel à Saint-Mars-du-Désert. Elle meurt des suites de son accouchement, laissant un fils, Louis."
+        }
+      ],
+      "histoires": [],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "camille",
+      "nom": "Camille",
+      "age": "32 ans",
+      "accroche": "La collègue qui accueille Lana.",
+      "vignette": "personnages/camille.jpg",
+      "photos": [
+        {
+          "src": "personnages/camille.jpg",
+          "alt": "Portrait de Camille, cheveux châtains courts, pull moutarde",
+          "legende": "Camille"
+        },
+        {
+          "src": "personnages/camille-pied.jpg",
+          "alt": "Camille en pied, pull moutarde et jean",
+          "legende": "En pied"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "32 ans"
+        ],
+        [
+          "Vit à",
+          "Paris"
+        ],
+        [
+          "Travail",
+          "Dans la même entreprise que Lana"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Le premier jour.",
+          "texte": "Sourire facile, elle apporte un café à Lana puis l’invite à déjeuner. La peur recule."
+        }
+      ],
+      "histoires": [
+        "lana-premier-jour-au-bureau"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "vidal",
+      "nom": "M. Vidal",
+      "age": "50 ans",
+      "accroche": "Le manager au ton posé.",
+      "vignette": "personnages/vidal.jpg",
+      "photos": [
+        {
+          "src": "personnages/vidal.jpg",
+          "alt": "Portrait de M. Vidal, cheveux poivre et sel, chemise bleue",
+          "legende": "M. Vidal"
+        },
+        {
+          "src": "personnages/vidal-pied.jpg",
+          "alt": "M. Vidal en pied, chemise bleue et pantalon gris",
+          "legende": "En pied"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "50 ans"
+        ],
+        [
+          "Métier",
+          "Manager de Lana"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "L’accueil.",
+          "texte": "Il accueille Lana simplement, par son prénom, et la présente à Camille."
+        }
+      ],
+      "histoires": [
+        "lana-premier-jour-au-bureau"
+      ],
+      "carrousel": [],
+      "autres": []
+    },
+    {
+      "id": "elias",
+      "nom": "Élias",
+      "alias": "Élia",
+      "age": "environ 25 ans",
+      "accroche": "Une gorgée, et Élias devient Élia.",
+      "vignette": "personnages/elias.jpg",
+      "photos": [
+        {
+          "src": "personnages/elias.jpg",
+          "alt": "Élias, boucles brunes, légère barbe, T-shirt noir",
+          "legende": "Élias"
+        },
+        {
+          "src": "personnages/elia.jpg",
+          "alt": "Élia, longues boucles brunes, T-shirt noir",
+          "legende": "Élia"
+        },
+        {
+          "src": "personnages/elia-pied.jpg",
+          "alt": "Élia entourée de rubans violets, débardeur noir et short",
+          "legende": "La transformation"
+        }
+      ],
+      "infos": [
+        [
+          "Âge",
+          "environ 25 ans"
+        ],
+        [
+          "Signes",
+          "Yeux bruns, sourcils marqués, cheveux bouclés"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "La maison.",
+          "texte": "Explorateur curieux, il entre dans une maison abandonnée et découvre un passage sous l’escalier."
+        },
+        {
+          "titre": "La fiole.",
+          "texte": "Un liquide violet, une seule gorgée, et Élias devient Élia."
+        }
+      ],
+      "histoires": [
+        "la-fiole-interdite-v2"
+      ],
+      "carrousel": [],
+      "autres": []
     }
   ],
 
   // Version anglaise des personnages (pages /en/). Même clés que « personnages » : traduire les textes, pas les identifiants.
   personnagesEn: {
+    julie: {
+      "accroche": "Andréa’s partner.",
+      "age": "29 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Julie, wavy chestnut hair",
+          "legende": "Julie"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "29"
+        ],
+        [
+          "Lives in",
+          "Paris"
+        ],
+        [
+          "Job",
+          "Marketing project manager at the company founded by Bruno"
+        ],
+        [
+          "Relationship",
+          "With Andréa"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The discovery.",
+          "texte": "One afternoon she comes home early with her colleague Malik and discovers Andréa. After the surprise, she asks her name and sits down to talk."
+        }
+      ],
+      "autres": []
+    },
+    malik: {
+      "accroche": "Julie’s colleague, a musician from Marseille.",
+      "age": "32 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Malik, neat beard, navy shirt",
+          "legende": "Malik"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "32"
+        ],
+        [
+          "Origin",
+          "Marseille"
+        ],
+        [
+          "Job",
+          "Art director, Julie’s colleague"
+        ],
+        [
+          "Passions",
+          "Music and photography"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The meeting.",
+          "texte": "He is with Julie the day she discovers Andréa, and takes it kindly."
+        },
+        {
+          "titre": "Music.",
+          "texte": "With Gabriel and Lucas, his friends from Marseille, he shares a music project."
+        }
+      ],
+      "autres": []
+    },
+    christiane: {
+      "accroche": "Chloé’s mother and Patrick’s wife.",
+      "age": "",
+      "photos": [
+        {
+          "alt": "Portrait of Christiane, shoulder-length hair, light blouse",
+          "legende": "Christiane"
+        }
+      ],
+      "infos": [
+        [
+          "Family",
+          "Mother of Chloé and other children"
+        ],
+        [
+          "Relationship",
+          "Married to Patrick"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Family.",
+          "texte": "She had Chloé very young, then other children with Patrick."
+        },
+        {
+          "titre": "Trust.",
+          "texte": "She has known about Patrick’s secret garden for years and fully respects it."
+        }
+      ],
+      "autres": []
+    },
+    chloe: {
+      "accroche": "A secretary by day, Bruno’s daughter.",
+      "age": "26 years old",
+      "photos": [
+        {
+          "alt": "Chloé, long wavy blond hair, cherry-red dress",
+          "legende": "Chloé"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "26"
+        ],
+        [
+          "Job",
+          "Secretary to the boss at the company founded by Bruno"
+        ],
+        [
+          "Family",
+          "Daughter of Bruno and Christiane, Noé’s half-sister"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "At work.",
+          "texte": "Her father got her hired as the boss’s secretary."
+        },
+        {
+          "titre": "At the club.",
+          "texte": "One evening she meets Théo and ends the night laughing with him, Dylan and Lucas."
+        }
+      ],
+      "autres": []
+    },
+    theo: {
+      "accroche": "Dylan’s brother and first supporter.",
+      "age": "29 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Théo, wavy brown hair, grey-blue shirt",
+          "legende": "Théo"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "29"
+        ],
+        [
+          "Origin",
+          "Portland, Oregon"
+        ],
+        [
+          "Lives in",
+          "Paris, for three years"
+        ],
+        [
+          "Job",
+          "Floor manager at a restaurant in the 11th arrondissement"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Big brother.",
+          "texte": "He helped Dylan settle in Paris and supports him fully."
+        },
+        {
+          "titre": "Matchmaker.",
+          "texte": "He is the one who introduces Lucas to Lana, without warning either of them."
+        }
+      ],
+      "autres": []
+    },
+    lucas: {
+      "accroche": "Interior architect and musician.",
+      "age": "32 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Lucas, short neat beard, charcoal blazer",
+          "legende": "Lucas"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "32"
+        ],
+        [
+          "Origin",
+          "Marseille"
+        ],
+        [
+          "Job",
+          "Freelance interior architect"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The meeting.",
+          "texte": "A friend of Théo’s, he meets Lana one evening at a club."
+        },
+        {
+          "titre": "Music.",
+          "texte": "He shares a music project with Gabriel and Malik."
+        }
+      ],
+      "autres": []
+    },
+    louis: {
+      "accroche": "He started with nothing and founded the family fortune.",
+      "age": "",
+      "photos": [],
+      "infos": [
+        [
+          "Origin",
+          "Western France"
+        ],
+        [
+          "Business",
+          "Road haulage and port logistics in Nantes"
+        ],
+        [
+          "Family",
+          "Son of Marcel and Jeanne, Bruno’s grandfather"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "Childhood.",
+          "texte": "Raised by his grandparents, farm labourers, he learned mechanics at 14."
+        },
+        {
+          "titre": "The rise.",
+          "texte": "His first truck in 1932, his haulage company in 1936, strong growth after the war."
+        },
+        {
+          "titre": "Legacy.",
+          "texte": "In the 1970s he gradually handed the business to his son, Bruno’s father."
+        }
+      ],
+      "autres": []
+    },
+    jeanne: {
+      "accroche": "Marcel’s wife.",
+      "age": "",
+      "photos": [
+        {
+          "alt": "Jeanne in a lace wedding dress with a white bouquet",
+          "legende": "Jeanne on her wedding day"
+        }
+      ],
+      "infos": [
+        [
+          "Period",
+          "1888-1910"
+        ],
+        [
+          "Origin",
+          "Saint-Mars-du-Désert"
+        ],
+        [
+          "Relationship",
+          "Married Marcel in 1909"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "A short life.",
+          "texte": "Born Jeanne Marie Renaud, she married Marcel in Saint-Mars-du-Désert. She died after childbirth, leaving a son, Louis."
+        }
+      ],
+      "autres": []
+    },
+    camille: {
+      "accroche": "The colleague who welcomes Lana.",
+      "age": "32 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Camille, short chestnut hair, mustard sweater",
+          "legende": "Camille"
+        },
+        {
+          "alt": "Camille full length, mustard sweater and jeans",
+          "legende": "Full length"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "32"
+        ],
+        [
+          "Lives in",
+          "Paris"
+        ],
+        [
+          "Work",
+          "At the same company as Lana"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The first day.",
+          "texte": "With her easy smile, she brings Lana a coffee, then asks her to lunch. The fear recedes."
+        }
+      ],
+      "autres": []
+    },
+    vidal: {
+      "accroche": "A calm, even-voiced manager.",
+      "age": "50 years old",
+      "photos": [
+        {
+          "alt": "Portrait of Mr Vidal, salt-and-pepper hair, blue shirt",
+          "legende": "Mr Vidal"
+        },
+        {
+          "alt": "Mr Vidal full length, blue shirt and grey trousers",
+          "legende": "Full length"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "50"
+        ],
+        [
+          "Job",
+          "Lana’s manager"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The welcome.",
+          "texte": "He welcomes Lana simply, by her name, and introduces her to Camille."
+        }
+      ],
+      "autres": []
+    },
+    elias: {
+      "accroche": "One sip, and Élias becomes Élia.",
+      "age": "about 25",
+      "photos": [
+        {
+          "alt": "Élias, dark curls, light stubble, black T-shirt",
+          "legende": "Élias"
+        },
+        {
+          "alt": "Élia, long dark curls, black T-shirt",
+          "legende": "Élia"
+        },
+        {
+          "alt": "Élia wrapped in violet ribbons, black top and shorts",
+          "legende": "The transformation"
+        }
+      ],
+      "infos": [
+        [
+          "Age",
+          "about 25"
+        ],
+        [
+          "Features",
+          "Brown eyes, strong eyebrows, curly hair"
+        ]
+      ],
+      "bio": [
+        {
+          "titre": "The house.",
+          "texte": "A curious explorer, he enters an abandoned house and finds a passage under the stairs."
+        },
+        {
+          "titre": "The vial.",
+          "texte": "A violet liquid, a single sip, and Élias becomes Élia."
+        }
+      ],
+      "autres": []
+    },
     bruno: {
       "accroche": "An heir, a company founder, and Laurence’s husband.",
       "age": "76 years old",
@@ -1109,26 +1963,33 @@ window.SITE.romans.forEach(r => {
 // Arbre des relations affiché sur les fiches personnages (x sur 1000, y sur 800 ; cadre = visage dans la photo, en % de sa largeur).
 window.SITE.arbre = {
   personnes: [
+    {"id":"jeanne","nom":"Jeanne","x":220,"y":60,"photo":"personnages/jeanne.jpg","cadre":[9,20,28],"fiche":"jeanne"},
+    {"id":"camille","nom":"Camille","x":380,"y":860,"photo":"personnages/camille.jpg","cadre":[15,10,70],"fiche":"camille"},
+    {"id":"vidal","nom":"M. Vidal","x":540,"y":860,"photo":"personnages/vidal.jpg","cadre":[15,10,70],"fiche":"vidal"},
     {"id":"marcel","nom":"Marcel","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
-    {"id":"louis","nom":"Louis","x":560,"y":60},
+    {"id":"louis","nom":"Louis","x":560,"y":60,"fiche":"louis"},
     {"id":"patrick","nom":"Patrick","x":80,"y":220,"photo":"personnages/patrick-veste.jpg","cadre":[22,8,56],"fiche":"patrick"},
-    {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"patrick"},
-    {"id":"bruno","nom":"Bruno","fiche":"bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28]},
+    {"id":"christiane","nom":"Christiane","x":240,"y":220,"photo":"personnages/christine.jpg","cadre":[20,16,60],"fiche":"christiane"},
+    {"id":"bruno","nom":"Bruno","x":500,"y":220,"photo":"personnages/bruno.jpg","cadre":[24,8,28],"fiche":"bruno"},
     {"id":"laurence","nom":"Laurence","x":720,"y":220,"photo":"personnages/laurence.jpg","cadre":[21,16,66],"fiche":"laurence"},
-    {"id":"chloe","nom":"Chloé","x":320,"y":390,"photo":"personnages/chloe.jpg","cadre":[40,2,22],"fiche":"dylan"},
-    {"id":"noe","nom":"Noé","x":620,"y":390,"photo":"personnages/noe.jpg","cadre":[8,16,84],"fiche":"noe"},
+    {"id":"chloe","nom":"Chloé","x":320,"y":390,"photo":"personnages/chloe.jpg","cadre":[40,2,22],"fiche":"chloe"},
+    {"id":"noe","nom":"Noé","x":620,"y":390,"photo":"personnages/noe.jpg","cadre":[8,27,84],"fiche":"noe"},
     {"id":"sofiane","nom":"Sofiane","x":900,"y":390,"photo":"personnages/sofiane.jpg","cadre":[39,1,22],"fiche":"sofiane"},
-    {"id":"theo","nom":"Théo","x":120,"y":540,"photo":"personnages/theo.jpg","cadre":[37,3,32],"fiche":"dylan"},
+    {"id":"theo","nom":"Théo","x":120,"y":540,"photo":"personnages/theo.jpg","cadre":[37,3,32],"fiche":"theo"},
     {"id":"dylan","nom":"Dylan","x":340,"y":560,"photo":"personnages/lana-blonde.jpg","cadre":[15,8,70],"fiche":"dylan"},
-    {"id":"julie","nom":"Julie","x":540,"y":560,"photo":"personnages/julie.jpg","cadre":[17,24,66],"fiche":"andrea"},
+    {"id":"julie","nom":"Julie","x":540,"y":560,"photo":"personnages/julie.jpg","cadre":[17,24,66],"fiche":"julie"},
     {"id":"andrea","nom":"Andréa","x":730,"y":560,"photo":"personnages/andrea-visage.jpg","cadre":[15,10,70],"fiche":"andrea"},
     {"id":"gabriel","nom":"Gabriel","x":900,"y":600,"photo":"personnages/gabriel.jpg","cadre":[36,1,23],"fiche":"gabriel"},
-    {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"dylan"},
-    {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"andrea"}
+    {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"lucas"},
+    {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"malik"}
   ],
   liens: [
+    {"a":"jeanne","b":"marcel","fr":"Marcel épouse Jeanne en 1909.","en":"Marcel married Jeanne in 1909."},
+    {"a":"dylan","b":"camille","fr":"Camille accueille Lana au bureau.","en":"Camille welcomes Lana at the office."},
+    {"a":"dylan","b":"vidal","fr":"M. Vidal est le manager de Lana.","en":"Mr Vidal is Lana’s manager."},
+    {"a":"vidal","b":"camille","fr":"M. Vidal présente Lana à Camille.","en":"Mr Vidal introduces Lana to Camille."},
     {"a":"bruno","b":"julie","fr":"Bruno a fondé l’entreprise où travaille Julie.","en":"Bruno founded the company where Julie works.","pli":0},
-    {"a":"bruno","b":"andrea","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":-60},
+    {"a":"bruno","b":"andrea","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":210},
     {"a":"marcel","b":"louis","fr":"Marcel est le père de Louis.","en":"Marcel is Louis’s father."},
     {"a":"louis","b":"bruno","fr":"Louis est le grand-père de Bruno.","en":"Louis is Bruno’s grandfather."},
     {"a":"bruno","b":"laurence","fr":"Bruno et Laurence sont mariés.","en":"Bruno and Laurence are married."},
@@ -1171,6 +2032,9 @@ window.SITE.arbre = {
   p.autres.push({ nom: "Bruno", age: "76 ans", role: roleFr, photo: "personnages/bruno.jpg", alt: "Portrait de Bruno", texte: texteFr, liens: lienFr, fiche: "bruno" });
   en.autres.push({ role: roleEn, texte: texteEn, liens: lienEn });
 });
+
+// Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
+window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom); if (f) a.fiche = f.id; }));
 
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.

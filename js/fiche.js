@@ -41,7 +41,7 @@
   const ici = zone.dataset.perso, parId = Object.fromEntries(A.personnes.map(p => [p.id, p]));
   const NS = "http://www.w3.org/2000/svg";
   const s = (tag, attrs = {}) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
-  const svg = s("svg", { viewBox: "0 0 1000 800", role: "group", "aria-label": T.arbre });
+  const svg = s("svg", { viewBox: "0 0 1000 945", role: "group", "aria-label": T.arbre });
 
   const traits = A.liens.map(l => {
     const a = parId[l.a], b = parId[l.b], pli = l.pli || 0;
