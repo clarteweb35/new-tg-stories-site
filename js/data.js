@@ -2151,6 +2151,23 @@ window.SITE.arbre = {
   en.autres.push({ role: "His father", texte: "He took over the family business in the 1970s.", liens: "Son of Marcel II, father of Bruno." });
 })();
 
+// La page Personnages ne présente que les personnages travestis et transgenres.
+// Les autres ont leur fiche, ouverte depuis les fiches de ceux-ci.
+window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane", "gabriel", "marcel", "elias"];
+
+// Jeanne sur la fiche de Marcel ; M. Vidal et Camille sur celle de Dylan
+[
+  ["marcel", "jeanne", "Sa femme", "His wife", "Née Jeanne Marie Renaud, elle l’épouse à Saint-Mars-du-Désert et meurt des suites de son accouchement.", "Born Jeanne Marie Renaud, she married him in Saint-Mars-du-Désert and died after giving birth.", "Mariés en 1909.", "Married in 1909."],
+  ["dylan", "vidal", "Son manager", "His manager", "Il accueille Lana simplement, par son prénom, et la présente à Camille.", "He welcomes Lana simply, by her first name, and introduces her to Camille.", "Manager de Lana au bureau.", "Lana’s manager at the office."],
+  ["dylan", "camille", "Sa collègue", "His colleague", "Sourire facile, elle apporte un café à Lana puis l’invite à déjeuner.", "Quick to smile, she brings Lana a coffee and then invites her to lunch.", "Accueille Lana au bureau.", "Welcomes Lana at the office."]
+].forEach(([chez, qui, roleFr, roleEn, texteFr, texteEn, lienFr, lienEn]) => {
+  const p = window.SITE.personnages.find(x => x.id === chez), en = window.SITE.personnagesEn[chez], q = window.SITE.personnages.find(x => x.id === qui);
+  p.autres = p.autres || []; en.autres = en.autres || [];
+  while (en.autres.length < p.autres.length) en.autres.push({});
+  p.autres.push({ nom: q.nom, age: q.age, role: roleFr, photo: q.vignette, alt: q.photos[0].alt, texte: texteFr, liens: lienFr });
+  en.autres.push({ role: roleEn, texte: texteEn, liens: lienEn });
+});
+
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
 window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom); if (f) a.fiche = f.id; }));
 

@@ -221,7 +221,7 @@ ${pied(l, pre, "personnages.html")}
 <h1>${T.h1}</h1>
 <p class="intro">${T.intro}</p>
 <ul class="perso-grille">
-${vs.map(p => `<li><a class="perso-mini" href="personnage/${e(p.id)}/"><span class="vignette">${p.vignette ? `<img loading="lazy" width="360" height="480" alt="${e(p.photos[0].alt)}" src="${preG}${e(p.vignette)}"><span class="ia-tag">${T.tag}</span>` : `<span class="sans-photo" aria-hidden="true">${e(p.nom[0])}</span>`}</span><span class="nom">${e(p.nom)}${p.alias ? ` <small>${e(T.alias(p.alias))}</small>` : ""}</span><span class="acc">${e(p.accroche)}</span></a></li>`).join("\n")}
+${vs.filter(p => !S.grille || S.grille.includes(p.id)).map(p => `<li><a class="perso-mini" href="personnage/${e(p.id)}/"><span class="vignette">${p.vignette ? `<img loading="lazy" width="360" height="480" alt="${e(p.photos[0].alt)}" src="${preG}${e(p.vignette)}"><span class="ia-tag">${T.tag}</span>` : `<span class="sans-photo" aria-hidden="true">${e(p.nom[0])}</span>`}</span><span class="nom">${e(p.nom)}${p.alias ? ` <small>${e(T.alias(p.alias))}</small>` : ""}</span><span class="acc">${e(p.accroche)}</span></a></li>`).join("\n")}
 </ul>
 <p class="notice-ia">${T.notice}</p>
 </main>
