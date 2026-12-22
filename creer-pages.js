@@ -61,7 +61,7 @@ remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}personnages.html">Personnages</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}personnages.html">Personnages</a><a class="nav" href="${prefixe}bd.html">BD</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
 const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}blog.html">Blog</a> · <a href="${prefixe}betisier.html">Bêtisier</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
@@ -180,9 +180,9 @@ if (persos.length) {
 <script type="application/ld+json">${json(ld)}</script>
 <link rel="stylesheet" href="${pre}css/style.css"></head>
 <body>
-<header><a class="logo" href="${pre}">${e(NOM)}</a><a class="nav" href="${pre}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a><a class="nav" href="${pre}a-propos.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+<header><a class="logo" href="${pre}">${e(NOM)}</a><a class="nav" href="${pre}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a><a class="nav" href="${pre}a-propos.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
   };
-  const pied = (l, pre, grilleRel) => { const T = TXT[l]; return `<footer>© ${e(NOM)} · ${T.pied} · <a href="${grilleRel}">${T.nav[1]}</a> · <a href="${grilleRel.replace("personnages.html", "betisier.html")}">${l === "en" ? "Bloopers" : "Bêtisier"}</a> · <a href="${pre}a-propos.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}${l === "en" ? " (FR)" : ""}</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${pre}mentions-legales.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.legal}${l === "en" ? " (FR)" : ""}</a></footer>`; };
+  const pied = (l, pre, grilleRel) => { const T = TXT[l]; return `<footer>© ${e(NOM)} · ${T.pied} · <a href="${grilleRel}">${T.nav[1]}</a> · <a href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a> · <a href="${grilleRel.replace("personnages.html", "betisier.html")}">${l === "en" ? "Bloopers" : "Bêtisier"}</a> · <a href="${pre}a-propos.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}${l === "en" ? " (FR)" : ""}</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${pre}mentions-legales.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.legal}${l === "en" ? " (FR)" : ""}</a></footer>`; };
 
   // Bêtisier : les ratés de l’IA, en français et en anglais
   if ((S.betisier || []).length) for (const l of ["fr", "en"]) {
@@ -267,6 +267,39 @@ ${pied(l, preG, "personnages.html")}
       ecrire((en ? "en/" : "") + "blog.html", page);
     }
 
+    // BD : cases à faire défiler + planches agrandissables
+    if (S.bd && S.bd.planches.length) {
+      const B = S.bd, en = l === "en", urlBd = base + (en ? "en/" : "") + "bd.html";
+      const titre = (en ? B.titreEn : B.titre) + " — " + NOM, desc = en ? B.descEn : B.desc;
+      const nom = p => (en ? p.titreEn : p.titre);
+      const toutes = B.planches.flatMap((p, i) => p.cases.map((c, k) => ({ p, i, k, t: c[en ? 1 : 0] })));
+      const ldBd = { "@context": "https://schema.org", "@type": "ComicStory", url: urlBd, name: en ? B.titreEn : B.titre, inLanguage: T.ld, description: desc, genre: "Comic", isPartOf: { "@type": "WebSite", name: NOM, url: base }, image: B.planches.map((p, i) => base + "bd/" + B.id + "/planche-" + (i + 1) + ".jpg") };
+      const autreBd = { abs: base + (en ? "" : "en/") + "bd.html", rel: en ? "../bd.html" : "en/bd.html" };
+      const L = en
+        ? { h2a: "Panel by panel", aide: "Swipe or use the arrows: each panel is readable on its own. Tap a panel to enlarge it.", h2b: "The full pages", aideB: "Tap a page to read it full size and zoom in.", fiche: "Meet Nicolas and Nikki", planche: "Page", case_: "panel", prec: "Previous", suiv: "Next", intro2: "A work of fiction, partly inspired by real life. Adult characters." }
+        : { h2a: "Case par case", aide: "Faites défiler ou utilisez les flèches : chaque case se lit seule. Touchez une case pour l’agrandir.", h2b: "Les planches en entier", aideB: "Touchez une planche pour la lire en grand et zoomer.", fiche: "Découvrir Nicolas et Nikki", planche: "Planche", case_: "case", prec: "Précédent", suiv: "Suivant", intro2: "Œuvre de fiction, inspirée en partie de la vie. Personnages adultes." };
+      const page = tete(l, titre, desc, urlBd, base + "bd/" + B.id + "/planche-1.jpg", ldBd, preG, "website", autreBd, "personnages.html") + `
+<main class="bd-page">
+<h1>${e(en ? B.titreEn : B.titre)}</h1>
+<p class="intro">${e(desc)} ${e(L.intro2)}</p>
+<p class="actions"><a class="cta" href="personnage/${e(B.fiche)}/">${e(L.fiche)}</a></p>
+<h2>${L.h2a}</h2>
+<p class="car-aide">${L.aide}</p>
+<div class="carrousel bd-cases" data-prec="${e(L.prec)}" data-suiv="${e(L.suiv)}"><ul class="car-piste">${toutes.map(x => `<li><figure><img loading="lazy" width="498" height="750" alt="${e(nom(x.p) + " — " + L.planche.toLowerCase() + " " + (x.i + 1) + ", " + L.case_ + " " + (x.k + 1) + " : " + x.t)}" src="${preG}bd/${e(B.id)}/planche-${x.i + 1}-case-${x.k + 1}.jpg"><span class="ia-tag">${T.tag}</span><figcaption class="car-leg"><b>${L.planche} ${x.i + 1} · ${e(nom(x.p))}</b>${e(L.case_)} ${x.k + 1}/4</figcaption></figure></li>`).join("")}</ul></div>
+<h2>${L.h2b}</h2>
+<p class="car-aide">${L.aideB}</p>
+<ol class="bd-planches">
+${B.planches.map((p, i) => `<li><figure><img loading="lazy" width="1024" height="1536" alt="${e(L.planche + " " + (i + 1) + " : " + nom(p) + " — " + p.cases.map(c => c[en ? 1 : 0]).join(" "))}" src="${preG}bd/${e(B.id)}/planche-${i + 1}.jpg"><span class="ia-tag">${T.tag}</span><figcaption>${L.planche} ${i + 1} · ${e(nom(p))}</figcaption></figure></li>`).join("\n")}
+</ol>
+<p class="notice-ia">${T.notice}</p>
+</main>
+${pied(l, preG, "personnages.html")}
+<script src="${preG}js/carrousel.js"></script><script src="${preG}js/bd.js"></script>
+</body></html>
+`;
+      ecrire((en ? "en/" : "") + "bd.html", page);
+    }
+
     // Fiches
     for (const p of vs) {
       const url = urlFiche(l, p.id), b0 = p.bio[0], desc = p.accroche + " " + (typeof b0 === "string" ? b0 : b0.texte);
@@ -309,6 +342,7 @@ ${histoires.length ? `<h2>${T.lire}</h2>
 <ul>${histoires.map(r => `<li><a href="${preF}histoires/${e(r.id)}/"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${e(r.titre)}</a>${T.suffixeHistoire}</li>`).join("")}</ul>` : ""}
 ${(S.arbre && S.arbre.personnes.some(x => x.id === p.id)) ? `<section class="arbre" data-perso="${e(p.id)}" hidden><h2>${l === "fr" ? "Arbre et relations" : "Family tree and relationships"}</h2></section>` : ""}
 <p class="notice-ia">${T.notice}</p>
+${S.bd && S.bd.fiche === p.id ? `<p class="actions"><a class="cta big" href="../../bd.html">${l === "en" ? "Read the comic" : "Lire la BD"}</a></p>` : ""}
 <p class="actions"><a class="cta big" href="../../personnages.html">${T.tous}</a></p>
 </main>
 ${pied(l, preF, "../../personnages.html")}
@@ -332,6 +366,8 @@ const pages = [
   ...(S.personnages || []).map(p => ({ loc: base + "personnage/" + p.id + "/", prio: "0.5" })),
   { loc: base + "en/personnages.html", prio: "0.5" },
   ...(S.personnages || []).map(p => ({ loc: base + "en/personnage/" + p.id + "/", prio: "0.4" })),
+  { loc: base + "bd.html", prio: "0.7" },
+  { loc: base + "en/bd.html", prio: "0.5" },
   { loc: base + "blog.html", prio: "0.6" },
   { loc: base + "en/blog.html", prio: "0.5" },
   { loc: base + "betisier.html", prio: "0.5" },
@@ -351,6 +387,7 @@ ${NOM} publie des films et des romans-photos de fiction réalisés par intellige
 ## Pages
 - [Accueil](${base}): films et romans-photos
 - [Personnages](${base}personnages.html): Andréa (Adrien), Patrick et Dylan (Lana) et leurs proches, bio et photos (version anglaise : ${base}en/personnages.html)
+- [Nikki, la BD](${base}bd.html): bande dessinée dessinée à la main, Bordeaux 1999, case par case
 - [Blog](${base}blog.html): les nouvelles de l’univers
 - [Bêtisier](${base}betisier.html): les ratés de l’IA pendant la création des histoires
 - [À propos](${base}a-propos.html): qui, quoi, comment, questions fréquentes

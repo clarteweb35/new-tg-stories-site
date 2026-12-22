@@ -2329,15 +2329,19 @@ window.SITE.personnages.push({
     { src: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", legende: "Nicolas, automne 1999" },
     { src: "personnages/nikki.jpg", alt: "Nikki, cheveux roux bouclés, top gris, mini-jupe et bottes noires", legende: "Nikki" }
   ],
-  infos: [["Âge", "20 ans en 1999"], ["Alias", "Nikki"], ["Origine", "Nantes"], ["Vit à", "Bordeaux, dans son premier appartement"], ["Études", "IUT de Bordeaux"], ["Véhicule", "Une Saab 9000 blanche, offerte pour le permis"]],
+  infos: [["Âge", "20 ans en 1999"], ["Alias", "Nikki"], ["Origine", "Nantes"], ["Vit à", "Bordeaux, dans son premier appartement"], ["Études", "IUT de Bordeaux (marketing), promotion 1999"], ["Véhicule", "Une Saab 9000 blanche (immatriculée en Loire-Atlantique), offerte pour le permis"]],
   bio: [
     { titre: "Arrivée à Bordeaux.", texte: "Automne 1999 : Nicolas quitte Nantes pour l’IUT de Bordeaux. Pour la première fois il vit seul, dans un immeuble des années 80 au-dessus d’une crêperie, pendant que le tramway est en chantier sous ses fenêtres." },
     { titre: "Nikki.", texte: "Il s’est déjà travesti en cachette : une garde-robe rangée dans un sac de randonnée, une perruque de magasin de farces. Nikki est le prénom qu’il se donne. Il ne cherche aucune transition médicale : il veut seulement savoir qui il est quand personne ne regarde." },
+    { titre: "Étudiant le jour.", texte: "À l’IUT, Nicolas est juste Nicolas. Son chargé de TP de marketing, Patrick, est nantais comme lui ; son camarade Sofiane, du même âge, est dans la même promotion. Personne ne se doute de rien." },
+    { titre: "Bordeaux-Lac.", texte: "La nuit, Nikki s’aventure jusqu’au grand parking du parc des expositions de Bordeaux-Lac, où les phares tournent autour de sa Saab. Regardée, désirée peut-être, elle se sent parfois réduite à une silhouette." },
     { titre: "Les trois temps.", texte: "L’expérimentation solitaire dans l’appartement, les premières sorties de nuit, puis une féminité plus naturelle et une vraie vie sociale." },
     { titre: "Emma.", texte: "Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas." }
   ],
   histoires: [], carrousel: [],
   autres: [
+    { nom: "Patrick", role: "Chargé de TP de marketing", texte: "27 ans en 1999, nantais comme Nicolas. Une parenthèse avant son retour à la maintenance industrielle.", liens: "Enseigne à Nicolas à l’IUT." },
+    { nom: "Sofiane", role: "Camarade de promotion", texte: "Du même âge que Nicolas, étudiant à l’IUT de Bordeaux.", liens: "Ami de Nicolas, sans rien savoir de Nikki." },
     { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
     { nom: "Petra", role: "L’amie d’Emma", texte: "Britannique, trans, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
     { nom: "Jenny", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
@@ -2346,14 +2350,18 @@ window.SITE.personnages.push({
 window.SITE.personnagesEn.nicolas = {
   photos: [{ alt: "Nicolas, long wavy hair, khaki jacket, navy sweater, backpack and jeans", legende: "Nicolas, autumn 1999" }, { alt: "Nikki, curly red hair, grey top, mini skirt and black boots", legende: "Nikki" }],
   accroche: "A student from Nantes in Bordeaux, discovering Nikki, his other self.", age: "20 years old (in 1999)",
-  infos: [["Age", "20 in 1999"], ["Alias", "Nikki"], ["Origin", "Nantes"], ["Lives in", "Bordeaux, in his first flat"], ["Studies", "IUT de Bordeaux"], ["Vehicle", "A white Saab 9000, a gift for passing his driving test"]],
+  infos: [["Age", "20 in 1999"], ["Alias", "Nikki"], ["Origin", "Nantes"], ["Lives in", "Bordeaux, in his first flat"], ["Studies", "IUT de Bordeaux (marketing), class of 1999"], ["Vehicle", "A white Saab 9000 (registered in Loire-Atlantique), a gift for passing his driving test"]],
   bio: [
     { titre: "Arriving in Bordeaux.", texte: "Autumn 1999: Nicolas leaves Nantes for the IUT in Bordeaux. For the first time he lives alone, in an 80s building above a crêperie, with the tramway under construction below his windows." },
     { titre: "Nikki.", texte: "He has already crossdressed in secret: a wardrobe kept in a hiking bag, a wig from a joke shop. Nikki is the name he gives himself. He seeks no medical transition: he only wants to know who he is when nobody is looking." },
+    { titre: "Student by day.", texte: "At the IUT, Nicolas is just Nicolas. His marketing lab instructor, Patrick, is from Nantes like him; his classmate Sofiane, the same age, is in the same year. Nobody suspects a thing." },
+    { titre: "Bordeaux-Lac.", texte: "At night, Nikki ventures to the big car park of the Bordeaux-Lac exhibition centre, where headlights circle her Saab. Looked at, perhaps desired, she sometimes feels reduced to a silhouette." },
     { titre: "Three stages.", texte: "Solitary experimentation at home, the first nights out, then a more natural femininity and a real social life." },
     { titre: "Emma.", texte: "A British Erasmus student enters his life. She is the first to see Nikki, and perhaps the first to see Nicolas." }
   ],
   autres: [
+    { role: "Marketing lab instructor", texte: "27 in 1999, from Nantes like Nicolas. A parenthesis before going back to industrial maintenance.", liens: "Teaches Nicolas at the IUT." },
+    { role: "Classmate", texte: "The same age as Nicolas, a student at the IUT de Bordeaux.", liens: "Nicolas’s friend, unaware of Nikki." },
     { role: "Erasmus student", texte: "Young Briton, former winner of a transformist beauty contest.", liens: "Attracted to Nicolas." },
     { role: "Emma’s friend", texte: "British, trans, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
     { role: "Emma’s sister", texte: "Emma’s cisgender sister.", liens: "" }
@@ -2387,3 +2395,44 @@ window.SITE.blog = [
     titre: "Le blog est ouvert", texte: ["Vous trouverez ici les nouvelles de l’univers New TG Stories : les personnages, leurs liens et les coulisses des romans-photos.", "Toutes les images sont générées par intelligence artificielle et tous les personnages sont fictifs et adultes."],
     en: { titre: "The blog is open", texte: ["Here you will find news from the New TG Stories universe: the characters, their ties and what goes on behind the photo stories.", "All images are AI-generated and all characters are fictional adults."] } }
 ];
+
+// BD dessinée « Nikki » (Nicolas à Bordeaux, 1999) : planches entières + cases à faire défiler.
+// Pour insérer une planche (ex. la vie d'étudiant), ajouter un objet au bon endroit : les fichiers sont bd/nikki/planche-N.jpg et planche-N-case-K.jpg.
+window.SITE.bd = {
+  id: "nikki", fiche: "nicolas",
+  titre: "Nikki, la BD", titreEn: "Nikki, the comic",
+  desc: "Bordeaux, automne 1999 : Nicolas, 20 ans, vit seul pour la première fois. Une bande dessinée dessinée à la main, case par case, pour adultes.",
+  descEn: "Bordeaux, autumn 1999: Nicolas, 20, lives alone for the first time. A hand-drawn comic for adults, panel by panel.",
+  planches: [
+    { titre: "Nantes–Bordeaux", titreEn: "Nantes to Bordeaux", cases: [
+      ["Nantes, septembre 1999. À vingt ans, je pars faire mon IUT à Bordeaux. — « Appelle-nous en arrivant ! » — « Promis ! »", "Nantes, September 1999. At twenty, I'm leaving for my technical institute in Bordeaux. — “Call us when you arrive!” — “Promise!”"],
+      ["Quatre heures de route. Pour la première fois, je ne dois rien à personne.", "Four hours on the road. For the first time, I owe nothing to anyone."],
+      ["Bordeaux. Les étudiants, les bus, la Porte d’Aquitaine… Ça y est.", "Bordeaux. Students, buses, the Porte d’Aquitaine… This is it."],
+      ["Cours de l’Argonne : un chantier de tramway, une crêperie, et mon premier chez-moi.", "Cours de l’Argonne: a tramway building site, a crêperie, and my first home."]
+    ] },
+    { titre: "Premier chez-moi", titreEn: "My first place", cases: [
+      ["Pour la première fois, je vais vivre seul. — « C’est ici… »", "For the first time, I'm going to live alone. — “This is it…”"],
+      ["Premier étage, côté cour.", "First floor, courtyard side."],
+      ["Vingt mètres carrés. Une baie vitrée, un lit, une kitchenette.", "Twenty square metres. A bay window, a bed, a kitchenette."],
+      ["Et dans mon sac, ce que personne ne sait. — « Enfin chez moi ! »", "And in my bag, what nobody knows. — “Home at last!”"]
+    ] },
+    { titre: "L’autre visage du miroir", titreEn: "The other face in the mirror", cases: [
+      ["Mon sac de randonnée cachait tout ça. Chez mes parents, impossible.", "My hiking bag hid all of this. At my parents’, impossible."],
+      ["Ici, personne ne frappera à ma porte.", "Here, nobody will knock on my door."],
+      ["Voilà Nikki. — « Bon… ça va venir. »", "Meet Nikki. — “Well… it will come.”"],
+      ["Pas crédible. Mais c’est moi.", "Not convincing. But it's me."]
+    ] },
+    { titre: "Le tour du pâté de maisons", titreEn: "Around the block", cases: [
+      ["Il est minuit. Je n’ai jamais osé sortir comme ça.", "It's midnight. I've never dared to go out like this."],
+      ["Si je croise un voisin, je meurs.", "If I meet a neighbour, I'll die."],
+      ["Juste le tour du pâté de maisons. Pas plus.", "Just once around the block. No more."],
+      ["Personne ne m’a regardée. Je recommence demain.", "Nobody looked at me. Tomorrow, again."]
+    ] },
+    { titre: "Dans la lumière des phares", titreEn: "In the glow of the headlights", cases: [
+      ["Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.", "Bordeaux-Lac, one in the morning. I had only heard about it."],
+      ["Je me gare un peu à l’écart. Je regarde, c’est tout.", "I park a little apart. I only watch."],
+      ["Les phares tournent autour de moi. Regardée. Désirée, peut-être.", "Headlights circle around me. Looked at. Desired, perhaps."],
+      ["Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.", "They only see a silhouette. I feel I'm nothing more than that."]
+    ] }
+  ]
+};

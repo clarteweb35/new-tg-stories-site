@@ -16,6 +16,13 @@ const toutes = [];
     if (x.isDirectory()) parcourir(p); else if (/\.jpe?g$/i.test(x.name)) toutes.push(path.relative(__dirname, p).replace(/\\/g, "/"));
   }
 })(path.join(__dirname, "romans"));
+(function parcourir(d) {
+  if (!fs.existsSync(d)) return;
+  for (const x of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, x.name);
+    if (x.isDirectory()) parcourir(p); else if (/\.jpe?g$/i.test(x.name)) toutes.push(path.relative(__dirname, p).replace(/\\/g, "/"));
+  }
+})(path.join(__dirname, "bd"));
 (function parcourir(d) { if (fs.existsSync(d)) for (const x of fs.readdirSync(d)) if (/\.jpe?g$/i.test(x)) toutes.push("personnages/" + x); })(path.join(__dirname, "personnages"));
 (function parcourir(d) { if (fs.existsSync(d)) for (const x of fs.readdirSync(d)) if (/\.jpe?g$/i.test(x)) toutes.push("betisier/" + x); })(path.join(__dirname, "betisier"));
 let n = 0;
