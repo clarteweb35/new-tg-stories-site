@@ -2122,7 +2122,7 @@ window.SITE.arbre = {
     {"id":"chloe","nom":"Chloé","x":320,"y":390,"photo":"personnages/chloe.jpg","cadre":[40,2,22],"fiche":"chloe"},
     {"id":"noe","nom":"Noé","x":620,"y":390,"photo":"personnages/noe.jpg","cadre":[8,27,84],"fiche":"noe"},
     {"id":"sofiane","nom":"Sofiane","x":900,"y":390,"photo":"personnages/sofiane.jpg","cadre":[39,1,22],"fiche":"sofiane"},
-    {"id":"mali","nom":"Mali","x":90,"y":860,"fiche":"mali"},
+    {"id":"ploy","nom":"Ploy","x":90,"y":860,"photo":"personnages/ploy.jpg","cadre":[33,3,26],"fiche":"ploy"},
     {"id":"theo","nom":"Théo","x":120,"y":540,"photo":"personnages/theo.jpg","cadre":[37,3,32],"fiche":"theo"},
     {"id":"dylan","nom":"Dylan","x":340,"y":560,"photo":"personnages/lana-blonde.jpg","cadre":[15,8,70],"fiche":"dylan"},
     {"id":"julie","nom":"Julie","x":540,"y":560,"photo":"personnages/julie.jpg","cadre":[17,24,66],"fiche":"julie"},
@@ -2165,7 +2165,7 @@ window.SITE.arbre = {
     {"a":"camille","b":"gabriel","cfr":"amour","cen":"love","fr":"Camille et Gabriel s’aiment depuis leur rencontre sur la plage de Pattaya.","en":"Camille and Gabriel have been in love since they met on the beach in Pattaya."},
     {"a":"camille","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Camille et Théo étaient à Pattaya.","en":"Camille and Théo were in Pattaya."},
     {"a":"gabriel","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Gabriel et Théo étaient à Pattaya.","en":"Gabriel and Théo were in Pattaya."},
-    {"a":"theo","b":"mali","cfr":"rencontre","cen":"meeting","fr":"Théo rencontre Mali à Pattaya.","en":"Théo meets Mali in Pattaya."},
+    {"a":"theo","b":"ploy","cfr":"rencontre","cen":"meeting","fr":"Théo rencontre Ploy à Pattaya.","en":"Théo meets Ploy in Pattaya."},
     {"a":"julie","b":"malik","cfr":"collègues","cen":"colleagues","fr":"Malik est le collègue de Julie.","en":"Malik is Julie’s colleague."},
     {"a":"andrea","b":"malik","cfr":"découverte","cen":"discovery","fr":"Malik découvre Andréa, avec Julie.","en":"Malik discovers Andréa, along with Julie."},
     {"a":"gabriel","b":"sofiane","cfr":"mentor","cen":"mentor","fr":"Gabriel est le mentor de Sofiane.","en":"Gabriel is Sofiane’s mentor."},
@@ -2275,7 +2275,7 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
   };
   bio("camille", "En vacances à Pattaya, elle rencontre sur la plage un homme calme, sans perruque ni maquillage : Gabriel. C’est au cabaret qu’elle découvre la reine de scène. Leur histoire d’amour commence là.", "On holiday in Pattaya, she met a quiet man on the beach, with no wig and no make-up: Gabriel. Only at the cabaret did she discover the stage queen. Their love story began there.");
   bio("gabriel", "Engagé pour un show à Pattaya, il rencontre Camille sur la plage, hors drag. Elle tombe amoureuse de l’homme avant de découvrir l’artiste.", "Booked for a show in Pattaya, he met Camille on the beach, out of drag. She fell for the man before discovering the artist.");
-  bio("theo", "Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Mali dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère.", "He went to Pattaya with Gabriel. While his friend and Camille were falling in love, he noticed Mali backstage at the cabaret and found that loving someone is not the same as supporting his brother.");
+  bio("theo", "Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Ploy dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère.", "He went to Pattaya with Gabriel. While his friend and Camille were falling in love, he noticed Ploy backstage at the cabaret and found that loving someone is not the same as supporting his brother.");
   const r = (role, texte, liens) => ({ role, texte, liens });
   autour("camille", "gabriel", "Gabriel", r("Son histoire d’amour", "Rencontré sur la plage à Pattaya, hors drag.", "Elle découvre ensuite la reine de scène."), r("Her love story", "Met on the beach in Pattaya, out of drag.", "She discovered the stage queen later."));
   autour("gabriel", "camille", "Camille", r("Son histoire d’amour", "Rencontrée sur la plage à Pattaya.", "Elle a aimé l’homme avant de connaître l’artiste."), r("His love story", "Met on the beach in Pattaya.", "She loved the man before knowing the artist."));
@@ -2285,10 +2285,11 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
   autour("gabriel", "theo", "Théo", r("À Pattaya aussi", "Présent lors des mêmes vacances.", "Frère de Dylan."), r("Also in Pattaya", "There on the same holiday.", "Dylan’s brother."));
 })();
 
-// Mali, rencontrée par Théo au cabaret de Pattaya
+// Ploy (Ploynaphat) Wattana, rencontrée par Théo au cabaret de Pattaya
 window.SITE.personnages.push({
-  id: "mali", nom: "Mali", age: "27 ans", accroche: "Costumière le jour, danseuse les soirs de spectacle.", vignette: "", photos: [],
-  infos: [["Âge", "27 ans"], ["Vit à", "Pattaya, Thaïlande"], ["Métier", "Costumière et danseuse dans un cabaret"]],
+  id: "ploy", nom: "Ploy Wattana", age: "27 ans", accroche: "Costumière le jour, danseuse les soirs de spectacle.", vignette: "personnages/ploy.jpg",
+  photos: [{ src: "personnages/ploy.jpg", alt: "Ploy, longs cheveux noirs, chapeau de paille et robe d’été blanche", legende: "Ploy" }],
+  infos: [["Âge", "27 ans"], ["Nom complet", "Ploynaphat WATTANA (Ploy)"], ["Vit à", "Pattaya, Thaïlande"], ["Métier", "Costumière et danseuse dans un cabaret"]],
   bio: [
     { titre: "Le cabaret.", texte: "Femme trans thaïlandaise (kathoey), elle coud les costumes de scène et monte sur les planches les soirs de spectacle." },
     { titre: "La rencontre.", texte: "Théo la remarque en coulisses. Entre un peu d’anglais et beaucoup de gestes, elle lui fait découvrir son Pattaya : le marché de nuit, la plage à l’aube, sa famille." },
@@ -2296,9 +2297,10 @@ window.SITE.personnages.push({
   ],
   histoires: [], carrousel: [], autres: []
 });
-window.SITE.personnagesEn.mali = {
+window.SITE.personnagesEn.ploy = {
+  photos: [{ alt: "Ploy, long black hair, straw hat and white summer dress", legende: "Ploy" }],
   accroche: "A costume maker by day, a dancer on show nights.", age: "27 years old",
-  infos: [["Age", "27"], ["Lives in", "Pattaya, Thailand"], ["Job", "Costume maker and dancer at a cabaret"]],
+  infos: [["Age", "27"], ["Full name", "Ploynaphat WATTANA (Ploy)"], ["Lives in", "Pattaya, Thailand"], ["Job", "Costume maker and dancer at a cabaret"]],
   bio: [
     { titre: "The cabaret.", texte: "A Thai trans woman (kathoey), she sews the stage costumes and performs on show nights." },
     { titre: "The meeting.", texte: "Théo notices her backstage. With a little English and a lot of gestures, she shows him her Pattaya: the night market, the beach at dawn, her family." },
@@ -2314,9 +2316,9 @@ window.SITE.personnagesEn.mali = {
     p.autres.push(Object.assign({ nom, age: a.age, photo: a.vignette, alt: a.vignette ? nom + ", portrait" : "", fiche: autreId }, fr));
     en.autres.push(anglais);
   };
-  autour("theo", "mali", "Mali", { role: "La rencontre de Pattaya", texte: "Costumière et danseuse au cabaret où Gabriel se produit.", liens: "Il hésite entre la promesse de revenir et l’adieu." },
+  autour("theo", "ploy", "Ploy Wattana", { role: "La rencontre de Pattaya", texte: "Costumière et danseuse au cabaret où Gabriel se produit.", liens: "Il hésite entre la promesse de revenir et l’adieu." },
     { role: "The Pattaya encounter", texte: "Costume maker and dancer at the cabaret where Gabriel performs.", liens: "He wavers between promising to return and saying goodbye." });
-  autour("mali", "theo", "Théo", { role: "Le voyageur", texte: "Venu à Pattaya avec son ami Gabriel.", liens: "Frère de Dylan." },
+  autour("ploy", "theo", "Théo", { role: "Le voyageur", texte: "Venu à Pattaya avec son ami Gabriel.", liens: "Frère de Dylan." },
     { role: "The traveller", texte: "Came to Pattaya with his friend Gabriel.", liens: "Dylan’s brother." });
 })();
 
