@@ -2204,7 +2204,7 @@ window.SITE.arbre = {
 
 // La page Personnages ne présente que les personnages travestis et transgenres.
 // Les autres ont leur fiche, ouverte depuis les fiches de ceux-ci.
-window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane", "gabriel", "marcel", "elias"];
+window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane", "gabriel", "marcel", "elias", "ploy"];
 
 // Jeanne sur la fiche de Marcel ; M. Vidal et Camille sur celle de Dylan
 [
