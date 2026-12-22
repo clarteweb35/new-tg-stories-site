@@ -2204,7 +2204,7 @@ window.SITE.arbre = {
 
 // La page Personnages ne présente que les personnages travestis et transgenres.
 // Les autres ont leur fiche, ouverte depuis les fiches de ceux-ci.
-window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane", "gabriel", "marcel", "elias", "ploy"];
+window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane", "gabriel", "marcel", "elias", "ploy", "nicolas"];
 
 // Jeanne sur la fiche de Marcel ; M. Vidal et Camille sur celle de Dylan
 [
@@ -2321,6 +2321,44 @@ window.SITE.personnagesEn.ploy = {
   autour("ploy", "theo", "Théo", { role: "Le voyageur", texte: "Venu à Pattaya avec son ami Gabriel.", liens: "Frère de Dylan." },
     { role: "The traveller", texte: "Came to Pattaya with his friend Gabriel.", liens: "Dylan’s brother." });
 })();
+
+// Nicolas (Nikki), héros de la BD bordelaise de 1999
+window.SITE.personnages.push({
+  id: "nicolas", nom: "Nicolas", age: "20 ans (en 1999)", accroche: "Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.", vignette: "personnages/nicolas.jpg",
+  photos: [
+    { src: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", legende: "Nicolas, automne 1999" },
+    { src: "personnages/nikki.jpg", alt: "Nikki, cheveux roux bouclés, top gris, mini-jupe et bottes noires", legende: "Nikki" }
+  ],
+  infos: [["Âge", "20 ans en 1999"], ["Alias", "Nikki"], ["Origine", "Nantes"], ["Vit à", "Bordeaux, dans son premier appartement"], ["Études", "IUT de Bordeaux"], ["Véhicule", "Une Saab 9000 blanche, offerte pour le permis"]],
+  bio: [
+    { titre: "Arrivée à Bordeaux.", texte: "Automne 1999 : Nicolas quitte Nantes pour l’IUT de Bordeaux. Pour la première fois il vit seul, dans un immeuble des années 80 au-dessus d’une crêperie, pendant que le tramway est en chantier sous ses fenêtres." },
+    { titre: "Nikki.", texte: "Il s’est déjà travesti en cachette : une garde-robe rangée dans un sac de randonnée, une perruque de magasin de farces. Nikki est le prénom qu’il se donne. Il ne cherche aucune transition médicale : il veut seulement savoir qui il est quand personne ne regarde." },
+    { titre: "Les trois temps.", texte: "L’expérimentation solitaire dans l’appartement, les premières sorties de nuit, puis une féminité plus naturelle et une vraie vie sociale." },
+    { titre: "Emma.", texte: "Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas." }
+  ],
+  histoires: [], carrousel: [],
+  autres: [
+    { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
+    { nom: "Petra", role: "L’amie d’Emma", texte: "Britannique, trans, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
+    { nom: "Jenny", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
+  ]
+});
+window.SITE.personnagesEn.nicolas = {
+  photos: [{ alt: "Nicolas, long wavy hair, khaki jacket, navy sweater, backpack and jeans", legende: "Nicolas, autumn 1999" }, { alt: "Nikki, curly red hair, grey top, mini skirt and black boots", legende: "Nikki" }],
+  accroche: "A student from Nantes in Bordeaux, discovering Nikki, his other self.", age: "20 years old (in 1999)",
+  infos: [["Age", "20 in 1999"], ["Alias", "Nikki"], ["Origin", "Nantes"], ["Lives in", "Bordeaux, in his first flat"], ["Studies", "IUT de Bordeaux"], ["Vehicle", "A white Saab 9000, a gift for passing his driving test"]],
+  bio: [
+    { titre: "Arriving in Bordeaux.", texte: "Autumn 1999: Nicolas leaves Nantes for the IUT in Bordeaux. For the first time he lives alone, in an 80s building above a crêperie, with the tramway under construction below his windows." },
+    { titre: "Nikki.", texte: "He has already crossdressed in secret: a wardrobe kept in a hiking bag, a wig from a joke shop. Nikki is the name he gives himself. He seeks no medical transition: he only wants to know who he is when nobody is looking." },
+    { titre: "Three stages.", texte: "Solitary experimentation at home, the first nights out, then a more natural femininity and a real social life." },
+    { titre: "Emma.", texte: "A British Erasmus student enters his life. She is the first to see Nikki, and perhaps the first to see Nicolas." }
+  ],
+  autres: [
+    { role: "Erasmus student", texte: "Young Briton, former winner of a transformist beauty contest.", liens: "Attracted to Nicolas." },
+    { role: "Emma’s friend", texte: "British, trans, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
+    { role: "Emma’s sister", texte: "Emma’s cisgender sister.", liens: "" }
+  ]
+};
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
 window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom || x.nom === a.nom + " Le Goff"); if (f) a.fiche = f.id; }));
