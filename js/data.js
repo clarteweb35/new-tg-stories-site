@@ -298,7 +298,7 @@ window.SITE = {
     {
       "id": "sofiane",
       "nom": "Sofiane",
-      "age": "29 ans",
+      "age": "47 ans",
       "accroche": "Barbier à Marseille, il rêve de devenir drag queen.",
       "vignette": "personnages/sofiane.jpg",
       "photos": [
@@ -321,7 +321,7 @@ window.SITE = {
       "infos": [
         [
           "Âge",
-          "29 ans"
+          "47 ans"
         ],
         [
           "Vit à",
@@ -1539,7 +1539,7 @@ window.SITE = {
     },
     sofiane: {
       "accroche": "A Marseille barber who dreams of becoming a drag queen.",
-      "age": "29 years old",
+      "age": "47 years old",
       "photos": [
         {
           "alt": "Sofiane, curly black hair, neat beard, black barber’s outfit",
@@ -1557,7 +1557,7 @@ window.SITE = {
       "infos": [
         [
           "Age",
-          "29"
+          "47"
         ],
         [
           "Lives in",
