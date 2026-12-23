@@ -341,3 +341,15 @@ footer{line-height:1.4}
   .grid[data-apercu]::-webkit-scrollbar{display:none}
   .grid[data-apercu] .card{flex:0 0 68%;scroll-snap-align:start;min-width:0}
 }
+@media (max-width:640px){
+  /* bloc BD de l'accueil compact : petite couverture à gauche, texte à droite, pas de bande d'aperçu */
+  .featured-bd{grid-template-columns:34% 1fr;border-radius:16px}
+  .featured-bd .media{aspect-ratio:auto;min-height:190px}.featured-bd .media img{position:absolute;inset:0}
+  .featured-bd .body{padding:.9rem .9rem 1rem}
+  .featured-bd h3{font-size:1.25rem;margin:.1rem 0 .4rem}
+  .featured-bd .body p:not(.kicker):not(.actions){font-size:.9rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:.2rem 0}
+  .featured-bd .bd-mini{display:none}
+  .featured-bd .badge{display:none}.featured-bd .ia-tag{font-size:.6rem;padding:.15rem .4rem;left:.4rem;right:auto}
+  .featured-bd .actions{margin-top:.7rem;gap:.4rem}
+  .featured-bd .actions a.cta.big{padding:.5rem .8rem;font-size:.85rem}
+}
