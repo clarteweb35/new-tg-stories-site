@@ -335,3 +335,9 @@ footer{line-height:1.4}
 
 /* Accueil en vitrine et pages dédiées */
 .voir{text-align:center;margin:1.2rem 0 .4rem}.hero-page{padding:2.4rem 1.2rem 1rem}.hero-page h1{min-height:0}.hero-page p{max-width:38rem;margin:0 auto}
+@media (max-width:640px){
+  /* aperçus de l'accueil : une bande qu'on fait défiler, au lieu d'une colonne très longue */
+  .grid[data-apercu]{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1.2rem;padding:0 1.2rem .8rem;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .grid[data-apercu]::-webkit-scrollbar{display:none}
+  .grid[data-apercu] .card{flex:0 0 68%;scroll-snap-align:start;min-width:0}
+}

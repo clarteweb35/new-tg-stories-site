@@ -97,9 +97,9 @@ const pageListe = (modele, o) => {
   const entre = (re, v) => { if (!re.test(h)) throw new Error("gabarit : " + re); h = h.replace(re, () => v); };
   entre(/<title>[^<]*<\/title>/, "<title>" + e(o.titre) + "</title>");
   entre(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + e(o.desc) + '">');
-  entre(/(<meta property="og:title" content=")[^"]*/, "$1" + e(o.titre));
-  entre(/(<meta property="og:description" content=")[^"]*/, "$1" + e(o.desc));
-  entre(/(<meta property="og:url" content=")[^"]*/, "$1" + o.url);
+  entre(/<meta property="og:title" content="[^"]*/, '<meta property="og:title" content="' + e(o.titre));
+  entre(/<meta property="og:description" content="[^"]*/, '<meta property="og:description" content="' + e(o.desc));
+  entre(/<meta property="og:url" content="[^"]*/, '<meta property="og:url" content="' + o.url);
   entre(/<link rel="canonical"[^>]*>(<link rel="alternate" hreflang[^>]*>)*/, '<link rel="canonical" href="' + o.url + '"><link rel="alternate" hreflang="fr" href="' + o.fr + '"><link rel="alternate" hreflang="en" href="' + o.en + '"><link rel="alternate" hreflang="x-default" href="' + o.fr + '">');
   const pre = o.lang === "en" ? "../" : "";
   entre(/<span class="langs">[\s\S]*?<\/span>/, o.lang === "en"
