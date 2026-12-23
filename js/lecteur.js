@@ -43,7 +43,7 @@ window.Lecteur = (() => {
   const largeur = () => track.clientWidth || 1;
   const fond = () => document.querySelectorAll("header, main, footer");
   const base = () => window.SITE.urlSite || new URL(".", location.href).href;
-  const lienHistoire = () => base() + "histoires/" + cur.id + "/";
+  const lienHistoire = () => base() + (window.LANG_EN ? "en/" : "") + "histoires/" + cur.id + "/";
   const lienPlanche = () => base() + "#" + cur.id + "/" + (idx + 1);
   const texte = () => cur.titre + " — New TG Stories";
 
@@ -55,19 +55,21 @@ window.Lecteur = (() => {
   function ecranFin() {
     const S = window.SITE;
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym], ["YouTube", S.youtube]].filter(([, u]) => u);
+    if (window.LANG_EN) return `<figure class="fin" role="group" aria-roledescription="slide" aria-label="The ending is elsewhere"><div class="fin-carte"><h3>The ending is elsewhere</h3><p>Find the rest of the story here:</p>${S.youtube ? `<p class="fin-yt">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>` : ""}<div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Read again from the start</button><p class="fin-ia">Fictional adult characters · AI-generated images</p></div></figure>`;
     return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="La fin est ailleurs"><div class="fin-carte"><h3>La fin est ailleurs</h3><p class="fin-en" lang="en">The ending is elsewhere</p><p>Retrouvez la suite de l’histoire ici :<br><span lang="en">Find the rest of the story here:</span></p><p class="fin-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p><div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire depuis le début · Read again</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA<br><span lang="en">Fictional adult characters · AI-generated images</span></p></div></figure>`;
   }
   // Dernière planche cliquable : boutons Fanvue et MYM sous l'image
   function pageLiens() {
     const S = window.SITE;
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym]].filter(([, u]) => u);
+    if (window.LANG_EN) return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${S.youtube ? `<p class="plan-yt">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>` : ""}`;
     const yt = S.youtube ? `<p class="plan-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>` : "";
     return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${yt}`;
   }
   // Planches paysage (heure + photo) : on tente de verrouiller l'écran en paysage (Android, plein écran) et on invite à tourner le téléphone (iPhone)
   const conseil = document.createElement("div");
   conseil.className = "pivot"; conseil.hidden = true; conseil.setAttribute("role", "status");
-  conseil.innerHTML = '<span aria-hidden="true">⟳</span> Tournez le téléphone pour lire en grand';
+  conseil.innerHTML = '<span aria-hidden="true">⟳</span> ' + tr("Tournez le téléphone pour lire en grand");
   reader.append(conseil);
   let conseilTimer = null;
   function orientation() {
@@ -79,7 +81,7 @@ window.Lecteur = (() => {
   }
   matchMedia("(orientation: portrait)").addEventListener("change", () => { if (cur) { orientation(); recaler(); } });
   function majCompteur() {
-    num.textContent = cur ? (idx >= cur.planches.length ? "La suite" : (idx + 1) + " sur " + cur.planches.length) : "";
+    num.textContent = cur ? (idx >= cur.planches.length ? tr("La suite") : tr("{0} sur {1}", idx + 1, cur.planches.length)) : "";
     if (cur) { orientation(); precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
@@ -90,7 +92,7 @@ window.Lecteur = (() => {
   }
   function lecture(on) {
     clearInterval(timer); timer = null;
-    const b = $("#auto"); b.textContent = on ? "⏸ Pause" : "▶ Lecture auto"; b.setAttribute("aria-pressed", String(on));
+    const b = $("#auto"); b.textContent = on ? tr("⏸ Pause") : tr("▶ Lecture auto"); b.setAttribute("aria-pressed", String(on));
     if (on) timer = setInterval(() => { aller(1); if (idx >= cur.planches.length) lecture(false); }, 4000);
   }
   function ouvrir(roman, bouton, planche = 0) {
@@ -99,7 +101,7 @@ window.Lecteur = (() => {
     idx = Math.min(Math.max(planche | 0, 0), n - 1);
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
     if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(-cur.planches.length); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
@@ -149,8 +151,8 @@ window.Lecteur = (() => {
 
   bPartager.onclick = () => (panneau.hidden ? ouvrirPartage() : fermerPartage());
   $("#partage-fermer").onclick = () => fermerPartage();
-  $("#partage-copier").onclick = () => copier(lienHistoire(), "Lien de l’histoire copié.");
-  $("#partage-planche").onclick = () => copier(lienPlanche(), "Lien de la planche " + (idx + 1) + " copié.");
+  $("#partage-copier").onclick = () => copier(lienHistoire(), tr("Lien de l’histoire copié."));
+  $("#partage-planche").onclick = () => copier(lienPlanche(), tr("Lien de la planche {0} copié.", idx + 1));
   $("#partage-natif").onclick = () =>
     navigator.share({ title: cur.titre, text: texte(), url: lienHistoire() }).catch(() => {});
 

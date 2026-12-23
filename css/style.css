@@ -325,4 +325,10 @@ header.menu-js{flex-wrap:nowrap}
 footer a,.fil a,header .logo{display:inline-block;padding:.5rem .15rem}
 footer{line-height:1.4}
 
+/* Bientôt sur Fanvue et MYM */
+#bientot{margin-top:2rem}
+.bientot{list-style:none;margin:0 0 .5rem;padding:0;display:grid;gap:.6rem}
+.bientot li{background:#ffffff08;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;position:relative;padding-left:2.4rem}
+.bientot li::before{content:"✦";position:absolute;left:.9rem;color:var(--acc2,#e86aa0)}
+
 .card .media.video{cursor:default}.card .media video{width:100%;height:100%;object-fit:cover;display:block;background:#000}.card .media.video .ia-tag{pointer-events:none}.card .body .cta.ghost{display:inline-block;margin-top:.2rem}

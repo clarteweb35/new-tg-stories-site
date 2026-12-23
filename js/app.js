@@ -7,14 +7,14 @@ $("#titre").textContent = S.titre; $("#accroche").textContent = S.accroche;
 
 // Films : la vidéo YouTube ne se charge qu'au clic (mode sans cookies)
 const gf = $("#films .grid");
-if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, "Les films arrivent bientôt."));
+if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, tr("Les films arrivent bientôt.")));
 S.films.filter(f => !f.fichier).forEach(f => {
   const id = encodeURIComponent(f.id), cls = f.vertical ? "media vertical" : "media";
   let m = document.querySelector(`[data-yt="${id}"]`);
   if (!m) {
     const card = el("article", { className: "card" });
-    m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: "Lire la vidéo" },
-      `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">Vidéo générée par IA</span><span class="play">▶</span>`);
+    m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: tr("Lire la vidéo") },
+      `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">${tr("Vidéo générée par IA")}</span><span class="play">▶</span>`);
     m.dataset.yt = id;
     card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
     gf.append(card);
@@ -28,13 +28,13 @@ S.films.filter(f => !f.fichier).forEach(f => {
 
 // Romans-photos : une couverture qui ouvre le lecteur
 const gr = $("#romans .grid"), boutons = {};
-if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, "Les romans-photos arrivent bientôt."));
+if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, tr("Les romans-photos arrivent bientôt.")));
 S.romans.forEach(r => {
   let m = gr.querySelector(`[data-id="${r.id}"]`);
   if (!m) {
     const card = el("article", { className: "card" });
-    m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: "Lire l’histoire" },
-      `<img loading="lazy" alt="Couverture de « ${esc(r.titre)} »" src="${esc(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="ia-tag">Généré par IA</span><span class="play">📖 Lire l’histoire</span>`);
+    m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: tr("Lire l’histoire") },
+      `<img loading="lazy" alt="${esc(tr("Couverture de « {0} »", r.titre))}" src="${esc(r.couverture)}"><span class="badge">${tr("{0} planches", r.planches.length)}</span><span class="ia-tag">${tr("Généré par IA")}</span><span class="play">${tr("📖 Lire l’histoire")}</span>`);
     m.dataset.id = r.id;
     card.append(m, el("div", { className: "body" }, `<h3><a href="histoires/${esc(r.id)}/">${esc(r.titre)}</a></h3><p>${esc(r.description)}</p>`));
     gr.append(card);
@@ -64,14 +64,14 @@ const une = document.querySelector("#alaune .featured");
 if (une && S.romans.length > 1) {
   const r = tirer(S.romans, "alaune", x => x.id), lien = "histoires/" + r.id + "/";
   const img = une.querySelector(".media img");
-  img.src = r.couverture; img.alt = "Couverture de « " + r.titre + " »";
+  img.src = r.couverture; img.alt = tr("Couverture de « {0} »", r.titre);
   une.querySelectorAll("[data-id]").forEach(a => {
     const neuf = a.cloneNode(true); // retire le clic de l'ancien roman
     neuf.href = lien; neuf.dataset.id = r.id;
     neuf.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(r, neuf); });
     a.replaceWith(neuf);
   });
-  une.querySelector(".kicker").textContent = "Roman-photo · " + r.planches.length + " planches";
+  une.querySelector(".kicker").textContent = tr("Roman-photo · {0} planches", r.planches.length);
   une.querySelector("h3").textContent = r.titre;
   une.querySelector(".body p:not(.kicker):not(.actions)").textContent = r.description;
 }
@@ -82,15 +82,15 @@ const photos = S.romans.flatMap(r => r.planches.map((p, i) => ({ r, p, i })))
 const hasard = $("#hasard");
 if (photos.length) {
   hasard.hidden = false;
-  hasard.innerHTML = '<h2>Au hasard</h2><figure class="hasard"><a class="media" title="Lire l’histoire à partir de cette photo"><img alt=""><span class="ia-tag">Généré par IA</span></a><figcaption><strong></strong><span></span></figcaption><button type="button" class="hasard-autre">🎲 Une autre photo</button></figure>';
+  hasard.innerHTML = `<h2>${tr("Au hasard")}</h2><figure class="hasard"><a class="media" title="${tr("Lire l’histoire à partir de cette photo")}"><img alt=""><span class="ia-tag">${tr("Généré par IA")}</span></a><figcaption><strong></strong><span></span></figcaption><button type="button" class="hasard-autre">${tr("🎲 Une autre photo")}</button></figure>`;
   const a = hasard.querySelector("a"), img = a.querySelector("img");
   let photo;
   const montrer = () => {
     photo = tirer(photos, "hasard", x => x.p.photo || x.p.image);
-    img.src = photo.p.photo || photo.p.image; img.alt = "Image générée par IA. " + (photo.p.alt || photo.p.legende || "");
+    img.src = photo.p.photo || photo.p.image; img.alt = tr("Image générée par IA. ") + (photo.p.alt || photo.p.legende || "");
     a.href = "#" + photo.r.id + "/" + (photo.i + 1);
     hasard.querySelector("strong").textContent = photo.r.titre;
-    hasard.querySelector("figcaption span").textContent = "Photo " + (photo.i + 1) + " sur " + photo.r.planches.length;
+    hasard.querySelector("figcaption span").textContent = tr("Photo {0} sur {1}", photo.i + 1, photo.r.planches.length);
   };
   a.addEventListener("click", ev => { ev.preventDefault(); window.Lecteur.ouvrir(photo.r, a, photo.i); });
   hasard.querySelector("button").addEventListener("click", montrer);

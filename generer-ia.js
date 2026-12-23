@@ -81,7 +81,7 @@ module.exports = function genererIA(S, ctx) {
     "bd.json": S.bd ? { site: NOM, ...NOTEJ, titre: S.bd.titre, description: S.bd.desc, url: base + "bd.html", planches: S.bd.planches.map((p, i) => ({ numero: i + 1, titre: p.titre, titre_en: p.titreEn, image: base + "bd/" + S.bd.id + "/planche-" + (i + 1) + ".jpg", cases: p.cases.map((c, k) => ({ image: base + "bd/" + S.bd.id + "/planche-" + (i + 1) + "-case-" + (k + 1) + ".jpg", texte: c[0], texte_en: c[1] })) })) } : { site: NOM },
     "blog.json": { site: NOM, billets: (S.blog || []).map(b => ({ id: b.id, date: b.date, titre: b.titre, texte: b.texte.map(texteMd), url: base + "blog.html#" + b.id, en: { titre: b.en.titre, texte: b.en.texte.map(texteMd) } })) }
   };
-  api["index.json"] = { site: NOM, url: base, description: DESC_SITE, ...NOTEJ, langues: ["fr", "en"], resume_llm: base + "llms.txt", resume_llm_complet: base + "llms-full.txt", flux_atom: base + "feed.xml", sitemap: base + "sitemap.xml", endpoints: Object.keys(api).filter(k => k !== "index.json").map(k => base + "api/" + k) };
+  api["index.json"] = { site: NOM, url: base, description: DESC_SITE, ...NOTEJ, langues: ["fr", "en"], resume_llm: base + "llms.txt", resume_llm_complet: base + "llms-full.txt", flux_atom: base + "feed.xml", sitemap: base + "sitemap.xml", bientot: S.bientot ? { fr: S.bientot.items.map(x => x.fr), en: S.bientot.items.map(x => x.en), plateformes: [fanvue, S.mym].filter(Boolean) } : [], endpoints: Object.keys(api).filter(k => k !== "index.json").map(k => base + "api/" + k) };
   for (const [f, o] of Object.entries(api)) ecrire("api/" + f, JSON.stringify(o, null, 2) + "\n");
 
   // ---------- robots.txt : tout le monde est le bienvenu, y compris les robots d'IA ----------
@@ -128,7 +128,7 @@ ${NOM} publie des films, des romans-photos et une bande dessinée de fiction ré
 - [Plan du site](${base}sitemap.xml): avec dates de modification et images
 - Chaque page de contenu a une version markdown : ajouter \`index.md\` à l'adresse d'une fiche ou d'une histoire (ex. ${base}personnage/${(persos[0] || {}).id}/index.md), ou ${base}bd.md, ${base}blog.md
 
-## Pages
+${S.bientot && S.bientot.items.length ? `## ${S.bientot.titre}\n${S.bientot.items.map(x => "- " + x.fr).join("\n")}\n\n` : ""}## Pages
 - [Accueil](${base}): films et romans-photos
 - [Personnages](${base}personnages.html): fiches des personnages, bio et photos (version anglaise : ${base}en/personnages.html)
 - [Nikki, la BD](${base}bd.html): bande dessinée dessinée à la main, Bordeaux 1999, case par case (version anglaise : ${base}en/bd.html)

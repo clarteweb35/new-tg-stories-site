@@ -11,6 +11,11 @@ New TG Stories publie des films, des romans-photos et une bande dessinée de fic
 - [Plan du site](https://www.nyxswap.fr/sitemap.xml): avec dates de modification et images
 - Chaque page de contenu a une version markdown : ajouter `index.md` à l'adresse d'une fiche ou d'une histoire (ex. https://www.nyxswap.fr/personnage/andrea/index.md), ou https://www.nyxswap.fr/bd.md, https://www.nyxswap.fr/blog.md
 
+## Bientôt sur Fanvue et MYM
+- La suite de la BD Nikki : Emma, Petra et Jenny entrent dans la vie de Nicolas.
+- De nouveaux romans-photos, en avant-première.
+- Des versions étendues et des coulisses de fabrication.
+
 ## Pages
 - [Accueil](https://www.nyxswap.fr/): films et romans-photos
 - [Personnages](https://www.nyxswap.fr/personnages.html): fiches des personnages, bio et photos (version anglaise : https://www.nyxswap.fr/en/personnages.html)

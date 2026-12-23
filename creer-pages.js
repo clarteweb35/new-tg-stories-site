@@ -77,6 +77,10 @@ const bdHtml = S.bd && S.bd.planches.length ? `
 <article class="featured featured-bd"><a class="media" href="bd.html" title="Lire la BD"><img loading="lazy" decoding="async" width="1024" height="1536" alt="${e(S.bd.titre)} : planche 1, ${e(S.bd.planches[0].titre)}" src="bd/${e(S.bd.id)}/planche-1.jpg"><span class="badge">${S.bd.planches.length} planches</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Bande dessinée · 1999</p><h3>${e(S.bd.titre)}</h3><p>${e(S.bd.desc)}</p><ul class="bd-mini" aria-label="Aperçu des planches">${S.bd.planches.map((p, i) => `<li><a href="bd.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" width="498" height="750" alt="" src="bd/${e(S.bd.id)}/planche-${i + 1}-case-1.jpg"></a></li>`).join("")}</ul><p class="actions"><a class="cta big" href="bd.html">Lire la BD</a> <a class="cta big ghost" href="personnage/${e(S.bd.fiche)}/">Découvrir Nicolas et Nikki</a></p></div></article>
 ` : "";
 remplacer("bd", bdHtml);
+const bientotHtml = S.bientot && S.bientot.items.length ? `<h2>${e(S.bientot.titre)}</h2>
+<ul class="bientot">${S.bientot.items.map(x => `<li>${e(x.fr)}</li>`).join("")}</ul>
+<p class="actions"><a class="cta big" data-fanvue target="_blank" rel="noopener noreferrer">Fanvue</a> <a class="cta big" data-mym target="_blank" rel="noopener noreferrer">MYM</a></p>` : "";
+remplacer("bientot", bientotHtml);
 remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
@@ -377,6 +381,9 @@ ${pied(l, preF, "../../personnages.html")}
   }
 }
 
+// ---------- 2c. Version anglaise (voir creer-en.js) ----------
+const pagesEn = require("./creer-en.js")(S, { base, NOM, romans, e, json, ecrire, fanvue, indexFr: index, racine: __dirname });
+
 // ---------- 3. Fichiers pour les robots et les IA (voir generer-ia.js) ----------
 const pages = [
   { loc: base, prio: "1.0" },
@@ -392,7 +399,8 @@ const pages = [
   { loc: base + "betisier.html", prio: "0.5" },
   { loc: base + "en/betisier.html", prio: "0.4" },
   { loc: base + "a-propos.html", prio: "0.6" },
-  { loc: base + "mentions-legales.html", prio: "0.2" }
+  { loc: base + "mentions-legales.html", prio: "0.2" },
+  ...pagesEn
 ];
 const resultatIA = require("./generer-ia.js")(S, { base, NOM, romans, e, aujourdhui, DESC_SITE, fanvue, racine: __dirname, pages });
 

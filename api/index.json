@@ -14,6 +14,22 @@
   "resume_llm_complet": "https://www.nyxswap.fr/llms-full.txt",
   "flux_atom": "https://www.nyxswap.fr/feed.xml",
   "sitemap": "https://www.nyxswap.fr/sitemap.xml",
+  "bientot": {
+    "fr": [
+      "La suite de la BD Nikki : Emma, Petra et Jenny entrent dans la vie de Nicolas.",
+      "De nouveaux romans-photos, en avant-première.",
+      "Des versions étendues et des coulisses de fabrication."
+    ],
+    "en": [
+      "The next chapters of the Nikki comic: Emma, Petra and Jenny enter Nicolas’s life.",
+      "New photo stories, as a first look.",
+      "Extended versions and behind-the-scenes."
+    ],
+    "plateformes": [
+      "https://www.fanvue.com/nyxswap.fr",
+      "https://mym.fans/Nyxswap"
+    ]
+  },
   "endpoints": [
     "https://www.nyxswap.fr/api/personnages.json",
     "https://www.nyxswap.fr/api/romans.json",
