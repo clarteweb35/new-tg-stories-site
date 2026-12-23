@@ -38,22 +38,22 @@
 
 ![Around the block](https://www.nyxswap.fr/bd/nikki/planche-4.jpg)
 
-## Page 5 : In the glow of the headlights
-
-1. Bordeaux-Lac, one in the morning. I had only heard about it.
-2. I park a little apart. I only watch.
-3. Headlights circle around me. Looked at. Desired, perhaps.
-4. They only see a silhouette. I feel I'm nothing more than that.
-
-![In the glow of the headlights](https://www.nyxswap.fr/bd/nikki/planche-5.jpg)
-
-## Page 6 : Back to school at the IUT
+## Page 5 : Back to school at the IUT
 
 1. Monday, 8 a.m. First day back, and the first time I get ready on my own.
 2. At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”
 3. Here I am, behaving. But my mind is already at Bordeaux-Lac tonight.
 4. I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”
 
-![Back to school at the IUT](https://www.nyxswap.fr/bd/nikki/planche-6.jpg)
+![Back to school at the IUT](https://www.nyxswap.fr/bd/nikki/planche-5.jpg)
+
+## Page 6 : In the glow of the headlights
+
+1. Bordeaux-Lac, one in the morning. I had only heard about it.
+2. I park a little apart. I only watch.
+3. Headlights circle around me. Looked at. Desired, perhaps.
+4. They only see a silhouette. I feel I'm nothing more than that.
+
+![In the glow of the headlights](https://www.nyxswap.fr/bd/nikki/planche-6.jpg)
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

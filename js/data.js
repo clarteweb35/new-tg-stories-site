@@ -2634,17 +2634,17 @@ window.SITE.bd = {
       ["Juste le tour du pâté de maisons. Pas plus.", "Just once around the block. No more."],
       ["Personne ne m’a regardée. Je recommence demain.", "Nobody looked at me. Tomorrow, again."]
     ] },
-    { titre: "Dans la lumière des phares", titreEn: "In the glow of the headlights", cases: [
-      ["Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.", "Bordeaux-Lac, one in the morning. I had only heard about it."],
-      ["Je me gare un peu à l’écart. Je regarde, c’est tout.", "I park a little apart. I only watch."],
-      ["Les phares tournent autour de moi. Regardée. Désirée, peut-être.", "Headlights circle around me. Looked at. Desired, perhaps."],
-      ["Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.", "They only see a silhouette. I feel I'm nothing more than that."]
-    ] },
     { titre: "La rentrée à l’IUT", titreEn: "Back to school at the IUT", cases: [
       ["Lundi, 8 h. Première rentrée, et première fois que je me prépare seul.", "Monday, 8 a.m. First day back, and the first time I get ready on my own."],
       ["Au moins, on n’est pas les seuls à ne rien comprendre. — « Donc, le positionnement du mix… enfin… vous voyez le principe. » — « Il sait de quoi il parle, lui ? »", "At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”"],
       ["Je suis là, bien sage. Mais ma tête est déjà à Bordeaux-Lac, ce soir.", "Here I am, behaving. But my mind is already at Bordeaux-Lac tonight."],
       ["Je rentre. Pour eux, la journée est finie. Pour moi, elle ne fait que commencer. — « À demain, Nico ! »", "I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”"]
+    ] },
+    { titre: "Dans la lumière des phares", titreEn: "In the glow of the headlights", cases: [
+      ["Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.", "Bordeaux-Lac, one in the morning. I had only heard about it."],
+      ["Je me gare un peu à l’écart. Je regarde, c’est tout.", "I park a little apart. I only watch."],
+      ["Les phares tournent autour de moi. Regardée. Désirée, peut-être.", "Headlights circle around me. Looked at. Desired, perhaps."],
+      ["Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.", "They only see a silhouette. I feel I'm nothing more than that."]
     ] }
   ]
 };

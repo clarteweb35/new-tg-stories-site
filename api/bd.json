@@ -122,57 +122,57 @@
     },
     {
       "numero": 5,
-      "titre": "Dans la lumière des phares",
-      "titre_en": "In the glow of the headlights",
+      "titre": "La rentrée à l’IUT",
+      "titre_en": "Back to school at the IUT",
       "image": "https://www.nyxswap.fr/bd/nikki/planche-5.jpg",
       "cases": [
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-1.jpg",
-          "texte": "Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.",
-          "texte_en": "Bordeaux-Lac, one in the morning. I had only heard about it."
+          "texte": "Lundi, 8 h. Première rentrée, et première fois que je me prépare seul.",
+          "texte_en": "Monday, 8 a.m. First day back, and the first time I get ready on my own."
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-2.jpg",
-          "texte": "Je me gare un peu à l’écart. Je regarde, c’est tout.",
-          "texte_en": "I park a little apart. I only watch."
+          "texte": "Au moins, on n’est pas les seuls à ne rien comprendre. — « Donc, le positionnement du mix… enfin… vous voyez le principe. » — « Il sait de quoi il parle, lui ? »",
+          "texte_en": "At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”"
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-3.jpg",
-          "texte": "Les phares tournent autour de moi. Regardée. Désirée, peut-être.",
-          "texte_en": "Headlights circle around me. Looked at. Desired, perhaps."
+          "texte": "Je suis là, bien sage. Mais ma tête est déjà à Bordeaux-Lac, ce soir.",
+          "texte_en": "Here I am, behaving. But my mind is already at Bordeaux-Lac tonight."
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-4.jpg",
-          "texte": "Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.",
-          "texte_en": "They only see a silhouette. I feel I'm nothing more than that."
+          "texte": "Je rentre. Pour eux, la journée est finie. Pour moi, elle ne fait que commencer. — « À demain, Nico ! »",
+          "texte_en": "I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”"
         }
       ]
     },
     {
       "numero": 6,
-      "titre": "La rentrée à l’IUT",
-      "titre_en": "Back to school at the IUT",
+      "titre": "Dans la lumière des phares",
+      "titre_en": "In the glow of the headlights",
       "image": "https://www.nyxswap.fr/bd/nikki/planche-6.jpg",
       "cases": [
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-1.jpg",
-          "texte": "Lundi, 8 h. Première rentrée, et première fois que je me prépare seul.",
-          "texte_en": "Monday, 8 a.m. First day back, and the first time I get ready on my own."
+          "texte": "Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.",
+          "texte_en": "Bordeaux-Lac, one in the morning. I had only heard about it."
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-2.jpg",
-          "texte": "Au moins, on n’est pas les seuls à ne rien comprendre. — « Donc, le positionnement du mix… enfin… vous voyez le principe. » — « Il sait de quoi il parle, lui ? »",
-          "texte_en": "At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”"
+          "texte": "Je me gare un peu à l’écart. Je regarde, c’est tout.",
+          "texte_en": "I park a little apart. I only watch."
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-3.jpg",
-          "texte": "Je suis là, bien sage. Mais ma tête est déjà à Bordeaux-Lac, ce soir.",
-          "texte_en": "Here I am, behaving. But my mind is already at Bordeaux-Lac tonight."
+          "texte": "Les phares tournent autour de moi. Regardée. Désirée, peut-être.",
+          "texte_en": "Headlights circle around me. Looked at. Desired, perhaps."
         },
         {
           "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-4.jpg",
-          "texte": "Je rentre. Pour eux, la journée est finie. Pour moi, elle ne fait que commencer. — « À demain, Nico ! »",
-          "texte_en": "I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”"
+          "texte": "Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.",
+          "texte_en": "They only see a silhouette. I feel I'm nothing more than that."
         }
       ]
     }
