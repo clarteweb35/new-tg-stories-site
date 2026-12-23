@@ -3,15 +3,16 @@
 // Ce script ne fait que les activer. Si une carte manque (data.js modifié sans relancer le générateur), il la crée.
 const { $, el, esc } = window.Outils, S = window.SITE;
 
-$("#titre").textContent = S.titre; $("#accroche").textContent = S.accroche;
+if ($("#titre")) $("#titre").textContent = S.titre;
+if ($("#accroche")) $("#accroche").textContent = S.accroche;
 
 // Films : la vidéo YouTube ne se charge qu'au clic (mode sans cookies)
 const gf = $("#films .grid");
-if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, tr("Les films arrivent bientôt.")));
+if (gf && !S.films.length) gf.replaceWith(el("p", { className: "empty" }, tr("Les films arrivent bientôt.")));
 S.films.filter(f => !f.fichier).forEach(f => {
   const id = encodeURIComponent(f.id), cls = f.vertical ? "media vertical" : "media";
   let m = document.querySelector(`[data-yt="${id}"]`);
-  if (!m) {
+  if (!m && !(gf && gf.hasAttribute("data-apercu")) && gf) {
     const card = el("article", { className: "card" });
     m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: tr("Lire la vidéo") },
       `<img loading="lazy" alt="${esc(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">${tr("Vidéo générée par IA")}</span><span class="play">▶</span>`);
@@ -19,6 +20,7 @@ S.films.filter(f => !f.fichier).forEach(f => {
     card.append(m, el("div", { className: "body" }, `<h3>${esc(f.titre)}</h3><p>${esc(f.description)}</p>`));
     gf.append(card);
   }
+  if (!m) return;
   m.addEventListener("click", ev => {
     ev.preventDefault();
     m.replaceWith(el("div", { className: cls },
@@ -28,9 +30,10 @@ S.films.filter(f => !f.fichier).forEach(f => {
 
 // Romans-photos : une couverture qui ouvre le lecteur
 const gr = $("#romans .grid"), boutons = {};
-if (!S.romans.length) gr.replaceWith(el("p", { className: "empty" }, tr("Les romans-photos arrivent bientôt.")));
-S.romans.forEach(r => {
+if (gr && !S.romans.length) gr.replaceWith(el("p", { className: "empty" }, tr("Les romans-photos arrivent bientôt.")));
+gr && S.romans.forEach(r => {
   let m = gr.querySelector(`[data-id="${r.id}"]`);
+  if (!m && gr.hasAttribute("data-apercu")) return;
   if (!m) {
     const card = el("article", { className: "card" });
     m = el("a", { className: "media portrait", href: "histoires/" + r.id + "/", title: tr("Lire l’histoire") },
@@ -80,7 +83,7 @@ if (une && S.romans.length > 1) {
 const photos = S.romans.flatMap(r => r.planches.map((p, i) => ({ r, p, i })))
   .filter(({ r, p, i }) => !p.floutee && !p.liens && !(S.cartons[r.id] || []).includes(i + 1));
 const hasard = $("#hasard");
-if (photos.length) {
+if (hasard && photos.length) {
   hasard.hidden = false;
   hasard.innerHTML = `<h2>${tr("Au hasard")}</h2><figure class="hasard"><a class="media" title="${tr("Lire l’histoire à partir de cette photo")}"><img alt=""><span class="ia-tag">${tr("Généré par IA")}</span></a><figcaption><strong></strong><span></span></figcaption><button type="button" class="hasard-autre">${tr("🎲 Une autre photo")}</button></figure>`;
   const a = hasard.querySelector("a"), img = a.querySelector("img");

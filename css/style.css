@@ -332,3 +332,6 @@ footer{line-height:1.4}
 .bientot li::before{content:"✦";position:absolute;left:.9rem;color:var(--acc2,#e86aa0)}
 
 .card .media.video{cursor:default}.card .media video{width:100%;height:100%;object-fit:cover;display:block;background:#000}.card .media.video .ia-tag{pointer-events:none}.card .body .cta.ghost{display:inline-block;margin-top:.2rem}
+
+/* Accueil en vitrine et pages dédiées */
+.voir{text-align:center;margin:1.2rem 0 .4rem}.hero-page{padding:2.4rem 1.2rem 1rem}.hero-page h1{min-height:0}.hero-page p{max-width:38rem;margin:0 auto}

@@ -36,9 +36,13 @@ const cartesFilms = liste => liste.map((f, i) => {
 }).join("\n");
 const filmsHtml = cartesFilms(S.films.filter(f => !f.bandeAnnonce)), bandesHtml = cartesFilms(S.films.filter(f => f.bandeAnnonce));
 
-const romansHtml = romans.map(r =>
+const cartesRomans = romans.map(r =>
   `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’histoire"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="ia-tag">Généré par IA</span><span class="play">📖 Lire l’histoire</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
-).join("\n");
+);
+const romansHtml = cartesRomans.join("\n");
+const NB_APERCU = 3; // l'accueil n'en montre que quelques-uns, le reste est sur romans.html et films.html
+const romansApercu = cartesRomans.slice(-NB_APERCU).reverse().join("\n");
+const filmsApercu = cartesFilms(S.films.slice(0, NB_APERCU));
 
 const nbPlanches = romans.reduce((n, r) => n + r.planches.length, 0);
 const statsHtml = `<ul class="stats" aria-label="Le site en chiffres"><li><b data-n="${romans.length}">${romans.length}</b><span>romans-photos</span></li><li><b data-n="${nbPlanches}">${nbPlanches}</b><span>planches</span></li><li><b data-n="${S.films.length}">${S.films.length}</b><span>films</span></li><li><b>100 %</b><span>fiction</span></li></ul>\n<p class="notice-ia">🤖 Toutes les images et vidéos de ce site sont générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Les personnages sont fictifs.</p>`;
@@ -70,9 +74,10 @@ remplacer("titre", e(NOM));
 remplacer("accroche", e(S.accroche));
 remplacer("stats", statsHtml);
 remplacer("alaune", uneHtml);
-remplacer("films", "\n" + filmsHtml + "\n");
-remplacer("bandes", "\n" + bandesHtml + "\n");
-remplacer("romans", "\n" + romansHtml + "\n");
+remplacer("films", "\n" + filmsApercu + "\n");
+remplacer("romans", "\n" + romansApercu + "\n");
+remplacer("voirromans", `<p class="voir"><a class="cta big" href="romans.html">Voir tous les romans-photos (${romans.length}) →</a></p>`);
+remplacer("voirfilms", `<p class="voir"><a class="cta big" href="films.html">Voir tous les films et bandes-annonces (${S.films.length}) →</a></p>`);
 const bdHtml = S.bd && S.bd.planches.length ? `
 <article class="featured featured-bd"><a class="media" href="bd.html" title="Lire la BD"><img loading="lazy" decoding="async" width="1024" height="1536" alt="${e(S.bd.titre)} : planche 1, ${e(S.bd.planches[0].titre)}" src="bd/${e(S.bd.id)}/planche-1.jpg"><span class="badge">${S.bd.planches.length} planches</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Bande dessinée · 1999</p><h3>${e(S.bd.titre)}</h3><p>${e(S.bd.desc)}</p><ul class="bd-mini" aria-label="Aperçu des planches">${S.bd.planches.map((p, i) => `<li><a href="bd.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" width="498" height="750" alt="" src="bd/${e(S.bd.id)}/planche-${i + 1}-case-1.jpg"></a></li>`).join("")}</ul><p class="actions"><a class="cta big" href="bd.html">Lire la BD</a> <a class="cta big ghost" href="personnage/${e(S.bd.fiche)}/">Découvrir Nicolas et Nikki</a></p></div></article>
 ` : "";
@@ -84,8 +89,47 @@ remplacer("bientot", bientotHtml);
 remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
+// Pages dédiées (romans.html, films.html) : même gabarit que l'accueil, avec un en-tête simple et la liste complète.
+// opt : { titre, h1, intro, desc, url, fr, en, main, ld }  (fr, en = adresses absolues de la page dans chaque langue ; lang = "fr" | "en")
+const pageListe = (modele, o) => {
+  const rel = u => u.replace(base, "");
+  let h = modele;
+  const entre = (re, v) => { if (!re.test(h)) throw new Error("gabarit : " + re); h = h.replace(re, () => v); };
+  entre(/<title>[^<]*<\/title>/, "<title>" + e(o.titre) + "</title>");
+  entre(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + e(o.desc) + '">');
+  entre(/(<meta property="og:title" content=")[^"]*/, "$1" + e(o.titre));
+  entre(/(<meta property="og:description" content=")[^"]*/, "$1" + e(o.desc));
+  entre(/(<meta property="og:url" content=")[^"]*/, "$1" + o.url);
+  entre(/<link rel="canonical"[^>]*>(<link rel="alternate" hreflang[^>]*>)*/, '<link rel="canonical" href="' + o.url + '"><link rel="alternate" hreflang="fr" href="' + o.fr + '"><link rel="alternate" hreflang="en" href="' + o.en + '"><link rel="alternate" hreflang="x-default" href="' + o.fr + '">');
+  const pre = o.lang === "en" ? "../" : "";
+  entre(/<span class="langs">[\s\S]*?<\/span>/, o.lang === "en"
+    ? '<span class="langs"><a href="' + pre + rel(o.fr) + '" hreflang="fr" lang="fr">FR</a><a href="#" aria-current="true">EN</a></span>'
+    : '<span class="langs"><a href="#" aria-current="true">FR</a><a href="' + rel(o.en) + '" hreflang="en" lang="en">EN</a></span>');
+  entre(/<div class="hero">[\s\S]*?<main>/, '<div class="hero hero-page"><h1>' + e(o.h1) + '</h1><p>' + o.intro + '</p></div>\n<main>');
+  entre(/<main>[\s\S]*?<\/main>/, "<main>\n" + o.main + "\n</main>");
+  entre(/<!--GEN:jsonld-->[\s\S]*?<!--\/GEN-->/, o.ld ? '<script type="application/ld+json">' + json(o.ld) + "</script>" : "");
+  return h;
+};
+const listeLd = (nom, url, lang, items) => ({ "@context": "https://schema.org", "@type": "CollectionPage", name: nom, url, inLanguage: lang, isPartOf: { "@id": base + "#site" }, mainEntity: { "@type": "ItemList", itemListElement: items.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: x.url, name: x.nom })) } });
+const pagesListe = [];
+{
+  const romansPage = pageListe(index, { lang: "fr", titre: "Romans-photos — " + NOM, h1: "Romans-photos", intro: "Toutes les histoires se lisent en entier, planche après planche. Personnages fictifs et adultes, images générées par IA.",
+    desc: "Les " + romans.length + " romans-photos de fiction réalisés par IA, à lire en entier : transformations, relookings, nuits en ville. Personnages fictifs et adultes.",
+    url: base + "romans.html", fr: base + "romans.html", en: base + "en/romans.html",
+    main: '<section id="romans"><p class="apercu">Plus de contenus sur <a data-fanvue target="_blank" rel="noopener noreferrer">Fanvue</a> et <a data-mym target="_blank" rel="noopener noreferrer">MYM</a>.</p><div class="grid">\n' + romansHtml + '\n</div></section>',
+    ld: listeLd("Romans-photos", base + "romans.html", "fr-FR", romans.map(r => ({ url: base + "histoires/" + r.id + "/", nom: r.titre }))) });
+  ecrire("romans.html", romansPage);
+  const filmsPage = pageListe(index, { lang: "fr", titre: "Films et bandes-annonces — " + NOM, h1: "Films et bandes-annonces", intro: "Des fictions réalisées par IA, à regarder ici : la vidéo ne se charge qu'au clic. Personnages fictifs et adultes.",
+    desc: "Les films, clips et bandes-annonces de fiction réalisés par IA de New TG Stories. Personnages fictifs et adultes.",
+    url: base + "films.html", fr: base + "films.html", en: base + "en/films.html",
+    main: '<section id="films"><h2>Films et clips</h2><div class="grid">\n' + filmsHtml + '\n</div></section>\n<section id="bandes-annonces"><h2>Bandes-annonces</h2><div class="grid">\n' + bandesHtml + '\n</div></section>',
+    ld: listeLd("Films et bandes-annonces", base + "films.html", "fr-FR", S.films.map(f => ({ url: "https://www.youtube.com/watch?v=" + f.id, nom: f.titre }))) });
+  ecrire("films.html", filmsPage);
+  pagesListe.push({ loc: base + "romans.html", prio: "0.9" }, { loc: base + "films.html", prio: "0.8" });
+}
+
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => { const r = prefixe || "./"; return `<header><a class="logo" href="${r}">${e(NOM)}</a><a class="nav" href="${r}#romans">Romans</a><a class="nav" href="${r}bd.html">BD</a><a class="nav" href="${r}#films">Films</a><a class="nav" href="${r}personnages.html">Personnages</a><a class="nav" href="${r}blog.html">Blog</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`; };
+const entete = (prefixe) => { const r = prefixe || "./"; return `<header><a class="logo" href="${r}">${e(NOM)}</a><a class="nav" href="${r}romans.html">Romans</a><a class="nav" href="${r}bd.html">BD</a><a class="nav" href="${r}films.html">Films</a><a class="nav" href="${r}personnages.html">Personnages</a><a class="nav" href="${r}blog.html">Blog</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`; };
 const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}blog.html">Blog</a> · <a href="${prefixe}betisier.html">Bêtisier</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
@@ -106,7 +150,7 @@ for (const r of romans) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Accueil", item: base },
-          { "@type": "ListItem", position: 2, name: "Romans-photos", item: base + "#romans" },
+          { "@type": "ListItem", position: 2, name: "Romans-photos", item: base + "romans.html" },
           { "@type": "ListItem", position: 3, name: r.titre, item: url }
         ]
       }
@@ -129,7 +173,7 @@ for (const r of romans) {
 <body>
 ${entete("../../")}
 <main class="legal histoire">
-<nav class="fil" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../../#romans">Romans-photos</a> › ${e(r.titre)}</nav>
+<nav class="fil" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../../romans.html">Romans-photos</a> › ${e(r.titre)}</nav>
 <h1>${e(r.titre)}</h1>
 <p>${e(r.description)}</p>
 <p class="notice-ia">🤖 Images générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Personnages fictifs et adultes.</p>
@@ -205,7 +249,7 @@ if (persos.length) {
 <script type="application/ld+json">${json(ld)}</script>
 <link rel="stylesheet" href="${pre}css/style.css"></head>
 <body>
-<header><a class="logo" href="${pre || "./"}">${e(NOM)}</a><a class="nav" href="${pre || "./"}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a><a class="nav" href="${pre || "./"}#films"${ext ? ' hreflang="fr" lang="fr"' : ""}>Films</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+<header><a class="logo" href="${pre || "./"}">${e(NOM)}</a><a class="nav" href="${pre || "./"}romans.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a><a class="nav" href="${pre || "./"}films.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>Films</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
   };
   const pied = (l, pre, grilleRel) => { const T = TXT[l]; return `<footer>© ${e(NOM)} · ${T.pied} · <a href="${grilleRel}">${T.nav[1]}</a> · <a href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a> · <a href="${grilleRel.replace("personnages.html", "betisier.html")}">${l === "en" ? "Bloopers" : "Bêtisier"}</a> · <a href="${pre}a-propos.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}${l === "en" ? " (FR)" : ""}</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${pre}mentions-legales.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.legal}${l === "en" ? " (FR)" : ""}</a></footer>`; };
 
@@ -382,7 +426,7 @@ ${pied(l, preF, "../../personnages.html")}
 }
 
 // ---------- 2c. Version anglaise (voir creer-en.js) ----------
-const pagesEn = require("./creer-en.js")(S, { base, NOM, romans, e, json, ecrire, fanvue, indexFr: index, racine: __dirname });
+const pagesEn = require("./creer-en.js")(S, { pageListe, listeLd, base, NOM, romans, e, json, ecrire, fanvue, indexFr: index, racine: __dirname });
 
 // ---------- 3. Fichiers pour les robots et les IA (voir generer-ia.js) ----------
 const pages = [
@@ -400,6 +444,7 @@ const pages = [
   { loc: base + "en/betisier.html", prio: "0.4" },
   { loc: base + "a-propos.html", prio: "0.6" },
   { loc: base + "mentions-legales.html", prio: "0.2" },
+  ...pagesListe,
   ...pagesEn
 ];
 const resultatIA = require("./generer-ia.js")(S, { base, NOM, romans, e, aujourdhui, DESC_SITE, fanvue, racine: __dirname, pages });
