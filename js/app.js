@@ -86,8 +86,8 @@ if (photos.length) {
   const a = hasard.querySelector("a"), img = a.querySelector("img");
   let photo;
   const montrer = () => {
-    photo = tirer(photos, "hasard", x => x.p.image);
-    img.src = photo.p.image; img.alt = "Image générée par IA. " + (photo.p.alt || photo.p.legende || "");
+    photo = tirer(photos, "hasard", x => x.p.photo || x.p.image);
+    img.src = photo.p.photo || photo.p.image; img.alt = "Image générée par IA. " + (photo.p.alt || photo.p.legende || "");
     a.href = "#" + photo.r.id + "/" + (photo.i + 1);
     hasard.querySelector("strong").textContent = photo.r.titre;
     hasard.querySelector("figcaption span").textContent = "Photo " + (photo.i + 1) + " sur " + photo.r.planches.length;

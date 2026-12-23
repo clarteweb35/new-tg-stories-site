@@ -1,0 +1,43 @@
+# Andréa
+
+> Alone at home, Adrien becomes Andréa.
+
+a.k.a. Adrien
+
+- Age : 28 years old
+- Age : 28
+- Name used : Andréa
+- Origin : Lyon
+- Lives in : Paris, in a bright apartment with his partner Julie
+- Job : IT developer at the company founded by Bruno, working from home
+- Relationship : With Julie
+- Hair : Dark brown, short at the sides, longer and wavy on top (shoulder-length wavy blond wig for Andréa)
+- Eyes : Brown
+- Build : Slim and slender
+- Andréa’s style : Cream blouse, slate-blue skirt, black ballet flats, silver ball earrings, thin bracelet
+
+## Biography
+
+**Origins.** Lyon, between a railway-worker father and a seamstress mother: she taught him to recognise a fabric by touch.
+
+**Background and home.** He moved to Paris after studying computer science and has lived for two years with his partner Julie in a bright apartment. The bedroom, with its light parquet floor, big window and mirror in the corner, doubles as an improvised film set.
+
+**What he does.** IT developer at the company founded by Bruno: he builds and fixes websites and applications. He works from home, which sometimes leaves him whole afternoons of silence in an empty house.
+
+**Two sides.** Adrien is the black T-shirt, the grey joggers, the cap worn backwards, the slim build, the thin moustache and the little goatee. Andréa is the clean-shaven face, the shoulder-length wavy blond wig, the bold makeup, the cream blouse, the slate-blue skirt, the black ballet flats, the silver ball earrings and the thin bracelet. He films himself to see himself from the outside, before one day showing himself to others.
+
+**Routine and HQ.** Saturday market, thrift shops, a long coffee in front of the screen and calm playlists while he works. His HQ: the bedroom dresser, from which his phone sees everything.
+
+**Little quirks.** Folds his clothes into perfect squares, always puts the same cap back in the same place, and redoes every take until the framing is perfect.
+
+**Life together.** Julie is his partner. She knows nothing about Andréa until the afternoon she comes home earlier than planned, with her colleague Malik. The discovery is awkward, then the conversation opens up with curiosity and kindness.
+
+## Around Andréa
+
+- **Julie** (His partner) : Marketing project manager at the Paris company founded by Bruno, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk. — Adrien’s partner. Comes home with her colleague Malik.
+- **Malik** (Julie’s colleague) : Art director at the same company as Julie. From Marseille, a musician with a passion for photography. He comes along that day and takes the situation with kindness. — Julie’s colleague, whom she invites over. He meets Andréa the same day.
+- **Bruno** (Company founder) : He founded the company where Andréa and Julie work. — Andréa’s and Julie’s employer.
+
+Page : https://www.nyxswap.fr/en/personnage/andrea/
+
+Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

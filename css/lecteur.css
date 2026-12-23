@@ -61,9 +61,20 @@
 #sortir-plein{display:none}
 #reader.immersif{height:100vh;height:100dvh}
 #reader.immersif #sortir-plein{display:block;position:absolute;z-index:8;top:calc(env(safe-area-inset-top,0px) + .6rem);right:calc(env(safe-area-inset-right,0px) + .6rem);background:#0b0c10cc;backdrop-filter:blur(4px)}
-#reader.immersif .bar,#reader.immersif .counter,#reader.immersif .reader-cta,#reader.immersif .nav-btn,#reader.immersif #partage{display:none}
+#reader.immersif .bar,#reader.immersif .counter,#reader.immersif .reader-cta,#reader.immersif #partage{display:none}
+#reader.immersif .nav-btn{display:grid;background:#000a;z-index:7}
+#reader.immersif #prev{left:calc(env(safe-area-inset-left,0px) + .5rem)}#reader.immersif #next{right:calc(env(safe-area-inset-right,0px) + .5rem)}
 #reader.immersif figure{padding:0;position:relative}
 #reader.immersif figure img{max-width:100%;max-height:100%;border-radius:0;box-shadow:none}
 #reader.immersif figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1rem calc(env(safe-area-inset-bottom,0px) + .8rem);background:linear-gradient(transparent,#000d);color:#fff;pointer-events:none}
 #reader.immersif .ia-tag-lecteur{position:absolute;left:calc(env(safe-area-inset-left,0px) + .6rem);top:calc(env(safe-area-inset-top,0px) + .6rem);margin:0}
 #reader.immersif figure.fin{padding:1rem}
+
+/* Planches paysage (heure + photo) */
+#reader figure.paysage img{max-width:100%}
+.pivot{position:absolute;z-index:9;left:50%;top:calc(env(safe-area-inset-top,0px) + 4.2rem);transform:translateX(-50%);display:flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border-radius:999px;background:#000d;border:1px solid #ffffff44;color:#fff;font-size:.95rem;white-space:nowrap;animation:pivot-entree .4s ease-out}
+.pivot[hidden]{display:none}
+.pivot span{font-size:1.4rem;line-height:1;display:inline-block;animation:pivot-tourne 1.6s ease-in-out infinite}
+@keyframes pivot-entree{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes pivot-tourne{0%,30%{transform:rotate(0)}70%,100%{transform:rotate(-90deg)}}
+@media (prefers-reduced-motion:reduce){.pivot,.pivot span{animation:none}}

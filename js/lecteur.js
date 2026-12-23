@@ -33,10 +33,10 @@ window.Lecteur = (() => {
   const basculerPlein = () => (immersif() ? quitterImmersif() : entrerPlein());
   // Le navigateur a quitté le plein écran (Échap, geste de retour) : on quitte aussi le mode immersif
   function majPlein() {
-    if (!enPlein() && immersif()) { reader.classList.remove("immersif"); plein.setAttribute("aria-pressed", "false"); }
+    if (!enPlein() && immersif() && cur) { fermer(); return; }
     recaler();
   }
-  plein.onclick = basculerPlein; sortirPlein.onclick = () => quitterImmersif();
+  plein.onclick = basculerPlein; sortirPlein.onclick = () => fermer();
   document.addEventListener("fullscreenchange", majPlein);
   document.addEventListener("webkitfullscreenchange", majPlein);
 
@@ -64,9 +64,23 @@ window.Lecteur = (() => {
     const yt = S.youtube ? `<p class="plan-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>` : "";
     return `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${yt}`;
   }
+  // Planches paysage (heure + photo) : on tente de verrouiller l'écran en paysage (Android, plein écran) et on invite à tourner le téléphone (iPhone)
+  const conseil = document.createElement("div");
+  conseil.className = "pivot"; conseil.hidden = true; conseil.setAttribute("role", "status");
+  conseil.innerHTML = '<span aria-hidden="true">⟳</span> Tournez le téléphone pour lire en grand';
+  reader.append(conseil);
+  let conseilTimer = null;
+  function orientation() {
+    const paysage = !!(cur && cur.planches[idx] && cur.planches[idx].paysage), so = screen.orientation;
+    try { if (so && so.lock) { const r = paysage ? so.lock("landscape") : (so.unlock(), null); if (r && r.catch) r.catch(() => {}); } } catch (e) { /* non pris en charge */ }
+    const tourner = paysage && matchMedia("(orientation: portrait)").matches && matchMedia("(pointer: coarse)").matches;
+    clearTimeout(conseilTimer); conseil.hidden = !tourner;
+    if (tourner) conseilTimer = setTimeout(() => { conseil.hidden = true; }, 4500);
+  }
+  matchMedia("(orientation: portrait)").addEventListener("change", () => { if (cur) { orientation(); recaler(); } });
   function majCompteur() {
     num.textContent = cur ? (idx >= cur.planches.length ? "La suite" : (idx + 1) + " sur " + cur.planches.length) : "";
-    if (cur) { precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
+    if (cur) { orientation(); precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
   function aller(d) {
     if (!cur) return;
@@ -85,16 +99,17 @@ window.Lecteur = (() => {
     idx = Math.min(Math.max(planche | 0, 0), n - 1);
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = roman.planches.map((p, i) =>
-      `<figure${p.liens ? ' class="a-liens"' : ""} role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${i + 1} sur ${n}"><img ${Math.abs(i - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="Image générée par IA. ${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">Image générée par IA</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
     if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(-cur.planches.length); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
     track.scrollTo({ left: idx * largeur(), behavior: "auto" }); majCompteur(); lecture(false);
     fermerPartage(false);
-    $("#fermer").focus();
+    entrerPlein();   // le lecteur s'ouvre directement en plein écran : seulement ✕ et ‹ ›
   }
   function fermer() {
-    lecture(false); fermerPartage(false);
+    lecture(false); clearTimeout(conseilTimer); conseil.hidden = true;
+    try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) { /* non pris en charge */ } fermerPartage(false);
     if (immersif()) quitterImmersif(false);
     reader.classList.remove("open"); document.body.style.overflow = "";
     fond().forEach(e => { e.inert = false; });
@@ -157,7 +172,7 @@ window.Lecteur = (() => {
   }, { passive: false });
   addEventListener("keydown", e => {
     if (!cur) return;
-    if (e.key === "Escape") { immersif() ? quitterImmersif() : panneau.hidden ? fermer() : fermerPartage(); }
+    if (e.key === "Escape") { panneau.hidden ? fermer() : fermerPartage(); }
     else if (!panneau.hidden) return;
     else if (e.key === "f" || e.key === "F") basculerPlein();
     else if (e.key === "ArrowRight") { lecture(false); aller(1); }

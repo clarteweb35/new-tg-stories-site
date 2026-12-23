@@ -1,4 +1,7 @@
-// ===== CONTENU DU SITE : modifie seulement ce fichier =====
+// FICHIER GÉNÉRÉ par creer-pages.js à partir de data/*.js : ne pas modifier ici, modifier les fichiers de data/.
+
+// ----- data/01_site.js -----
+// Réglages généraux, films (window.SITE créé ici)
 window.SITE = {
   titre: "New TG Stories",
   accroche: "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.",
@@ -18,16 +21,19 @@ window.SITE = {
 
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
-    { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },
+    { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", vertical: true, description: "Fiction réalisée par IA." },
     { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, bandeAnnonce: true, description: "Bande-annonce réalisée par IA (format vertical)." },
     { titre: "Lana, une nuit en club : le prologue", id: "GYtknu5TPlU", vertical: true, description: "Le prologue en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
     { titre: "Dylan ne travaille pas aujourd’hui", id: "5HFBBmYPg8Y", vertical: true, description: "Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
   ],
 
+};
+
+// ----- data/02_personnages.js -----
   // Personnages : la grille de personnages.html et une fiche par personnage principal (personnage/<id>/) sont générées par creer-pages.js.
   // « autres » : les proches du personnage, présentés dans sa fiche (photo facultative : sans photo, une pastille avec l'initiale s'affiche).
   // « histoires » : ids de romans-photos. Âges, bios et liens : à relire.
-  personnages: [
+window.SITE.personnages = [
     {
       id: "andrea", nom: "Andréa", alias: "Adrien", age: "28 ans",
       accroche: "Adrien, seul à la maison, devient Andréa.",
@@ -999,10 +1005,11 @@ window.SITE = {
       "carrousel": [],
       "autres": []
     }
-  ],
+];
 
+// ----- data/03_personnages_en.js -----
   // Version anglaise des personnages (pages /en/). Même clés que « personnages » : traduire les textes, pas les identifiants.
-  personnagesEn: {
+window.SITE.personnagesEn = {
     julie: {
       "accroche": "Andréa’s partner.",
       "age": "29 years old",
@@ -1778,11 +1785,12 @@ window.SITE = {
         { role: "Théo’s date", texte: "Secretary to the boss at the company where Dylan works, juggling diaries, meetings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie.", liens: "Met at the club with Théo. A friend of Dylan’s end of the night." }
       ]
     }
-  },
+};
 
+// ----- data/04_romans.js -----
   // Romans-photos : chaque image est une planche qui défile
   // Mets tes images dans le dossier romans/nom-du-roman/
-  romans: [
+window.SITE.romans = [
     {
       id: "la-fiole-interdite-v2",
       titre: "La Fiole interdite (V2)",
@@ -2021,9 +2029,9 @@ window.SITE = {
         "Fin."
       ])
     }
-  ]
-};
+];
 
+// ----- data/05_betisier.js -----
 // Bêtisier : les ratés de la génération d’images (page betisier.html).
 window.SITE.betisier = [
   {
@@ -2101,6 +2109,7 @@ function serie(dossier, descriptions) {
   }));
 }
 
+// ----- data/06_romans_suite.js -----
 // Planches floutées (scènes de baiser ou d'intimité) : numéros des images dont le fichier est flouté.
 // Pour flouter ou dé-flouter une planche : changer ici ET remplacer le fichier .jpg correspondant.
 // Plus aucune planche floutée (décision du 2026-12-23) : tout est publié en entier.
@@ -2113,6 +2122,7 @@ window.SITE.romans.forEach(r => {
   });
 });
 
+// ----- data/07_personnages_suite.js -----
 // Marcel Le Goff (III), père de Bruno
 window.SITE.personnages.splice(window.SITE.personnages.findIndex(x => x.id === "marcel-2") + 1, 0, {
   id: "marcel-3", nom: "Marcel Le Goff (III)", age: "", accroche: "Le père de Bruno.", vignette: "", photos: [],
@@ -2171,6 +2181,7 @@ window.SITE.personnagesEn["marcel-3"] = {
 window.SITE.personnages.find(x => x.id === "bruno").photos.push({ src: "personnages/bruno-1972.jpg", alt: "Bruno en 1972, veste en velours côtelé et pantalon évasé", legende: "Bruno, 1972" });
 (window.SITE.personnagesEn.bruno.photos ||= []).push({ alt: "Bruno in 1972, corduroy jacket and flared trousers", legende: "Bruno, 1972" });
 
+// ----- data/08_arbre.js -----
 // Arbre des relations affiché sur les fiches personnages (x sur 1000, y sur 800 ; cadre = visage dans la photo, en % de sa largeur).
 window.SITE.arbre = {
   personnes: [
@@ -2240,6 +2251,7 @@ window.SITE.arbre = {
   ]
 };
 
+// ----- data/09_personnages_liens.js -----
 // Bruno rattaché aux fiches des personnages qui lui sont liés (bloc « Autour de … »)
 [
   ["andrea",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaillent Andréa et Julie.","He founded the company where Andréa and Julie work.","Employeur d’Andréa et de Julie.","Andréa’s and Julie’s employer."]],
@@ -2436,6 +2448,7 @@ window.SITE.personnagesEn.nicolas = {
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
 window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom || x.nom === a.nom + " Le Goff"); if (f) a.fiche = f.id; }));
 
+// ----- data/10_cartons.js -----
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
 window.SITE.cartons = {
@@ -2448,6 +2461,7 @@ window.SITE.cartons = {
 // Dernière planche « page cliquable » : l'image est suivie des boutons Fanvue et MYM (pas d'écran de fin générique).
 window.SITE.romans.forEach(r => { if (r.id === "dylan-ne-travaille-pas" || r.id === "lana-premier-jour-au-bureau") r.planches[r.planches.length - 1].liens = true; });
 
+// ----- data/11_blog.js -----
 // Blog : un billet = une date, un titre, des paragraphes (FR et EN) et une image déjà présente sur le site.
 // Le billet le plus récent en premier.
 window.SITE.blog = [
@@ -2462,6 +2476,32 @@ window.SITE.blog = [
     en: { titre: "The blog is open", texte: ["Here you will find news from the New TG Stories universe: the characters, their ties and what goes on behind the photo stories.", "All images are AI-generated and all characters are fictional adults."] } }
 ];
 
+// ----- data/11_fusion.js -----
+// Fusion « heure + photo » : chaque carton (page noire avec l'heure ou le titre) suivi d'une photo devient UNE seule planche paysage
+// (carton à gauche, photo à droite ; fichier romans/<id>/paysage/NNN.jpg créé par fusionner-planches.js).
+// Le visiteur tourne son téléphone : une seule image à lire au lieu de deux.
+window.SITE.avantFusion = Object.fromEntries(window.SITE.romans.map(r => [r.id, r.planches.slice()]));
+window.SITE.romans.forEach(r => {
+  const cartons = window.SITE.cartons[r.id];
+  if (!cartons || !cartons.length) return;
+  const n = r.planches.length, sortie = [], restants = [];
+  for (let i = 1; i <= n; i++) {
+    const p = r.planches[i - 1];
+    if (cartons.includes(i) && i < n && !cartons.includes(i + 1)) {
+      const photo = r.planches[i];
+      sortie.push(Object.assign({ image: "romans/" + r.id + "/paysage/" + String(i).padStart(3, "0") + ".jpg", alt: p.alt + " " + photo.alt, paysage: true, heure: p.image, photo: photo.image },
+        photo.liens ? { liens: true } : {}, photo.floutee ? { floutee: true } : {}));
+      i++;
+    } else {
+      sortie.push(p);
+      if (cartons.includes(i)) restants.push(sortie.length);
+    }
+  }
+  r.planches = sortie;
+  window.SITE.cartons[r.id] = restants;
+});
+
+// ----- data/12_bd.js -----
 // BD dessinée « Nikki » (Nicolas à Bordeaux, 1999) : planches entières + cases à faire défiler.
 // Pour insérer une planche (ex. la vie d'étudiant), ajouter un objet au bon endroit : les fichiers sont bd/nikki/planche-N.jpg et planche-N-case-K.jpg.
 window.SITE.bd = {

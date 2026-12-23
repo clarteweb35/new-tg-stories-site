@@ -1,0 +1,27 @@
+// Réglages généraux, films (window.SITE créé ici)
+window.SITE = {
+  titre: "New TG Stories",
+  accroche: "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.",
+  // Adresse publique du site (sert aux liens de partage et aux pages d aperçu)
+  urlSite: "https://www.nyxswap.fr/",
+
+  // Roman-photo mis « à la une » sur l'accueil (identifiant du roman)
+  alaune: "dylan-ne-travaille-pas",
+
+  // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires en entier.
+  fanvue: "https://www.fanvue.com/nyxswap.fr",
+
+  // Écran de fin de chaque roman-photo : un bouton n'apparaît que si son adresse est renseignée.
+  // MYM : page de la créatrice (le bouton MYM n’apparaît que si cette adresse est renseignée).
+  mym: "https://mym.fans/Nyxswap",
+  youtube: "https://www.youtube.com/@newTGstories",
+
+  // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
+  films: [
+    { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", vertical: true, description: "Fiction réalisée par IA." },
+    { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, bandeAnnonce: true, description: "Bande-annonce réalisée par IA (format vertical)." },
+    { titre: "Lana, une nuit en club : le prologue", id: "GYtknu5TPlU", vertical: true, description: "Le prologue en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
+    { titre: "Dylan ne travaille pas aujourd’hui", id: "5HFBBmYPg8Y", vertical: true, description: "Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
+  ],
+
+};

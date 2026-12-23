@@ -1,0 +1,180 @@
+{
+  "site": "New TG Stories",
+  "fiction": true,
+  "personnages_adultes": true,
+  "images_generees_par_ia": true,
+  "mention": "Généré par IA · AI-generated · Règlement (UE) 2024/1689",
+  "titre": "Nikki, la BD",
+  "description": "Bordeaux, automne 1999 : Nicolas, 20 ans, vit seul pour la première fois. Une bande dessinée dessinée à la main, case par case, pour adultes.",
+  "url": "https://www.nyxswap.fr/bd.html",
+  "planches": [
+    {
+      "numero": 1,
+      "titre": "Nantes–Bordeaux",
+      "titre_en": "Nantes to Bordeaux",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-1.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-1-case-1.jpg",
+          "texte": "Nantes, septembre 1999. À vingt ans, je pars faire mon IUT à Bordeaux. — « Appelle-nous en arrivant ! » — « Promis ! »",
+          "texte_en": "Nantes, September 1999. At twenty, I'm leaving for my technical institute in Bordeaux. — “Call us when you arrive!” — “Promise!”"
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-1-case-2.jpg",
+          "texte": "Quatre heures de route. Pour la première fois, je ne dois rien à personne.",
+          "texte_en": "Four hours on the road. For the first time, I owe nothing to anyone."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-1-case-3.jpg",
+          "texte": "Bordeaux. Les étudiants, les bus, la Porte d’Aquitaine… Ça y est.",
+          "texte_en": "Bordeaux. Students, buses, the Porte d’Aquitaine… This is it."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-1-case-4.jpg",
+          "texte": "Cours de l’Argonne : un chantier de tramway, une crêperie, et mon premier chez-moi.",
+          "texte_en": "Cours de l’Argonne: a tramway building site, a crêperie, and my first home."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Premier chez-moi",
+      "titre_en": "My first place",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-2.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-2-case-1.jpg",
+          "texte": "Pour la première fois, je vais vivre seul. — « C’est ici… »",
+          "texte_en": "For the first time, I'm going to live alone. — “This is it…”"
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-2-case-2.jpg",
+          "texte": "Premier étage, côté cour.",
+          "texte_en": "First floor, courtyard side."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-2-case-3.jpg",
+          "texte": "Vingt mètres carrés. Une baie vitrée, un lit, une kitchenette.",
+          "texte_en": "Twenty square metres. A bay window, a bed, a kitchenette."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-2-case-4.jpg",
+          "texte": "Et dans mon sac, ce que personne ne sait. — « Enfin chez moi ! »",
+          "texte_en": "And in my bag, what nobody knows. — “Home at last!”"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "L’autre visage du miroir",
+      "titre_en": "The other face in the mirror",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-3.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-3-case-1.jpg",
+          "texte": "Mon sac de randonnée cachait tout ça. Chez mes parents, impossible.",
+          "texte_en": "My hiking bag hid all of this. At my parents’, impossible."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-3-case-2.jpg",
+          "texte": "Ici, personne ne frappera à ma porte.",
+          "texte_en": "Here, nobody will knock on my door."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-3-case-3.jpg",
+          "texte": "Voilà Nikki. — « Bon… ça va venir. »",
+          "texte_en": "Meet Nikki. — “Well… it will come.”"
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-3-case-4.jpg",
+          "texte": "Pas crédible. Mais c’est moi.",
+          "texte_en": "Not convincing. But it's me."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titre": "Le tour du pâté de maisons",
+      "titre_en": "Around the block",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-4.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-4-case-1.jpg",
+          "texte": "Il est minuit. Je n’ai jamais osé sortir comme ça.",
+          "texte_en": "It's midnight. I've never dared to go out like this."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-4-case-2.jpg",
+          "texte": "Si je croise un voisin, je meurs.",
+          "texte_en": "If I meet a neighbour, I'll die."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-4-case-3.jpg",
+          "texte": "Juste le tour du pâté de maisons. Pas plus.",
+          "texte_en": "Just once around the block. No more."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-4-case-4.jpg",
+          "texte": "Personne ne m’a regardée. Je recommence demain.",
+          "texte_en": "Nobody looked at me. Tomorrow, again."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titre": "Dans la lumière des phares",
+      "titre_en": "In the glow of the headlights",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-5.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-1.jpg",
+          "texte": "Bordeaux-Lac, une heure du matin. Je n’avais fait qu’en entendre parler.",
+          "texte_en": "Bordeaux-Lac, one in the morning. I had only heard about it."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-2.jpg",
+          "texte": "Je me gare un peu à l’écart. Je regarde, c’est tout.",
+          "texte_en": "I park a little apart. I only watch."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-3.jpg",
+          "texte": "Les phares tournent autour de moi. Regardée. Désirée, peut-être.",
+          "texte_en": "Headlights circle around me. Looked at. Desired, perhaps."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-5-case-4.jpg",
+          "texte": "Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.",
+          "texte_en": "They only see a silhouette. I feel I'm nothing more than that."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "titre": "La rentrée à l’IUT",
+      "titre_en": "Back to school at the IUT",
+      "image": "https://www.nyxswap.fr/bd/nikki/planche-6.jpg",
+      "cases": [
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-1.jpg",
+          "texte": "Lundi, 8 h. Première rentrée, et première fois que je me prépare seul.",
+          "texte_en": "Monday, 8 a.m. First day back, and the first time I get ready on my own."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-2.jpg",
+          "texte": "Au moins, on n’est pas les seuls à ne rien comprendre. — « Donc, le positionnement du mix… enfin… vous voyez le principe. » — « Il sait de quoi il parle, lui ? »",
+          "texte_en": "At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”"
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-3.jpg",
+          "texte": "Je suis là, bien sage. Mais ma tête est déjà à Bordeaux-Lac, ce soir.",
+          "texte_en": "Here I am, behaving. But my mind is already at Bordeaux-Lac tonight."
+        },
+        {
+          "image": "https://www.nyxswap.fr/bd/nikki/planche-6-case-4.jpg",
+          "texte": "Je rentre. Pour eux, la journée est finie. Pour moi, elle ne fait que commencer. — « À demain, Nico ! »",
+          "texte_en": "I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”"
+        }
+      ]
+    }
+  ]
+}

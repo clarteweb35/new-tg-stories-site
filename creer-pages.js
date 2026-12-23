@@ -6,11 +6,23 @@
 //   - une vraie page par histoire : histoires/<id>/index.html (texte, légendes, liens, données structurées)
 //   - robots.txt, sitemap.xml et llms.txt
 const fs = require("fs"), path = require("path");
+// Le contenu s'écrit dans data/*.js (un fichier par domaine, ordre alphabétique) ; js/data.js en est la concaténation, générée ici (le navigateur charge un seul fichier).
+const dossierData = path.join(__dirname, "data");
+if (fs.existsSync(dossierData)) {
+  const parts = fs.readdirSync(dossierData).filter(f => /\.js$/.test(f)).sort();
+  fs.writeFileSync(path.join(__dirname, "js", "data.js"), "// FICHIER GÉNÉRÉ par creer-pages.js à partir de data/*.js : ne pas modifier ici, modifier les fichiers de data/.\n" + parts.map(f => "\n// ----- data/" + f + " -----\n" + fs.readFileSync(path.join(dossierData, f), "utf8")).join(""));
+}
 global.window = {}; require("./js/data.js");
 const S = window.SITE, base = S.urlSite, fanvue = S.fanvue;
 const e = s => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const json = o => JSON.stringify(o).replace(/</g, "\\u003c");
-const ecrire = (f, t) => fs.writeFileSync(path.join(__dirname, f), t);
+// Toute page HTML reçoit js/menu.js (menu à trois traits) si elle ne l'a pas déjà.
+const avecMenu = (f, t) => {
+  if (!/\.html$/.test(f) || t.includes("js/menu.js") || !t.includes("</body>")) return t;
+  const prefixe = "../".repeat(f.split("/").length - 1);
+  return t.replace("</body>", `<script src="${prefixe}js/menu.js"></script>\n</body>`);
+};
+const ecrire = (f, t) => fs.writeFileSync(path.join(__dirname, f), avecMenu(f.replace(/\\/g, "/"), t));
 const aujourdhui = new Date().toISOString().slice(0, 10);
 const NOM = S.titre, DESC_SITE = "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.";
 const romans = S.romans.filter(r => r.id);
@@ -34,7 +46,8 @@ const uneHtml = une ? `\n<h2>À la une</h2>\n<article class="featured"><a class=
 const accueilJsonLd = `<script type="application/ld+json">${json({
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "@id": base + "#site", url: base, name: NOM, description: DESC_SITE, inLanguage: "fr-FR" },
+    { "@type": "Organization", "@id": base + "#org", name: NOM, url: base, description: DESC_SITE, sameAs: [S.youtube, fanvue, S.mym].filter(Boolean) },
+    { "@type": "WebSite", "@id": base + "#site", url: base, name: NOM, description: DESC_SITE, inLanguage: "fr-FR", publisher: { "@id": base + "#org" } },
     {
       "@type": "CollectionPage", "@id": base + "#page", url: base, name: NOM + " — films et romans-photos de fiction réalisés par IA",
       description: DESC_SITE, inLanguage: "fr-FR", isPartOf: { "@id": base + "#site" },
@@ -59,6 +72,10 @@ remplacer("alaune", uneHtml);
 remplacer("films", "\n" + filmsHtml + "\n");
 remplacer("bandes", "\n" + bandesHtml + "\n");
 remplacer("romans", "\n" + romansHtml + "\n");
+const bdHtml = S.bd && S.bd.planches.length ? `
+<article class="featured featured-bd"><a class="media" href="bd.html" title="Lire la BD"><img loading="lazy" decoding="async" width="1024" height="1536" alt="${e(S.bd.titre)} : planche 1, ${e(S.bd.planches[0].titre)}" src="bd/${e(S.bd.id)}/planche-1.jpg"><span class="badge">${S.bd.planches.length} planches</span><span class="ia-tag">Généré par IA</span></a><div class="body"><p class="kicker">Bande dessinée · 1999</p><h3>${e(S.bd.titre)}</h3><p>${e(S.bd.desc)}</p><ul class="bd-mini" aria-label="Aperçu des planches">${S.bd.planches.map((p, i) => `<li><a href="bd.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" width="498" height="750" alt="" src="bd/${e(S.bd.id)}/planche-${i + 1}-case-1.jpg"></a></li>`).join("")}</ul><p class="actions"><a class="cta big" href="bd.html">Lire la BD</a> <a class="cta big ghost" href="personnage/${e(S.bd.fiche)}/">Découvrir Nicolas et Nikki</a></p></div></article>
+` : "";
+remplacer("bd", bdHtml);
 remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
@@ -75,7 +92,8 @@ for (const r of romans) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "CreativeWork", "@id": url + "#oeuvre", url, name: r.titre, description: r.description, image,
+        "@type": "CreativeWork", "@id": url + "#oeuvre", url, name: r.titre, description: r.description, isAccessibleForFree: true,
+        image: { "@type": "ImageObject", url: image, contentUrl: image, caption: "Couverture de « " + r.titre + " »", creditText: "Généré par IA · AI-generated · Règlement (UE) 2024/1689", creator: { "@type": "Organization", "@id": base + "#org" } },
         genre: "Roman-photo", inLanguage: "fr-FR", isPartOf: { "@type": "WebSite", name: NOM, url: base },
         publisher: { "@type": "Organization", name: NOM, url: base }
       },
@@ -252,7 +270,7 @@ ${pied(l, preG, "personnages.html")}
     // Blog
     if ((S.blog || []).length) {
       const en = l === "en", urlBlog = base + (en ? "en/" : "") + "blog.html";
-      const titre = "Blog — " + NOM, desc = en ? "News from the New TG Stories universe: characters, family ties and behind the photo stories." : "Les nouvelles de l’univers New TG Stories : personnages, liens et coulisses des romans-photos.";
+      const titre = (en ? "Blog: news and behind the scenes — " : "Blog — ") + NOM, desc = en ? "News from the New TG Stories universe: characters, family ties and behind the photo stories." : "Les nouvelles de l’univers New TG Stories : personnages, liens et coulisses des romans-photos.";
       const jour = d => new Date(d + "T12:00:00Z").toLocaleDateString(en ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
       const ldB = { "@context": "https://schema.org", "@type": "Blog", url: urlBlog, name: titre, inLanguage: T.ld, blogPost: S.blog.map(b => ({ "@type": "BlogPosting", headline: (en ? b.en : b).titre, datePublished: b.date, url: urlBlog + "#" + b.id, image: base + b.image })) };
       const autreB = { abs: base + (en ? "" : "en/") + "blog.html", rel: en ? "../blog.html" : "en/blog.html" };
@@ -275,7 +293,7 @@ ${pied(l, preG, "personnages.html")}
       const titre = (en ? B.titreEn : B.titre) + " — " + NOM, desc = en ? B.descEn : B.desc;
       const nom = p => (en ? p.titreEn : p.titre);
       const toutes = B.planches.flatMap((p, i) => p.cases.map((c, k) => ({ p, i, k, t: c[en ? 1 : 0] })));
-      const ldBd = { "@context": "https://schema.org", "@type": "ComicStory", url: urlBd, name: en ? B.titreEn : B.titre, inLanguage: T.ld, description: desc, genre: "Comic", isPartOf: { "@type": "WebSite", name: NOM, url: base }, image: B.planches.map((p, i) => base + "bd/" + B.id + "/planche-" + (i + 1) + ".jpg") };
+      const ldBd = { "@context": "https://schema.org", "@type": "ComicStory", url: urlBd, name: en ? B.titreEn : B.titre, inLanguage: T.ld, description: desc, genre: "Comic", isAccessibleForFree: true, creator: { "@type": "Organization", "@id": base + "#org" }, isPartOf: { "@type": "WebSite", name: NOM, url: base }, image: B.planches.map((p, i) => base + "bd/" + B.id + "/planche-" + (i + 1) + ".jpg") };
       const autreBd = { abs: base + (en ? "" : "en/") + "bd.html", rel: en ? "../bd.html" : "en/bd.html" };
       const L = en
         ? { h2a: "Panel by panel", aide: "Swipe or use the arrows: each panel is readable on its own. Tap a panel to enlarge it.", h2b: "The full pages", aideB: "Tap a page to read it full size and zoom in.", fiche: "Meet Nicolas and Nikki", planche: "Page", case_: "panel", prec: "Previous", suiv: "Next", intro2: "A work of fiction, partly inspired by real life. Adult characters." }
@@ -307,7 +325,8 @@ ${pied(l, preG, "personnages.html")}
       const url = urlFiche(l, p.id), b0 = p.bio[0], desc = p.accroche + " " + (typeof b0 === "string" ? b0 : b0.texte);
       const titre = p.nom + (p.alias ? " (" + T.alias(p.alias) + ")" : "") + " — " + (l === "fr" ? "personnage" : "character") + " — " + NOM;
       const ld = { "@context": "https://schema.org", "@graph": [
-        { "@type": "WebPage", url, name: T.fiche1(p.nom), inLanguage: T.ld, description: desc, image: base + (p.vignette || persos[0].vignette), isPartOf: { "@type": "WebSite", name: NOM, url: base } },
+        { "@type": "WebPage", url, name: T.fiche1(p.nom), inLanguage: T.ld, description: desc, image: base + (p.vignette || persos[0].vignette), isPartOf: { "@type": "WebSite", name: NOM, url: base },
+          mainEntity: { "@type": "Person", name: p.nom, ...(p.alias ? { alternateName: p.alias } : {}), description: p.accroche + (l === "fr" ? " Personnage fictif et adulte." : " Fictional adult character."), url, ...(p.vignette ? { image: base + p.vignette } : {}) } },
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: T.fil[0], item: base },
           { "@type": "ListItem", position: 2, name: T.fil[1], item: urlGrille(l) },
@@ -357,9 +376,7 @@ ${pied(l, preF, "../../personnages.html")}
   }
 }
 
-// ---------- 3. Fichiers pour les robots ----------
-ecrire("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`);
-
+// ---------- 3. Fichiers pour les robots et les IA (voir generer-ia.js) ----------
 const pages = [
   { loc: base, prio: "1.0" },
   ...romans.map(r => ({ loc: base + "histoires/" + r.id + "/", prio: "0.8" })),
@@ -376,34 +393,6 @@ const pages = [
   { loc: base + "a-propos.html", prio: "0.6" },
   { loc: base + "mentions-legales.html", prio: "0.2" }
 ];
-ecrire("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  pages.map(p => `  <url><loc>${e(p.loc)}</loc><lastmod>${aujourdhui}</lastmod><priority>${p.prio}</priority></url>`).join("\n") + `\n</urlset>\n`);
+const resultatIA = require("./generer-ia.js")(S, { base, NOM, romans, e, aujourdhui, DESC_SITE, fanvue, racine: __dirname, pages });
 
-ecrire("llms.txt", `# ${NOM}
-
-> ${DESC_SITE} Toutes les histoires sont lisibles en entier. Plus de contenus sur Fanvue (${fanvue})${S.mym ? " et sur MYM (" + S.mym + ")" : ""}.
-
-${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site publie chaque histoire en entier ; des contenus supplémentaires sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
-
-## Pages
-- [Accueil](${base}): films et romans-photos
-- [Personnages](${base}personnages.html): Andréa (Adrien), Patrick et Dylan (Lana) et leurs proches, bio et photos (version anglaise : ${base}en/personnages.html)
-- [Nikki, la BD](${base}bd.html): bande dessinée dessinée à la main, Bordeaux 1999, case par case
-- [Blog](${base}blog.html): les nouvelles de l’univers
-- [Bêtisier](${base}betisier.html): les ratés de l’IA pendant la création des histoires
-- [À propos](${base}a-propos.html): qui, quoi, comment, questions fréquentes
-- [Mentions légales](${base}mentions-legales.html)
-
-## Romans-photos
-${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/): ${r.description}`).join("\n")}
-
-## Films
-${S.films.map(f => `- [${f.titre}](https://www.youtube.com/watch?v=${f.id}): ${f.description}`).join("\n")}
-
-## Liens
-- [Chaîne YouTube](https://www.youtube.com/@newTGstories)
-- [Plus de contenus sur Fanvue](${fanvue})${S.mym ? `
-- [Plus de contenus sur MYM](${S.mym})` : ""}
-`);
-
-console.log(`${n} pages d'histoire, accueil mis à jour, robots.txt, sitemap.xml et llms.txt créés.`);
+console.log(`${n} pages d'histoire, accueil mis à jour, robots.txt, sitemap.xml, llms.txt, llms-full.txt, feed.xml, ${resultatIA.api} fichiers API et ${resultatIA.markdown} miroirs markdown créés.`);

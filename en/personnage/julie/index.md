@@ -1,0 +1,24 @@
+# Julie
+
+> Andréa’s partner.
+
+- Age : 29 years old
+- Age : 29
+- Lives in : Paris
+- Job : Marketing project manager at the company founded by Bruno
+- Relationship : With Andréa
+
+## Biography
+
+**The discovery.** One afternoon she comes home early with her colleague Malik and discovers Andréa. After the surprise, she asks her name and sits down to talk.
+
+**Portland.** Before Paris, she lived in Portland and shared a flat with Camille. The two friends now work at the same company.
+
+## Around Julie
+
+- **Camille** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
+- **Sofiane** (Her ex) : A barber in Marseille and former actor. — Julie’s former partner.
+
+Page : https://www.nyxswap.fr/en/personnage/julie/
+
+Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

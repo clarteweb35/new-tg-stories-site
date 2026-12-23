@@ -1,0 +1,963 @@
+{
+  "site": "New TG Stories",
+  "fiction": true,
+  "personnages_adultes": true,
+  "images_generees_par_ia": true,
+  "mention": "Généré par IA · AI-generated · Règlement (UE) 2024/1689",
+  "personnages": [
+    {
+      "id": "andrea",
+      "image": "https://www.nyxswap.fr/personnages/andrea-visage.jpg",
+      "fr": {
+        "nom": "Andréa",
+        "age": "28 ans",
+        "accroche": "Adrien, seul à la maison, devient Andréa.",
+        "infos": {
+          "Âge": "28 ans",
+          "Prénom d’usage": "Andréa",
+          "Origine": "Lyon",
+          "Vit à": "Paris, dans un appartement lumineux avec sa compagne Julie",
+          "Métier": "Informaticien dans l’entreprise fondée par Bruno, en télétravail",
+          "Situation": "En couple avec Julie",
+          "Cheveux": "Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)",
+          "Yeux": "Bruns",
+          "Silhouette": "Fine et élancée",
+          "Style d’Andréa": "Chemisier écru, jupe bleu ardoise, ballerines noires, boucles d’oreilles en boules argentées, bracelet fin"
+        },
+        "biographie": [
+          "Origines. Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher.",
+          "Parcours et installation. Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé.",
+          "Ce qu’il fait. Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide.",
+          "Double facette. Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres.",
+          "Routine et QG. Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout.",
+          "Petits travers. Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait.",
+          "Vie à deux. Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/andrea/",
+        "markdown": "https://www.nyxswap.fr/personnage/andrea/index.md"
+      },
+      "en": {
+        "nom": "Andréa",
+        "age": "28 years old",
+        "accroche": "Alone at home, Adrien becomes Andréa.",
+        "infos": {
+          "Age": "28",
+          "Name used": "Andréa",
+          "Origin": "Lyon",
+          "Lives in": "Paris, in a bright apartment with his partner Julie",
+          "Job": "IT developer at the company founded by Bruno, working from home",
+          "Relationship": "With Julie",
+          "Hair": "Dark brown, short at the sides, longer and wavy on top (shoulder-length wavy blond wig for Andréa)",
+          "Eyes": "Brown",
+          "Build": "Slim and slender",
+          "Andréa’s style": "Cream blouse, slate-blue skirt, black ballet flats, silver ball earrings, thin bracelet"
+        },
+        "biographie": [
+          "Origins. Lyon, between a railway-worker father and a seamstress mother: she taught him to recognise a fabric by touch.",
+          "Background and home. He moved to Paris after studying computer science and has lived for two years with his partner Julie in a bright apartment. The bedroom, with its light parquet floor, big window and mirror in the corner, doubles as an improvised film set.",
+          "What he does. IT developer at the company founded by Bruno: he builds and fixes websites and applications. He works from home, which sometimes leaves him whole afternoons of silence in an empty house.",
+          "Two sides. Adrien is the black T-shirt, the grey joggers, the cap worn backwards, the slim build, the thin moustache and the little goatee. Andréa is the clean-shaven face, the shoulder-length wavy blond wig, the bold makeup, the cream blouse, the slate-blue skirt, the black ballet flats, the silver ball earrings and the thin bracelet. He films himself to see himself from the outside, before one day showing himself to others.",
+          "Routine and HQ. Saturday market, thrift shops, a long coffee in front of the screen and calm playlists while he works. His HQ: the bedroom dresser, from which his phone sees everything.",
+          "Little quirks. Folds his clothes into perfect squares, always puts the same cap back in the same place, and redoes every take until the framing is perfect.",
+          "Life together. Julie is his partner. She knows nothing about Andréa until the afternoon she comes home earlier than planned, with her colleague Malik. The discovery is awkward, then the conversation opens up with curiosity and kindness."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/andrea/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/andrea/index.md"
+      }
+    },
+    {
+      "id": "patrick",
+      "image": "https://www.nyxswap.fr/personnages/patrick-veste.jpg",
+      "fr": {
+        "nom": "Patrick",
+        "age": "54 ans",
+        "accroche": "Artisan le jour, bordeaux le week-end.",
+        "infos": {
+          "Âge": "54 ans",
+          "Origine": "Nantes",
+          "Vit à": "Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage",
+          "Métier": "Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel",
+          "Famille": "Marié à Christiane depuis vingt ans ; des adolescents, et une belle-fille, Chloé",
+          "Cheveux": "Bouclés, un peu clairsemés ; barbe de trois jours",
+          "Style": "T-shirt gris délavé le jour ; robe bordeaux ajustée, collants opaques, bottes hautes en cuir et bijoux dorés le soir",
+          "Goûts": "Playlists rock et synth-pop des années 80, brocantes du dimanche"
+        },
+        "biographie": [
+          "Origines. Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique. Il a fréquenté le même lycée que M. Vidal.",
+          "Parcours et installation. Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.",
+          "Ce qu’il fait. Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis.",
+          "Double facette. Au quotidien, T-shirt gris délavé, barbe de trois jours, cheveux bouclés un peu clairsemés et pragmatisme calme. Le soir ou le week-end, il assume un registre beaucoup plus affirmé : robe bordeaux ajustée, collants opaques, bottes hautes en cuir, bijoux dorés et rouge à lèvres, pour des soirées privées, des cabarets ou des shootings où il retrouve un autre rapport à l’espace et au regard.",
+          "Routine et QG. Café serré tôt le matin, brocantes du dimanche, apéros tardifs chez des amis et longues playlists rock ou synth-pop des années 80.",
+          "Petits travers. Garde des vis et des chutes de câble « au cas où » dans trois boîtes différentes, hésite toujours avant de jeter un pot de peinture entamé et passe un temps fou à régler la hauteur de ses cadres.",
+          "Vie de famille. Marié depuis vingt ans avec Christiane, qu’il a rencontrée à l’époque où il travaillait encore sur les chantiers industriels. Ils ont des adolescents, et Chloé, la fille aînée de Christiane, est sa belle-fille.",
+          "Organisation du quotidien. La maison tourne autour des emplois du temps du lycée, des entraînements de sport et des repas du soir. Patrick gère les devis, les petits chantiers de rénovation et les imprévus logistiques de la famille sans faire de vagues.",
+          "L’équilibre avec sa double facette. Christiane est dans la confidence depuis des années et respecte totalement ce jardin secret. Pour les ados, Patrick reste surtout le père en T-shirt gris un peu fatigué qui bricole, râle sur la vaisselle dans l’évier et fait des blagues plates. Il réserve ses sorties en robe bordeaux et bottes en cuir aux week-ends où les enfants sont chez leurs grands-parents ou en soirée chez des amis, afin de garder une séparation claire entre sa vie de père et son espace personnel.",
+          "Ambiance à la maison. Pragmatique et bienveillante. Il écoute ses playlists des années 80 dans le salon pendant que les ados lèvent les yeux au ciel avec leurs casques sur les oreilles, et il trouve toujours une excuse technique pour vérifier le niveau de l’étagère du couloir juste à côté du tableau de la plage."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/patrick/",
+        "markdown": "https://www.nyxswap.fr/personnage/patrick/index.md"
+      },
+      "en": {
+        "nom": "Patrick",
+        "age": "54 years old",
+        "accroche": "Craftsman by day, burgundy at the weekend.",
+        "infos": {
+          "Age": "54",
+          "Origin": "Nantes",
+          "Lives in": "A bright through-apartment, at the end of a hallway hung with a beach painting",
+          "Job": "Jack-of-all-trades craftsman (light renovation, fitting-out), occasional stage manager",
+          "Family": "Married to Christiane for twenty years; teenage children and a stepdaughter, Chloé",
+          "Hair": "Curly and a little thin; three-day stubble",
+          "Style": "Faded grey T-shirt by day; fitted burgundy dress, opaque tights, high leather boots and gold jewellery in the evening",
+          "Tastes": "80s rock and synth-pop playlists, Sunday flea markets"
+        },
+        "biographie": [
+          "Origins. Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast. He went to the same high school as Mr Vidal.",
+          "Background and home. A former industrial maintenance technician who retrained in light renovation and fitting-out. He now lives in a bright through-apartment, at the end of a hallway where a beach painting reminds him of his bearings.",
+          "What he does. Jack-of-all-trades craftsman and occasional stage manager for film shoots, exhibitions and private receptions. During the week he handles quotes, small building jobs and no-fuss repairs.",
+          "Two sides. Day to day: faded grey T-shirt, three-day stubble, curly, slightly thinning hair and calm pragmatism. In the evening or at the weekend he takes on a much bolder look: fitted burgundy dress, opaque tights, high leather boots, gold jewellery and lipstick, for private parties, cabarets or photo shoots where he finds a different relationship to space and to being looked at.",
+          "Routine and HQ. Strong coffee early in the morning, Sunday flea markets, late drinks at friends’ places and long 80s rock or synth-pop playlists.",
+          "Little quirks. Keeps screws and offcuts of cable “just in case” in three different boxes, always hesitates before throwing away a half-used tin of paint, and spends ages adjusting the height of his picture frames.",
+          "Family life. Married for twenty years to Christiane, whom he met back when he still worked on industrial sites. They have teenage children, and Chloé, Christiane’s eldest daughter, is his stepdaughter.",
+          "Running the day. The house revolves around school timetables, sports practice and evening meals. Patrick deals with the quotes, the small renovation jobs and the family’s logistical surprises without making waves.",
+          "Balancing his two sides. Christiane has been in on it for years and fully respects this secret garden. To the kids, Patrick is mostly the slightly tired dad in a grey T-shirt who tinkers, grumbles about the dishes in the sink and tells flat jokes. He keeps his outings in the burgundy dress and leather boots for weekends when the kids are at their grandparents’ or out with friends, to keep a clear line between his life as a father and his personal space.",
+          "Atmosphere at home. Practical and kind. He plays his 80s playlists in the living room while the teenagers roll their eyes behind their headphones, and he always finds a technical excuse to check the level of the hallway shelf right next to the beach painting."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/patrick/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/patrick/index.md"
+      }
+    },
+    {
+      "id": "dylan",
+      "image": "https://www.nyxswap.fr/personnages/lana-blonde.jpg",
+      "fr": {
+        "nom": "Dylan Jones",
+        "age": "26 ans",
+        "accroche": "Monteur vidéo le jour, Lana quand la nuit tombe.",
+        "infos": {
+          "Âge": "26 ans (né le 14 mars 2000)",
+          "Nom d’usage": "Dylan JONES (ou Lana)",
+          "Origine": "Portland, Oregon",
+          "Vit à": "Paris, dans un petit studio à Belleville (depuis trois semaines)",
+          "Métier": "Monteur vidéo dans l’entreprise fondée par Bruno, designer de génériques",
+          "Famille": "Père technicien son, mère professeure d’arts plastiques, frère Théo",
+          "Cheveux": "Mi-longs, bruns, souvent en bataille (perruque blond platine le soir)",
+          "Yeux": "Marron-noisette",
+          "Signes distinctifs": "En soirée : maquillage assumé, créoles, rouge sombre, faux ongles noirs"
+        },
+        "biographie": [
+          "Origines. Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques.",
+          "Arrivée à Paris. Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville.",
+          "Ce qu’il fait. Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien.",
+          "Double facette. En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre.",
+          "Routine et QG. Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/dylan/",
+        "markdown": "https://www.nyxswap.fr/personnage/dylan/index.md"
+      },
+      "en": {
+        "nom": "Dylan Jones",
+        "age": "26 years old",
+        "accroche": "Video editor by day, Lana when night falls.",
+        "infos": {
+          "Age": "26 (born 14 March 2000)",
+          "Name used": "Dylan JONES (or Lana)",
+          "Origin": "Portland, Oregon",
+          "Lives in": "Paris, in a small studio in Belleville (for three weeks)",
+          "Job": "Video editor at the company founded by Bruno, title-sequence designer",
+          "Family": "Father a sound technician, mother an art teacher, brother Théo",
+          "Hair": "Shoulder-length, brown, usually messy (platinum blond wig at night)",
+          "Eyes": "Hazel-brown",
+          "Distinguishing features": "In the evening: bold makeup, hoop earrings, dark red lips, black false nails"
+        },
+        "biographie": [
+          "Origins. Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother.",
+          "Arriving in Paris. He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville.",
+          "What he does. Video editor and title-sequence designer at the Paris company founded by Bruno. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris.",
+          "Two sides. By day he lives in a faded grey T-shirt, messy hair, cold coffee on the desk and the dark circles of the end of an edit. In the evening or at the weekend he gladly switches to a far more polished look: bold makeup, platinum blond wig, hoops and dark red lips, for alternative drag and clubbing nights, performances or shoots with friends in Pigalle and République. Now and then he also sells himself.",
+          "Routine and HQ. Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/dylan/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/dylan/index.md"
+      }
+    },
+    {
+      "id": "laurence",
+      "image": "https://www.nyxswap.fr/personnages/laurence.jpg",
+      "fr": {
+        "nom": "Laurence",
+        "age": "72 ans",
+        "accroche": "Femme d’affaires le jour, Lady Extravaganza sur scène.",
+        "infos": {
+          "Âge": "72 ans",
+          "Vit à": "Lyon",
+          "Métier": "Patronne du cabaret L’Extravagance, ancienne scénariste et productrice",
+          "Situation": "Mariée à Bruno"
+        },
+        "biographie": [
+          "Les débuts. Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza. Sa transition commence en 1982.",
+          "La réussite. Montée à Paris, elle devient scénariste puis productrice de séries, et construit sa fortune par elle-même.",
+          "Aujourd’hui. Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/laurence/",
+        "markdown": "https://www.nyxswap.fr/personnage/laurence/index.md"
+      },
+      "en": {
+        "nom": "Laurence",
+        "age": "72 years old",
+        "accroche": "A businesswoman by day, Lady Extravaganza on stage.",
+        "infos": {
+          "Age": "72",
+          "Lives in": "Lyon",
+          "Job": "Owner of the L’Extravagance cabaret, former screenwriter and producer",
+          "Relationship": "Married to Bruno"
+        },
+        "biographie": [
+          "Beginnings. A literature student in Nantes in the early 1970s, she went on stage at Le Perroquet Rose as Lady Extravaganza. Her transition began in 1982.",
+          "Success. In Paris she became a screenwriter, then a series producer, and built her own fortune.",
+          "Today. Living in Lyon and married to Bruno, her youthful love, she runs L’Extravagance and guides Noé towards Jade."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/laurence/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/laurence/index.md"
+      }
+    },
+    {
+      "id": "noe",
+      "image": "https://www.nyxswap.fr/personnages/noe.jpg",
+      "fr": {
+        "nom": "Noé Le Goff",
+        "age": "24 ans",
+        "accroche": "Informaticien réservé, Noé découvre Jade.",
+        "infos": {
+          "Âge": "24 ans",
+          "Vit à": "Marseille",
+          "Métier": "Informaticien",
+          "Famille": "Demi-frère de Chloé"
+        },
+        "biographie": [
+          "Qui est Noé. Réservé, androgyne, peu à l’aise avec les sentiments, il passe plus de temps devant ses écrans que dehors.",
+          "Lyon. Il vient de Marseille et fait un court séjour à Lyon pour suivre une formation donnée par M. Vidal.",
+          "Son père. Il est en rupture avec son père, Bruno. C’est Laurence qui permettra leur nouvelle rencontre.",
+          "La rencontre. Dans un cadre associatif LGBTQIA+, il rencontre Laurence et découvre peu à peu sa féminité sous le prénom de Jade.",
+          "Les premiers pas. Laurence l’accompagne dans ses premières sorties, puis vers sa transition et la découverte du drag."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/noe/",
+        "markdown": "https://www.nyxswap.fr/personnage/noe/index.md"
+      },
+      "en": {
+        "nom": "Noé Le Goff",
+        "age": "24 years old",
+        "accroche": "A reserved IT developer, Noé discovers Jade.",
+        "infos": {
+          "Age": "24",
+          "Lives in": "Marseille",
+          "Job": "IT developer",
+          "Family": "Chloé’s half-brother"
+        },
+        "biographie": [
+          "Who Noé is. Reserved, androgynous and unsure with feelings, he spends more time at his screens than outside.",
+          "Lyon. He comes from Marseille and is in Lyon for a short stay, to attend a training course given by Mr Vidal.",
+          "His father. He has broken off contact with his father, Bruno. It is Laurence who will bring them together again.",
+          "The meeting. Through an LGBTQIA+ group he meets Laurence and gradually discovers his femininity under the name Jade.",
+          "First steps. Laurence goes with Jade on the first outings, then through her transition and her discovery of drag."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/noe/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/noe/index.md"
+      }
+    },
+    {
+      "id": "sofiane",
+      "image": "https://www.nyxswap.fr/personnages/sofiane.jpg",
+      "fr": {
+        "nom": "Sofiane",
+        "age": "47 ans",
+        "accroche": "Barbier à Marseille, il rêve de devenir drag queen.",
+        "infos": {
+          "Âge": "47 ans",
+          "Vit à": "Marseille",
+          "Métier": "Barbier, ancien comédien",
+          "Silhouette": "Athlétique"
+        },
+        "biographie": [
+          "Origines. Français d’origine algérienne, il a grandi dans un quartier de Marseille où vivent toujours ses parents, attachés aux traditions.",
+          "Parcours. Comédien, il a joué dans une série de Laurence sans percer, avant de se reconvertir dans la coiffure.",
+          "Le rêve. Il veut monter sur scène en drag queen. Gabriel, son client et ami, devient son mentor."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/sofiane/",
+        "markdown": "https://www.nyxswap.fr/personnage/sofiane/index.md"
+      },
+      "en": {
+        "nom": "Sofiane",
+        "age": "47 years old",
+        "accroche": "A Marseille barber who dreams of becoming a drag queen.",
+        "infos": {
+          "Age": "47",
+          "Lives in": "Marseille",
+          "Job": "Barber, former actor",
+          "Build": "Athletic"
+        },
+        "biographie": [
+          "Origins. French of Algerian descent, he grew up in a Marseille neighbourhood where his parents, attached to tradition, still live.",
+          "Background. As an actor he appeared in one of Laurence’s series without breaking through, then retrained as a barber.",
+          "The dream. He wants to go on stage as a drag queen. Gabriel, his customer and friend, becomes his mentor."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/sofiane/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/sofiane/index.md"
+      }
+    },
+    {
+      "id": "gabriel",
+      "image": "https://www.nyxswap.fr/personnages/gabriel.jpg",
+      "fr": {
+        "nom": "Gabriel",
+        "age": "32 ans",
+        "accroche": "Ancien maçon, drag queen professionnelle.",
+        "infos": {
+          "Âge": "32 ans",
+          "Vit à": "Marseille",
+          "Métier": "Drag queen à L’Arc en Ciel Club",
+          "Silhouette": "Athlétique"
+        },
+        "biographie": [
+          "Parcours. Ancien maçon, il a traversé bien des difficultés avant de vivre de son art.",
+          "Transmission. Il transmet son expérience à Sofiane, sans enjoliver les difficultés du métier.",
+          "Amitiés. Avec Malik et Lucas, amis de Marseille, il partage un projet musical.",
+          "Pattaya. Engagé pour un show à Pattaya, il rencontre Camille sur la plage, hors drag. Elle tombe amoureuse de l’homme avant de découvrir l’artiste."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/gabriel/",
+        "markdown": "https://www.nyxswap.fr/personnage/gabriel/index.md"
+      },
+      "en": {
+        "nom": "Gabriel",
+        "age": "32 years old",
+        "accroche": "A former bricklayer, now a professional drag queen.",
+        "infos": {
+          "Age": "32",
+          "Lives in": "Marseille",
+          "Job": "Drag queen at L’Arc en Ciel Club",
+          "Build": "Athletic"
+        },
+        "biographie": [
+          "Background. A former bricklayer, he went through many hardships before making a living from his art.",
+          "Passing it on. He passes his experience on to Sofiane, without sugar-coating how hard the job is.",
+          "Friendships. With Malik and Lucas, friends from Marseille, he shares a music project.",
+          "Pattaya. Booked for a show in Pattaya, he met Camille on the beach, out of drag. She fell for the man before discovering the artist."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/gabriel/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/gabriel/index.md"
+      }
+    },
+    {
+      "id": "marcel",
+      "image": "https://www.nyxswap.fr/personnages/marcel.jpg",
+      "fr": {
+        "nom": "Marcel Le Goff (I)",
+        "age": "39 ans en 1925",
+        "accroche": "Soldat de 1914, puis artiste de cabaret sous le nom de Madeleine.",
+        "infos": {
+          "Époque": "Années 1906-1925",
+          "Origine": "Saint-Mars-du-Désert (Loire-Inférieure)",
+          "Vit à": "Paris",
+          "Métier": "Garçon de café, costumier, puis artiste de cabaret",
+          "Famille": "Veuf, un fils ; arrière-grand-père de Bruno"
+        },
+        "biographie": [
+          "Origines. Né dans une famille de laboureurs, il quitte la Bretagne à 20 ans pour Paris. Devenu veuf, il confie son fils à ses parents.",
+          "La guerre. Mobilisé en 1914 et blessé à Verdun, il est réformé en 1917 et en garde une légère claudication.",
+          "Madeleine. Costumier au Moulin Bleu, il se produit à partir de 1921 sous le nom de Madeleine : chansons sentimentales, imitations de vedettes, et une vie modeste."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/marcel/",
+        "markdown": "https://www.nyxswap.fr/personnage/marcel/index.md"
+      },
+      "en": {
+        "nom": "Marcel Le Goff (I)",
+        "age": "39 in 1925",
+        "accroche": "A soldier of 1914, then a cabaret artist named Madeleine.",
+        "infos": {
+          "Period": "1906-1925",
+          "Origin": "Saint-Mars-du-Désert, western France",
+          "Lives in": "Paris",
+          "Job": "Waiter, costume maker, then cabaret artist",
+          "Family": "Widower with a son; Bruno’s great-grandfather"
+        },
+        "biographie": [
+          "Origins. Born to a family of farm labourers, he left Brittany for Paris at 20. After being widowed, he entrusted his son to his parents.",
+          "The war. Called up in 1914 and wounded at Verdun, he was discharged in 1917 and kept a slight limp.",
+          "Madeleine. A costume maker at Le Moulin Bleu, he began performing as Madeleine in 1921: sentimental songs, impressions of stars, and a modest life."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/marcel/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/marcel/index.md"
+      }
+    },
+    {
+      "id": "bruno",
+      "image": "https://www.nyxswap.fr/personnages/bruno.jpg",
+      "fr": {
+        "nom": "Bruno Le Goff",
+        "age": "76 ans",
+        "accroche": "Héritier, chef d’entreprise, et mari de Laurence.",
+        "infos": {
+          "Âge": "76 ans",
+          "Origine": "Famille fortunée de Nantes",
+          "Métier": "Fondateur d’une entreprise dont le siège est à Paris",
+          "Situation": "Marié à Laurence, après trois premiers mariages",
+          "Famille": "Père de Chloé et de Noé"
+        },
+        "biographie": [
+          "La famille. Arrière-petit-fils de Marcel I, petit-fils de Marcel II, qui a bâti la fortune familiale dans le transport à Nantes, et fils de Marcel III.",
+          "La jeunesse. Charmeur et provocateur, il préfère les soirées étudiantes aux cours. En lettres, à Nantes, il rencontre Laurence, son amour de jeunesse.",
+          "L’entreprise. Il fonde sa propre entreprise, installée à Paris. Andréa, Julie et Dylan y travaillent.",
+          "Les retrouvailles. En 2016, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés.",
+          "Son fils. Noé est en rupture avec lui. C’est Laurence qui permettra leur nouvelle rencontre."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/bruno/",
+        "markdown": "https://www.nyxswap.fr/personnage/bruno/index.md"
+      },
+      "en": {
+        "nom": "Bruno Le Goff",
+        "age": "76 years old",
+        "accroche": "An heir, a company founder, and Laurence’s husband.",
+        "infos": {
+          "Age": "76",
+          "Origin": "A wealthy family from Nantes",
+          "Job": "Founder of a company headquartered in Paris",
+          "Relationship": "Married to Laurence, after three earlier marriages",
+          "Family": "Father of Chloé and Noé"
+        },
+        "biographie": [
+          "Family. Great-grandson of Marcel I, grandson of Marcel II, who built the family fortune in transport in Nantes, and son of Marcel III.",
+          "Youth. Charming and provocative, he preferred student parties to classes. Studying literature in Nantes, he met Laurence, his youthful love.",
+          "The company. He founded his own company, based in Paris. Andréa, Julie and Dylan work there.",
+          "Reunion. In 2016, buying a Paris building for his headquarters brought him back to Laurence. They are now married.",
+          "His son. Noé has broken off contact with him. It is Laurence who will bring them together again."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/bruno/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/bruno/index.md"
+      }
+    },
+    {
+      "id": "julie",
+      "image": "https://www.nyxswap.fr/personnages/julie.jpg",
+      "fr": {
+        "nom": "Julie",
+        "age": "29 ans",
+        "accroche": "La compagne d’Andréa.",
+        "infos": {
+          "Âge": "29 ans",
+          "Vit à": "Paris",
+          "Métier": "Chargée de projet marketing dans l’entreprise fondée par Bruno",
+          "Situation": "En couple avec Andréa"
+        },
+        "biographie": [
+          "La découverte. Un après-midi, elle rentre plus tôt que prévu avec son collègue Malik et découvre Andréa. Après la surprise, elle demande son prénom et s’assoit pour parler.",
+          "Portland. Avant Paris, elle a vécu à Portland, en colocation avec Camille. Les deux amies travaillent aujourd’hui dans la même entreprise."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/julie/",
+        "markdown": "https://www.nyxswap.fr/personnage/julie/index.md"
+      },
+      "en": {
+        "nom": "Julie",
+        "age": "29 years old",
+        "accroche": "Andréa’s partner.",
+        "infos": {
+          "Age": "29",
+          "Lives in": "Paris",
+          "Job": "Marketing project manager at the company founded by Bruno",
+          "Relationship": "With Andréa"
+        },
+        "biographie": [
+          "The discovery. One afternoon she comes home early with her colleague Malik and discovers Andréa. After the surprise, she asks her name and sits down to talk.",
+          "Portland. Before Paris, she lived in Portland and shared a flat with Camille. The two friends now work at the same company."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/julie/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/julie/index.md"
+      }
+    },
+    {
+      "id": "malik",
+      "image": "https://www.nyxswap.fr/personnages/malik.jpg",
+      "fr": {
+        "nom": "Malik",
+        "age": "32 ans",
+        "accroche": "Collègue de Julie, musicien venu de Marseille.",
+        "infos": {
+          "Âge": "32 ans",
+          "Origine": "Marseille",
+          "Métier": "Directeur artistique, collègue de Julie",
+          "Passions": "Musique et photographie"
+        },
+        "biographie": [
+          "La rencontre. Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance.",
+          "La musique. Avec Gabriel et Lucas, ses amis de Marseille, il partage un projet musical."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/malik/",
+        "markdown": "https://www.nyxswap.fr/personnage/malik/index.md"
+      },
+      "en": {
+        "nom": "Malik",
+        "age": "32 years old",
+        "accroche": "Julie’s colleague, a musician from Marseille.",
+        "infos": {
+          "Age": "32",
+          "Origin": "Marseille",
+          "Job": "Art director, Julie’s colleague",
+          "Passions": "Music and photography"
+        },
+        "biographie": [
+          "The meeting. He is with Julie the day she discovers Andréa, and takes it kindly.",
+          "Music. With Gabriel and Lucas, his friends from Marseille, he shares a music project."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/malik/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/malik/index.md"
+      }
+    },
+    {
+      "id": "christiane",
+      "image": "https://www.nyxswap.fr/personnages/christine.jpg",
+      "fr": {
+        "nom": "Christiane",
+        "age": null,
+        "accroche": "La mère de Chloé et la femme de Patrick.",
+        "infos": {
+          "Famille": "Mère de Chloé et d’autres enfants",
+          "Situation": "Mariée à Patrick"
+        },
+        "biographie": [
+          "Sa famille. Elle a eu Chloé très jeune, puis d’autres enfants avec Patrick.",
+          "La confidence. Elle connaît depuis des années le jardin secret de Patrick et le respecte totalement."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/christiane/",
+        "markdown": "https://www.nyxswap.fr/personnage/christiane/index.md"
+      },
+      "en": {
+        "nom": "Christiane",
+        "age": null,
+        "accroche": "Chloé’s mother and Patrick’s wife.",
+        "infos": {
+          "Family": "Mother of Chloé and other children",
+          "Relationship": "Married to Patrick"
+        },
+        "biographie": [
+          "Family. She had Chloé very young, then other children with Patrick.",
+          "Trust. She has known about Patrick’s secret garden for years and fully respects it."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/christiane/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/christiane/index.md"
+      }
+    },
+    {
+      "id": "chloe",
+      "image": "https://www.nyxswap.fr/personnages/chloe-portrait.jpg",
+      "fr": {
+        "nom": "Chloé Le Goff",
+        "age": "26 ans",
+        "accroche": "Secrétaire le jour, fille de Bruno.",
+        "infos": {
+          "Âge": "26 ans",
+          "Métier": "Secrétaire du patron dans l’entreprise fondée par Bruno",
+          "Famille": "Fille de Bruno et de Christiane, demi-sœur de Noé"
+        },
+        "biographie": [
+          "Au travail. Son père l’a fait embaucher comme secrétaire du dirigeant.",
+          "Au club. Un soir, elle rencontre Théo et finit la nuit à rire avec lui, Dylan et Lucas."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/chloe/",
+        "markdown": "https://www.nyxswap.fr/personnage/chloe/index.md"
+      },
+      "en": {
+        "nom": "Chloé Le Goff",
+        "age": "26 years old",
+        "accroche": "A secretary by day, Bruno’s daughter.",
+        "infos": {
+          "Age": "26",
+          "Job": "Secretary to the boss at the company founded by Bruno",
+          "Family": "Daughter of Bruno and Christiane, Noé’s half-sister"
+        },
+        "biographie": [
+          "At work. Her father got her hired as the boss’s secretary.",
+          "At the club. One evening she meets Théo and ends the night laughing with him, Dylan and Lucas."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/chloe/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/chloe/index.md"
+      }
+    },
+    {
+      "id": "theo",
+      "image": "https://www.nyxswap.fr/personnages/theo.jpg",
+      "fr": {
+        "nom": "Théo",
+        "age": "29 ans",
+        "accroche": "Le frère de Dylan, son premier soutien.",
+        "infos": {
+          "Âge": "29 ans",
+          "Origine": "Portland, Oregon",
+          "Vit à": "Paris, depuis trois ans",
+          "Métier": "Responsable de salle dans un restaurant du 11e"
+        },
+        "biographie": [
+          "Le grand frère. Il a aidé Dylan à s’installer à Paris et le soutient sans réserve.",
+          "L’entremetteur. C’est lui qui présente Lucas à Lana, sans prévenir ni l’un ni l’autre.",
+          "Pattaya. Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Ploy dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/theo/",
+        "markdown": "https://www.nyxswap.fr/personnage/theo/index.md"
+      },
+      "en": {
+        "nom": "Théo",
+        "age": "29 years old",
+        "accroche": "Dylan’s brother and first supporter.",
+        "infos": {
+          "Age": "29",
+          "Origin": "Portland, Oregon",
+          "Lives in": "Paris, for three years",
+          "Job": "Floor manager at a restaurant in the 11th arrondissement"
+        },
+        "biographie": [
+          "Big brother. He helped Dylan settle in Paris and supports him fully.",
+          "Matchmaker. He is the one who introduces Lucas to Lana, without warning either of them.",
+          "Pattaya. He went to Pattaya with Gabriel. While his friend and Camille were falling in love, he noticed Ploy backstage at the cabaret and found that loving someone is not the same as supporting his brother."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/theo/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/theo/index.md"
+      }
+    },
+    {
+      "id": "lucas",
+      "image": "https://www.nyxswap.fr/personnages/lucas.jpg",
+      "fr": {
+        "nom": "Lucas",
+        "age": "32 ans",
+        "accroche": "Architecte d’intérieur et musicien.",
+        "infos": {
+          "Âge": "32 ans",
+          "Origine": "Marseille",
+          "Métier": "Architecte d’intérieur indépendant"
+        },
+        "biographie": [
+          "La rencontre. Ami de Théo, il fait la connaissance de Lana un soir dans un club.",
+          "La musique. Avec Gabriel et Malik, il partage un projet musical."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/lucas/",
+        "markdown": "https://www.nyxswap.fr/personnage/lucas/index.md"
+      },
+      "en": {
+        "nom": "Lucas",
+        "age": "32 years old",
+        "accroche": "Interior architect and musician.",
+        "infos": {
+          "Age": "32",
+          "Origin": "Marseille",
+          "Job": "Freelance interior architect"
+        },
+        "biographie": [
+          "The meeting. A friend of Théo’s, he meets Lana one evening at a club.",
+          "Music. He shares a music project with Gabriel and Malik."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/lucas/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/lucas/index.md"
+      }
+    },
+    {
+      "id": "marcel-2",
+      "image": "https://www.nyxswap.fr/personnages/marcel-2.jpg",
+      "fr": {
+        "nom": "Marcel Le Goff (II)",
+        "age": null,
+        "accroche": "Parti de rien, il a fondé la fortune familiale.",
+        "infos": {
+          "Origine": "Loire-Inférieure",
+          "Activité": "Transport routier et logistique portuaire à Nantes",
+          "Famille": "Fils de Marcel et de Jeanne, grand-père de Bruno"
+        },
+        "biographie": [
+          "L’enfance. Élevé par ses grands-parents laboureurs, il apprend la mécanique à 14 ans.",
+          "L’ascension. Premier camion en 1932, entreprise de transport en 1936, forte croissance après la guerre.",
+          "L’héritage. Dans les années 1970, il transmet peu à peu ses affaires à son fils, Marcel III, le père de Bruno."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/marcel-2/",
+        "markdown": "https://www.nyxswap.fr/personnage/marcel-2/index.md"
+      },
+      "en": {
+        "nom": "Marcel Le Goff (II)",
+        "age": null,
+        "accroche": "He started with nothing and founded the family fortune.",
+        "infos": {
+          "Origin": "Western France",
+          "Business": "Road haulage and port logistics in Nantes",
+          "Family": "Son of Marcel and Jeanne, Bruno’s grandfather"
+        },
+        "biographie": [
+          "Childhood. Raised by his grandparents, farm labourers, he learned mechanics at 14.",
+          "The rise. His first truck in 1932, his haulage company in 1936, strong growth after the war.",
+          "Legacy. In the 1970s he gradually handed the business to his son, Marcel III, Bruno’s father."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/marcel-2/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/marcel-2/index.md"
+      }
+    },
+    {
+      "id": "marcel-3",
+      "image": "https://www.nyxswap.fr/personnages/marcel-3.jpg",
+      "fr": {
+        "nom": "Marcel Le Goff (III)",
+        "age": null,
+        "accroche": "Le père de Bruno.",
+        "infos": {
+          "Famille": "Fils de Marcel II, père de Bruno"
+        },
+        "biographie": [
+          "La succession. Dans les années 1970, il reprend peu à peu les affaires fondées par son père."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/marcel-3/",
+        "markdown": "https://www.nyxswap.fr/personnage/marcel-3/index.md"
+      },
+      "en": {
+        "nom": "Marcel Le Goff (III)",
+        "age": null,
+        "accroche": "Bruno’s father.",
+        "infos": {
+          "Family": "Son of Marcel II, father of Bruno"
+        },
+        "biographie": [
+          "Taking over. In the 1970s he gradually took over the business his father had founded."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/marcel-3/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/marcel-3/index.md"
+      }
+    },
+    {
+      "id": "jeanne",
+      "image": "https://www.nyxswap.fr/personnages/jeanne.jpg",
+      "fr": {
+        "nom": "Jeanne",
+        "age": null,
+        "accroche": "L’épouse de Marcel.",
+        "infos": {
+          "Époque": "1888-1910",
+          "Origine": "Saint-Mars-du-Désert",
+          "Situation": "Mariée à Marcel en 1909"
+        },
+        "biographie": [
+          "Une vie brève. Née Jeanne Marie Renaud, elle épouse Marcel à Saint-Mars-du-Désert. Elle meurt des suites de son accouchement, laissant un fils, Marcel."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/jeanne/",
+        "markdown": "https://www.nyxswap.fr/personnage/jeanne/index.md"
+      },
+      "en": {
+        "nom": "Jeanne",
+        "age": null,
+        "accroche": "Marcel’s wife.",
+        "infos": {
+          "Period": "1888-1910",
+          "Origin": "Saint-Mars-du-Désert",
+          "Relationship": "Married Marcel in 1909"
+        },
+        "biographie": [
+          "A short life. Born Jeanne Marie Renaud, she married Marcel in Saint-Mars-du-Désert. She died after childbirth, leaving a son, Marcel."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/jeanne/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/jeanne/index.md"
+      }
+    },
+    {
+      "id": "camille",
+      "image": "https://www.nyxswap.fr/personnages/camille.jpg",
+      "fr": {
+        "nom": "Camille",
+        "age": "32 ans",
+        "accroche": "La collègue qui accueille Lana.",
+        "infos": {
+          "Âge": "32 ans",
+          "Vit à": "Paris",
+          "Travail": "Dans la même entreprise que Lana"
+        },
+        "biographie": [
+          "Le premier jour. Sourire facile, elle apporte un café à Lana puis l’invite à déjeuner. La peur recule.",
+          "Portland. Elle a vécu à Portland, où Julie était sa colocataire. Quand elle apprend que Dylan vient de la même ville, elle s’intéresse tout de suite à lui.",
+          "Pattaya. En vacances à Pattaya, elle rencontre sur la plage un homme calme, sans perruque ni maquillage : Gabriel. C’est au cabaret qu’elle découvre la reine de scène. Leur histoire d’amour commence là."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/camille/",
+        "markdown": "https://www.nyxswap.fr/personnage/camille/index.md"
+      },
+      "en": {
+        "nom": "Camille",
+        "age": "32 years old",
+        "accroche": "The colleague who welcomes Lana.",
+        "infos": {
+          "Age": "32",
+          "Lives in": "Paris",
+          "Work": "At the same company as Lana"
+        },
+        "biographie": [
+          "The first day. With her easy smile, she brings Lana a coffee, then asks her to lunch. The fear recedes.",
+          "Portland. She lived in Portland, where Julie was her flatmate. When she learns that Dylan comes from the same city, she takes an interest in him straight away.",
+          "Pattaya. On holiday in Pattaya, she met a quiet man on the beach, with no wig and no make-up: Gabriel. Only at the cabaret did she discover the stage queen. Their love story began there."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/camille/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/camille/index.md"
+      }
+    },
+    {
+      "id": "vidal",
+      "image": "https://www.nyxswap.fr/personnages/vidal.jpg",
+      "fr": {
+        "nom": "M. Vidal",
+        "age": "50 ans",
+        "accroche": "Le manager au ton posé.",
+        "infos": {
+          "Âge": "50 ans",
+          "Origine": "Nantes",
+          "Métier": "Manager de Lana"
+        },
+        "biographie": [
+          "Nantes. Il vient de Nantes et a fréquenté le même lycée que Patrick.",
+          "L’accueil. Il accueille Lana simplement, par son prénom, et la présente à Camille.",
+          "La formation. À Lyon, il donne une formation que suit Noé."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/vidal/",
+        "markdown": "https://www.nyxswap.fr/personnage/vidal/index.md"
+      },
+      "en": {
+        "nom": "M. Vidal",
+        "age": "50 years old",
+        "accroche": "A calm, even-voiced manager.",
+        "infos": {
+          "Age": "50",
+          "Origin": "Nantes",
+          "Job": "Lana’s manager"
+        },
+        "biographie": [
+          "Nantes. He comes from Nantes and went to the same high school as Patrick.",
+          "The welcome. He welcomes Lana simply, by her name, and introduces her to Camille.",
+          "The course. In Lyon he gives a training course that Noé attends."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/vidal/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/vidal/index.md"
+      }
+    },
+    {
+      "id": "elias",
+      "image": "https://www.nyxswap.fr/personnages/elias.jpg",
+      "fr": {
+        "nom": "Élias",
+        "age": "environ 25 ans",
+        "accroche": "Une gorgée, et Élias devient Élia.",
+        "infos": {
+          "Âge": "environ 25 ans",
+          "Signes": "Yeux bruns, sourcils marqués, cheveux bouclés"
+        },
+        "biographie": [
+          "La maison. Explorateur curieux, il entre dans une maison abandonnée et découvre un passage sous l’escalier.",
+          "La fiole. Un liquide violet, une seule gorgée, et Élias devient Élia."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/elias/",
+        "markdown": "https://www.nyxswap.fr/personnage/elias/index.md"
+      },
+      "en": {
+        "nom": "Élias",
+        "age": "about 25",
+        "accroche": "One sip, and Élias becomes Élia.",
+        "infos": {
+          "Age": "about 25",
+          "Features": "Brown eyes, strong eyebrows, curly hair"
+        },
+        "biographie": [
+          "The house. A curious explorer, he enters an abandoned house and finds a passage under the stairs.",
+          "The vial. A violet liquid, a single sip, and Élias becomes Élia."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/elias/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/elias/index.md"
+      }
+    },
+    {
+      "id": "ploy",
+      "image": "https://www.nyxswap.fr/personnages/ploy.jpg",
+      "fr": {
+        "nom": "Ploy Wattana",
+        "age": "27 ans",
+        "accroche": "Costumière le jour, danseuse les soirs de spectacle.",
+        "infos": {
+          "Âge": "27 ans",
+          "Nom complet": "Ploynaphat WATTANA (Ploy)",
+          "Vit à": "Pattaya, Thaïlande",
+          "Métier": "Costumière et danseuse dans un cabaret"
+        },
+        "biographie": [
+          "Le cabaret. Femme trans thaïlandaise (kathoey), elle coud les costumes de scène et monte sur les planches les soirs de spectacle.",
+          "La rencontre. Théo la remarque en coulisses. Entre un peu d’anglais et beaucoup de gestes, elle lui fait découvrir son Pattaya : le marché de nuit, la plage à l’aube, sa famille.",
+          "Ce qu’elle veut. Ne pas être une parenthèse de vacances."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/ploy/",
+        "markdown": "https://www.nyxswap.fr/personnage/ploy/index.md"
+      },
+      "en": {
+        "nom": "Ploy Wattana",
+        "age": "27 years old",
+        "accroche": "A costume maker by day, a dancer on show nights.",
+        "infos": {
+          "Age": "27",
+          "Full name": "Ploynaphat WATTANA (Ploy)",
+          "Lives in": "Pattaya, Thailand",
+          "Job": "Costume maker and dancer at a cabaret"
+        },
+        "biographie": [
+          "The cabaret. A Thai trans woman (kathoey), she sews the stage costumes and performs on show nights.",
+          "The meeting. Théo notices her backstage. With a little English and a lot of gestures, she shows him her Pattaya: the night market, the beach at dawn, her family.",
+          "What she wants. Not to be a holiday interlude."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/ploy/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/ploy/index.md"
+      }
+    },
+    {
+      "id": "nicolas",
+      "image": "https://www.nyxswap.fr/personnages/nicolas.jpg",
+      "fr": {
+        "nom": "Nicolas",
+        "age": "20 ans (en 1999)",
+        "accroche": "Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.",
+        "infos": {
+          "Âge": "20 ans en 1999",
+          "Alias": "Nikki",
+          "Origine": "Nantes",
+          "Vit à": "Bordeaux, dans son premier appartement",
+          "Études": "IUT de Bordeaux (marketing), promotion 1999",
+          "Véhicule": "Une Saab 9000 blanche (immatriculée en Loire-Atlantique), offerte pour le permis"
+        },
+        "biographie": [
+          "Arrivée à Bordeaux. Automne 1999 : Nicolas quitte Nantes pour l’IUT de Bordeaux. Pour la première fois il vit seul, dans un immeuble des années 80 au-dessus d’une crêperie, pendant que le tramway est en chantier sous ses fenêtres.",
+          "Nikki. Il s’est déjà travesti en cachette : une garde-robe rangée dans un sac de randonnée, une perruque de magasin de farces. Nikki est le prénom qu’il se donne. Il ne cherche aucune transition médicale : il veut seulement savoir qui il est quand personne ne regarde.",
+          "Étudiant le jour. À l’IUT, Nicolas est juste Nicolas. Son chargé de TP de marketing, Patrick, est nantais comme lui ; son camarade Sofiane, du même âge, est dans la même promotion. Personne ne se doute de rien.",
+          "Bordeaux-Lac. La nuit, Nikki s’aventure jusqu’au grand parking du parc des expositions de Bordeaux-Lac, où les phares tournent autour de sa Saab. Regardée, désirée peut-être, elle se sent parfois réduite à une silhouette.",
+          "Les trois temps. L’expérimentation solitaire dans l’appartement, les premières sorties de nuit, puis une féminité plus naturelle et une vraie vie sociale.",
+          "Emma. Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/nicolas/",
+        "markdown": "https://www.nyxswap.fr/personnage/nicolas/index.md"
+      },
+      "en": {
+        "nom": "Nicolas",
+        "age": "20 years old (in 1999)",
+        "accroche": "A student from Nantes in Bordeaux, discovering Nikki, his other self.",
+        "infos": {
+          "Age": "20 in 1999",
+          "Alias": "Nikki",
+          "Origin": "Nantes",
+          "Lives in": "Bordeaux, in his first flat",
+          "Studies": "IUT de Bordeaux (marketing), class of 1999",
+          "Vehicle": "A white Saab 9000 (registered in Loire-Atlantique), a gift for passing his driving test"
+        },
+        "biographie": [
+          "Arriving in Bordeaux. Autumn 1999: Nicolas leaves Nantes for the IUT in Bordeaux. For the first time he lives alone, in an 80s building above a crêperie, with the tramway under construction below his windows.",
+          "Nikki. He has already crossdressed in secret: a wardrobe kept in a hiking bag, a wig from a joke shop. Nikki is the name he gives himself. He seeks no medical transition: he only wants to know who he is when nobody is looking.",
+          "Student by day. At the IUT, Nicolas is just Nicolas. His marketing lab instructor, Patrick, is from Nantes like him; his classmate Sofiane, the same age, is in the same year. Nobody suspects a thing.",
+          "Bordeaux-Lac. At night, Nikki ventures to the big car park of the Bordeaux-Lac exhibition centre, where headlights circle her Saab. Looked at, perhaps desired, she sometimes feels reduced to a silhouette.",
+          "Three stages. Solitary experimentation at home, the first nights out, then a more natural femininity and a real social life.",
+          "Emma. A British Erasmus student enters his life. She is the first to see Nikki, and perhaps the first to see Nicolas."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/nicolas/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/nicolas/index.md"
+      }
+    }
+  ]
+}

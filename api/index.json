@@ -1,0 +1,23 @@
+{
+  "site": "New TG Stories",
+  "url": "https://www.nyxswap.fr/",
+  "description": "Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.",
+  "fiction": true,
+  "personnages_adultes": true,
+  "images_generees_par_ia": true,
+  "mention": "Généré par IA · AI-generated · Règlement (UE) 2024/1689",
+  "langues": [
+    "fr",
+    "en"
+  ],
+  "resume_llm": "https://www.nyxswap.fr/llms.txt",
+  "resume_llm_complet": "https://www.nyxswap.fr/llms-full.txt",
+  "flux_atom": "https://www.nyxswap.fr/feed.xml",
+  "sitemap": "https://www.nyxswap.fr/sitemap.xml",
+  "endpoints": [
+    "https://www.nyxswap.fr/api/personnages.json",
+    "https://www.nyxswap.fr/api/romans.json",
+    "https://www.nyxswap.fr/api/bd.json",
+    "https://www.nyxswap.fr/api/blog.json"
+  ]
+}

@@ -1,0 +1,43 @@
+# Andréa
+
+> Adrien, seul à la maison, devient Andréa.
+
+alias Adrien
+
+- Âge : 28 ans
+- Âge : 28 ans
+- Prénom d’usage : Andréa
+- Origine : Lyon
+- Vit à : Paris, dans un appartement lumineux avec sa compagne Julie
+- Métier : Informaticien dans l’entreprise fondée par Bruno, en télétravail
+- Situation : En couple avec Julie
+- Cheveux : Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)
+- Yeux : Bruns
+- Silhouette : Fine et élancée
+- Style d’Andréa : Chemisier écru, jupe bleu ardoise, ballerines noires, boucles d’oreilles en boules argentées, bracelet fin
+
+## Biographie
+
+**Origines.** Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher.
+
+**Parcours et installation.** Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé.
+
+**Ce qu’il fait.** Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide.
+
+**Double facette.** Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres.
+
+**Routine et QG.** Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout.
+
+**Petits travers.** Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait.
+
+**Vie à deux.** Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance.
+
+## Autour de Andréa
+
+- **Julie** (Sa compagne) : Chargée de projet marketing dans l’entreprise fondée par Bruno, à Paris, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler. — Compagne d’Adrien. Rentre avec son collègue Malik.
+- **Malik** (Collègue de Julie) : Directeur artistique dans la même entreprise que Julie. Originaire de Marseille, musicien, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance. — Collègue de Julie, qui l’invite à la maison. Il rencontre Andréa le jour même.
+- **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaillent Andréa et Julie. — Employeur d’Andréa et de Julie.
+
+Page : https://www.nyxswap.fr/personnage/andrea/
+
+Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
