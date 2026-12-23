@@ -8,7 +8,7 @@ window.SITE = {
   // Roman-photo mis « à la une » sur l'accueil (identifiant du roman)
   alaune: "dylan-ne-travaille-pas",
 
-  // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires ; seules les scènes de baiser ou d'intimité sont floutées.
+  // Page Fanvue : version complète et contenus exclusifs. Le site montre toutes les histoires en entier.
   fanvue: "https://www.fanvue.com/nyxswap.fr",
 
   // Écran de fin de chaque roman-photo : un bouton n'apparaît que si son adresse est renseignée.
@@ -19,7 +19,7 @@ window.SITE = {
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [
     { titre: "Elle est rentrée plus tôt (V1)", id: "je2F9XcokzU", description: "Fiction réalisée par IA." },
-    { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, description: "Bande-annonce réalisée par IA (format vertical)." },
+    { titre: "Elle est rentrée plus tôt… — Bande-annonce", id: "gqkvMW2-_uk", vertical: true, bandeAnnonce: true, description: "Bande-annonce réalisée par IA (format vertical)." },
     { titre: "Lana, une nuit en club : le prologue", id: "GYtknu5TPlU", vertical: true, description: "Le prologue en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
     { titre: "Dylan ne travaille pas aujourd’hui", id: "5HFBBmYPg8Y", vertical: true, description: "Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes." },
   ],
@@ -1817,7 +1817,7 @@ window.SITE = {
     {
       id: "dylan-ne-travaille-pas",
       titre: "Dylan ne travaille pas aujourd’hui",
-      description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 27 images, heure par heure. Personnage fictif et adulte.",
+      description: "Du T-shirt gris du matin aux nuits en ville : une transformation en 35 images, heure par heure. Personnage fictif et adulte.",
       couverture: "romans/dylan-ne-travaille-pas/couverture.jpg",
       planches: serie("dylan-ne-travaille-pas", [
         "Carte titre : Dylan ne travaille pas aujourd’hui.",
@@ -1846,6 +1846,14 @@ window.SITE = {
         "Un manteau de fausse fourrure sur les épaules.",
         "16 h 30 : Dehors, en fin de journée.",
         "Dehors, en fin de journée.",
+        "16 h 45 : Elle s’approche d’une voiture.",
+        "Elle s’approche d’une voiture.",
+        "17 h 03 : Petit tour en forêt.",
+        "Écran noir.",
+        "3 h 35 : Il est tard. La rue est déserte.",
+        "De nuit, un billet à la main.",
+        "3 h 42 : Une rue vide. Elle se photographie.",
+        "Un selfie dans la rue vide.",
         "Dernière page : plus de contenus sur nyxswap.fr, liens Fanvue et MYM."
       ])
     },
@@ -1862,9 +1870,62 @@ window.SITE = {
       ])
     },
     {
+      id: "lana-et-lucas-californique",
+      titre: "Lana, une nuit au Californique",
+      description: "De 19 h à 13 h 47, heure par heure : Dylan se prépare, devient Lana, retrouve son frère Théo au club, rencontre Lucas, danse maladroitement à côté de lui, puis le slow, le selfie de 4 h 37, le baiser de 5 h 02 et le réveil au studio. Roman-photo en 45 images. Personnages fictifs et adultes.",
+      couverture: "romans/lana-et-lucas-californique/couverture.jpg",
+      planches: serie("lana-et-lucas-californique", [
+        "Carte titre : Lana, une nuit au Californique.",
+        "19 h 00 : Le réveil.",
+        "Le réveil, assis au bord du lit.",
+        "20 h 00 : Un visage propre, une page blanche.",
+        "Le fond de teint, devant le miroir.",
+        "21 h 00 : Dernière retouche.",
+        "Dernière retouche à la coiffeuse.",
+        "22 h 00 : La perruque, la tenue. Elle apparaît.",
+        "La perruque brune, devant le miroir.",
+        "Un selfie avant de partir.",
+        "22 h 30 : La file d’attente. Un grand souffle.",
+        "Devant l’entrée du Californique.",
+        "Un selfie devant le club.",
+        "22 h 50 : Un verre pour tenir.",
+        "Elle commande au bar.",
+        "Un selfie au bar.",
+        "23 h 00 : Une main sur l’épaule.",
+        "Théo la reconnaît au bar.",
+        "23 h 15 : « Tu es superbe. »",
+        "Dylan et Théo, l’étreinte entre frères.",
+        "23 h 30 : « Lana, je te présente Lucas. »",
+        "Lana rencontre Lucas.",
+        "23 h 40 : Un toast.",
+        "Lana et Lucas trinquent au bar.",
+        "0 h 15 : Chacun sa part de piste, à un mètre l’un de l’autre.",
+        "Côte à côte sur la piste, un peu gênés.",
+        "0 h 45 : Sur la piste, la musique ne compte plus.",
+        "Le slow.",
+        "1 h 00 : La fin de soirée approche.",
+        "Au salon, en fin de soirée.",
+        "4 h 37 : Une photo pour s’en souvenir.",
+        "Le selfie de groupe au vestiaire.",
+        "5 h 02 : Devant le club.",
+        "Devant le club, un baiser.",
+        "5 h 35 : Devant chez elle.",
+        "Devant l’immeuble, la porte tenue ouverte.",
+        "5 h 45 : « Chez moi, c’est un peu le bazar. »",
+        "L’arrivée au studio.",
+        "5 h 55 : Le temps d’une douche.",
+        "Le studio, pendant que Lucas prend sa douche.",
+        "11 h 00 : Le studio, vide, attend.",
+        "Le studio vide, sous la guirlande.",
+        "13 h 47 : Elle se voit. Elle rit. Il la regarde.",
+        "Le lendemain, au lit, le téléphone à la main.",
+        "Le selfie du réveil."
+      ])
+    },
+    {
       id: "lana-premier-jour-au-bureau",
       titre: "Lana, premier jour au bureau",
-      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure : un aperçu de la journée et de son dénouement. Personnages fictifs et adultes.",
+      description: "Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, du réveil au déjeuner avec Camille, puis le retour le soir. Personnages fictifs et adultes.",
       couverture: "romans/lana-premier-jour-au-bureau/couverture.jpg",
       planches: serie("lana-premier-jour-au-bureau", [
         "Carte titre : Lana, premier jour au bureau.",
@@ -1902,7 +1963,14 @@ window.SITE = {
         "Elle entre dans l’open space.",
         "9 h 15 : « Camille, voici Lana. »",
         "M. Vidal présente Lana à Camille.",
-        "La suite n’est pas disponible ici : plus sur nyxswap.fr, sur Fanvue et MYM.",
+        "9 h 30 : Un bureau, rien qu’à elle.",
+        "À son bureau, devant l’écran.",
+        "10 h 30 : Un café, et un peu moins de peur.",
+        "Un café avec Camille.",
+        "11 h 30 : Elle oublie qu’elle avait peur.",
+        "Elle replace une mèche, concentrée sur son écran.",
+        "12 h 30 : Déjà amies.",
+        "Le déjeuner avec Camille, un éclat de rire.",
         "18 h 10 : Demain aussi.",
         "Elle quitte le bureau.",
         "19 h 30 : La perruque sur les genoux. Le sourire reste.",
@@ -2035,11 +2103,8 @@ function serie(dossier, descriptions) {
 
 // Planches floutées (scènes de baiser ou d'intimité) : numéros des images dont le fichier est flouté.
 // Pour flouter ou dé-flouter une planche : changer ici ET remplacer le fichier .jpg correspondant.
-window.SITE.floutees = {
-  "la-fiole-interdite-v2": [22, 23, 24, 25, 26, 27],
-  "makeover-patrick": [10, 11, 12],
-  "elle-est-rentree-plus-tot-v3": [31, 32, 33, 34]
-};
+// Plus aucune planche floutée (décision du 2026-12-23) : tout est publié en entier.
+window.SITE.floutees = {};
 window.SITE.romans.forEach(r => {
   const nums = window.SITE.floutees[r.id] || [];
   r.planches.forEach(p => {
@@ -2374,9 +2439,10 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
 window.SITE.cartons = {
-  "dylan-ne-travaille-pas": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27],
-  "lana-premier-jour-au-bureau": [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 37, 39, 41],
-  "elle-est-rentree-plus-tot-v3": [35]
+  "dylan-ne-travaille-pas": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 30, 31, 33, 35],
+  "lana-premier-jour-au-bureau": [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48],
+  "elle-est-rentree-plus-tot-v3": [35],
+  "lana-et-lucas-californique": [1, 2, 4, 6, 8, 11, 14, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]
 };
 
 // Dernière planche « page cliquable » : l'image est suivie des boutons Fanvue et MYM (pas d'écran de fin générique).
@@ -2433,6 +2499,12 @@ window.SITE.bd = {
       ["Je me gare un peu à l’écart. Je regarde, c’est tout.", "I park a little apart. I only watch."],
       ["Les phares tournent autour de moi. Regardée. Désirée, peut-être.", "Headlights circle around me. Looked at. Desired, perhaps."],
       ["Ils ne voient qu’une silhouette. J’ai l’impression de n’être plus que ça.", "They only see a silhouette. I feel I'm nothing more than that."]
+    ] },
+    { titre: "La rentrée à l’IUT", titreEn: "Back to school at the IUT", cases: [
+      ["Lundi, 8 h. Première rentrée, et première fois que je me prépare seul.", "Monday, 8 a.m. First day back, and the first time I get ready on my own."],
+      ["Au moins, on n’est pas les seuls à ne rien comprendre. — « Donc, le positionnement du mix… enfin… vous voyez le principe. » — « Il sait de quoi il parle, lui ? »", "At least we're not the only ones who understand nothing. — “So, the positioning of the mix… well… you get the idea.” — “Does he know what he's talking about?”"],
+      ["Je suis là, bien sage. Mais ma tête est déjà à Bordeaux-Lac, ce soir.", "Here I am, behaving. But my mind is already at Bordeaux-Lac tonight."],
+      ["Je rentre. Pour eux, la journée est finie. Pour moi, elle ne fait que commencer. — « À demain, Nico ! »", "I head home. For them, the day is over. For me, it's only beginning. — “See you tomorrow, Nico!”"]
     ] }
   ]
 };

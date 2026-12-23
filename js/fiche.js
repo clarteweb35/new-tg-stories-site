@@ -92,7 +92,7 @@
   const NOMS = { Lana: "dylan", Adrien: "andrea", Jade: "noe", Madeleine: "marcel", Marcel: "marcel", "Mr Vidal": "vidal" };
   A.personnes.forEach(p => { if (p.fiche) NOMS[p.nom] = p.fiche; });
   const reNoms = new RegExp("(?<![\\p{L}-])(" + Object.keys(NOMS).sort((a, b) => b.length - a.length).map(x => x.replace(/\./g, "\\.")).join("|") + ")(?![\\p{L}-])", "u");
-  const lien = (fiche, texte) => { const a = document.createElement("a"); a.href = "../" + fiche + "/"; a.textContent = texte; return a; };
+  const lien = (fiche, texte) => { const a = document.createElement("a"); a.href = (zone.dataset.base || "../") + fiche + "/"; a.textContent = texte; return a; };
   // Pas de lien vers la personne cliquée (bouton « Voir la fiche ») ni vers la fiche déjà ouverte.
   const mailler = (texte, id) => texte.split(reNoms).map((bout, i) => i % 2 && NOMS[bout] !== id && NOMS[bout] !== ici ? lien(NOMS[bout], bout) : bout);
   let choisi = null;

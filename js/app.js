@@ -10,7 +10,7 @@ const gf = $("#films .grid");
 if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, "Les films arrivent bientôt."));
 S.films.forEach(f => {
   const id = encodeURIComponent(f.id), cls = f.vertical ? "media vertical" : "media";
-  let m = gf.querySelector(`[data-yt="${id}"]`);
+  let m = document.querySelector(`[data-yt="${id}"]`);
   if (!m) {
     const card = el("article", { className: "card" });
     m = el("a", { className: cls, href: "https://www.youtube.com/watch?v=" + id, title: "Lire la vidéo" },

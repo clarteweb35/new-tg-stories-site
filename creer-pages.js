@@ -17,10 +17,11 @@ const romans = S.romans.filter(r => r.id);
 const legendes = r => r.planches.map(p => p.legende || p.alt).filter(Boolean);
 
 // ---------- 1. Accueil : remplace les blocs <!--GEN:nom-->...<!--/GEN--> de index.html ----------
-const filmsHtml = S.films.map((f, i) => {
+const cartesFilms = liste => liste.map((f, i) => {
   const id = encodeURIComponent(f.id);
   return `<article class="card"><a class="media${f.vertical ? " vertical" : ""}" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" title="Lire la vidéo"><img ${i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} alt="${e(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">Vidéo générée par IA</span><span class="play">▶</span></a><div class="body"><h3>${e(f.titre)}</h3><p>${e(f.description)}</p></div></article>`;
 }).join("\n");
+const filmsHtml = cartesFilms(S.films.filter(f => !f.bandeAnnonce)), bandesHtml = cartesFilms(S.films.filter(f => f.bandeAnnonce));
 
 const romansHtml = romans.map(r =>
   `<article class="card"><a class="media portrait" href="histoires/${e(r.id)}/" data-id="${e(r.id)}" title="Lire l’histoire"><img loading="lazy" alt="Couverture de « ${e(r.titre)} »" src="${e(r.couverture)}"><span class="badge">${r.planches.length} planches</span><span class="ia-tag">Généré par IA</span><span class="play">📖 Lire l’histoire</span></a><div class="body"><h3><a href="histoires/${e(r.id)}/">${e(r.titre)}</a></h3><p>${e(r.description)}</p></div></article>`
@@ -56,12 +57,13 @@ remplacer("accroche", e(S.accroche));
 remplacer("stats", statsHtml);
 remplacer("alaune", uneHtml);
 remplacer("films", "\n" + filmsHtml + "\n");
+remplacer("bandes", "\n" + bandesHtml + "\n");
 remplacer("romans", "\n" + romansHtml + "\n");
 remplacer("jsonld", accueilJsonLd);
 ecrire("index.html", index);
 
 // ---------- 2. Une vraie page par histoire ----------
-const entete = (prefixe) => `<header><a class="logo" href="${prefixe}">${e(NOM)}</a><a class="nav" href="${prefixe}#romans">Romans-photos</a><a class="nav" href="${prefixe}personnages.html">Personnages</a><a class="nav" href="${prefixe}bd.html">BD</a><a class="nav" href="${prefixe}a-propos.html">À propos</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+const entete = (prefixe) => { const r = prefixe || "./"; return `<header><a class="logo" href="${r}">${e(NOM)}</a><a class="nav" href="${r}#romans">Romans</a><a class="nav" href="${r}bd.html">BD</a><a class="nav" href="${r}#films">Films</a><a class="nav" href="${r}personnages.html">Personnages</a><a class="nav" href="${r}blog.html">Blog</a><a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`; };
 const pied = (prefixe) => `<footer>© ${e(NOM)} · Œuvres de fiction, personnages fictifs et adultes. · <a href="${prefixe}personnages.html">Personnages</a> · <a href="${prefixe}blog.html">Blog</a> · <a href="${prefixe}betisier.html">Bêtisier</a> · <a href="${prefixe}a-propos.html">À propos</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${prefixe}mentions-legales.html">Mentions légales</a></footer>`;
 
 let n = 0;
@@ -112,7 +114,7 @@ ${entete("../../")}
 ${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
 <p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a>${S.mym ? ` <a class="cta big" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</p>
 <h2>À propos de cette histoire</h2>
-<p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier ; seules les scènes de baiser ou d’intimité sont floutées. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
+<p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
 ${autres ? `<h2>Autres histoires</h2>\n<ul>${autres}</ul>` : ""}
 </main>
 ${pied("../../")}
@@ -135,7 +137,7 @@ if (persos.length) {
       intro: "Touchez un personnage pour découvrir sa fiche : bio, âge, infos, et les proches qui l’entourent. Personnages fictifs et adultes, photos générées par IA.",
       fiche: "La fiche", car: "Dans les histoires", carAide: "Photos en solo. Faites défiler, puis touchez une image pour lire l’histoire.", lireH: "Lire l’histoire →", prec: "Précédent", suiv: "Suivant", doc: "Pièce d’identité (fictive)", autour: n => "Autour de " + n, lire: "À lire", suffixeHistoire: "", tous: "← Tous les personnages",
       notice: "🤖 Toutes les photos sont générées par intelligence artificielle. Les personnages sont fictifs et adultes.",
-      alias: a => "alias " + a, fil: ["Accueil", "Personnages"], nav: ["Romans-photos", "Personnages", "À propos"],
+      alias: a => "alias " + a, fil: ["Accueil", "Personnages"], nav: ["Romans", "Personnages", "À propos"],
       pied: "Œuvres de fiction, personnages fictifs et adultes.", legal: "Mentions légales", fiche1: n => n + " — fiche personnage"
     },
     en: {
@@ -145,7 +147,7 @@ if (persos.length) {
       intro: "Tap a character to read their profile: bio, age, details, and the people around them. Fictional adult characters, AI-generated photos.",
       fiche: "Profile", car: "In the stories", carAide: "Solo photos. Swipe, then tap a picture to read the story (in French).", lireH: "Read the story (in French) →", prec: "Previous", suiv: "Next", doc: "ID card (fictional)", autour: n => "Around " + n, lire: "Read", suffixeHistoire: " (in French)", tous: "← All characters",
       notice: "🤖 All photos are generated by artificial intelligence. The characters are fictional adults.",
-      alias: a => "a.k.a. " + a, fil: ["Home", "Characters"], nav: ["Photo stories", "Characters", "About"],
+      alias: a => "a.k.a. " + a, fil: ["Home", "Characters"], nav: ["Stories", "Characters", "About"],
       pied: "Works of fiction, fictional adult characters.", legal: "Legal notice", fiche1: n => n + " — character profile"
     }
   };
@@ -180,7 +182,7 @@ if (persos.length) {
 <script type="application/ld+json">${json(ld)}</script>
 <link rel="stylesheet" href="${pre}css/style.css"></head>
 <body>
-<header><a class="logo" href="${pre}">${e(NOM)}</a><a class="nav" href="${pre}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a><a class="nav" href="${pre}a-propos.html"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
+<header><a class="logo" href="${pre || "./"}">${e(NOM)}</a><a class="nav" href="${pre || "./"}#romans"${ext ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[0]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a><a class="nav" href="${pre || "./"}#films"${ext ? ' hreflang="fr" lang="fr"' : ""}>Films</a><a class="nav" href="${grilleRel}">${T.nav[1]}</a><a class="nav" href="${grilleRel.replace("personnages.html", "blog.html")}">Blog</a>${langues}<a class="cta" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? `<a class="cta" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</header>`;
   };
   const pied = (l, pre, grilleRel) => { const T = TXT[l]; return `<footer>© ${e(NOM)} · ${T.pied} · <a href="${grilleRel}">${T.nav[1]}</a> · <a href="${grilleRel.replace("personnages.html", "bd.html")}">BD</a> · <a href="${grilleRel.replace("personnages.html", "betisier.html")}">${l === "en" ? "Bloopers" : "Bêtisier"}</a> · <a href="${pre}a-propos.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.nav[2]}${l === "en" ? " (FR)" : ""}</a> · <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>${S.mym ? ` · <a href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""} · <a href="${pre}mentions-legales.html"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${T.legal}${l === "en" ? " (FR)" : ""}</a></footer>`; };
 
@@ -340,7 +342,6 @@ ${(p.autres || []).length ? `<h2>${e(T.autour(p.nom))}</h2>
 <ul class="autres">${p.autres.map(x => `<li class="autre"><span class="avatar">${x.photo ? `<img width="72" height="96" loading="lazy" alt="${e(x.alt)}" src="${preF}${e(x.photo)}"><span class="ia-tag">${T.tag}</span>` : `<span class="sans-photo" aria-hidden="true">${e(x.nom[0])}</span>`}</span><span class="txt"><b>${x.fiche ? `<a href="../${e(x.fiche)}/">${e(x.nom)}</a>` : e(x.nom)}${x.age ? ` <small>${e(x.age)}</small>` : ""}</b><em>${e(x.role)}</em><span>${e(x.texte)}</span><span class="liens">${e(x.liens)}</span></span></li>`).join("")}</ul>` : ""}
 ${histoires.length ? `<h2>${T.lire}</h2>
 <ul>${histoires.map(r => `<li><a href="${preF}histoires/${e(r.id)}/"${l === "en" ? ' hreflang="fr" lang="fr"' : ""}>${e(r.titre)}</a>${T.suffixeHistoire}</li>`).join("")}</ul>` : ""}
-${(S.arbre && S.arbre.personnes.some(x => x.id === p.id)) ? `<section class="arbre" data-perso="${e(p.id)}" hidden><h2>${l === "fr" ? "Arbre et relations" : "Family tree and relationships"}</h2></section>` : ""}
 <p class="notice-ia">${T.notice}</p>
 ${S.bd && S.bd.fiche === p.id ? `<p class="actions"><a class="cta big" href="../../bd.html">${l === "en" ? "Read the comic" : "Lire la BD"}</a></p>` : ""}
 <p class="actions"><a class="cta big" href="../../personnages.html">${T.tous}</a></p>
@@ -380,9 +381,9 @@ ecrire("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
 
 ecrire("llms.txt", `# ${NOM}
 
-> ${DESC_SITE} Toutes les histoires sont lisibles en entier ; seules les scènes de baiser ou d'intimité sont floutées. Plus de contenus sur Fanvue (${fanvue})${S.mym ? " et sur MYM (" + S.mym + ")" : ""}.
+> ${DESC_SITE} Toutes les histoires sont lisibles en entier. Plus de contenus sur Fanvue (${fanvue})${S.mym ? " et sur MYM (" + S.mym + ")" : ""}.
 
-${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site publie chaque histoire en entier (seules les scènes de baiser ou d'intimité sont floutées) ; des contenus supplémentaires sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
+${NOM} publie des films et des romans-photos de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Le site publie chaque histoire en entier ; des contenus supplémentaires sont sur Fanvue. Éditeur anonyme, contact via la chaîne YouTube.
 
 ## Pages
 - [Accueil](${base}): films et romans-photos
