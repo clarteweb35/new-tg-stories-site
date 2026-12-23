@@ -30,6 +30,7 @@ const legendes = r => r.planches.map(p => p.legende || p.alt).filter(Boolean);
 
 // ---------- 1. Accueil : remplace les blocs <!--GEN:nom-->...<!--/GEN--> de index.html ----------
 const cartesFilms = liste => liste.map((f, i) => {
+  if (f.fichier) return `<article class="card"><div class="media video${f.vertical ? " vertical" : ""}"><video controls preload="none" playsinline poster="${e(f.poster)}"><source src="${e(f.fichier)}" type="video/mp4"></video><span class="ia-tag">Vidéo générée par IA</span></div><div class="body"><h3>${e(f.titre)}</h3><p>${e(f.description)}</p><p><a class="cta ghost" href="${e(f.youtube)}" target="_blank" rel="noopener noreferrer">Voir sur YouTube ↗</a></p></div></article>`;
   const id = encodeURIComponent(f.id);
   return `<article class="card"><a class="media${f.vertical ? " vertical" : ""}" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" title="Lire la vidéo"><img ${i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} alt="${e(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">Vidéo générée par IA</span><span class="play">▶</span></a><div class="body"><h3>${e(f.titre)}</h3><p>${e(f.description)}</p></div></article>`;
 }).join("\n");

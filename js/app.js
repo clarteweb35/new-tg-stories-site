@@ -8,7 +8,7 @@ $("#titre").textContent = S.titre; $("#accroche").textContent = S.accroche;
 // Films : la vidéo YouTube ne se charge qu'au clic (mode sans cookies)
 const gf = $("#films .grid");
 if (!S.films.length) gf.replaceWith(el("p", { className: "empty" }, "Les films arrivent bientôt."));
-S.films.forEach(f => {
+S.films.filter(f => !f.fichier).forEach(f => {
   const id = encodeURIComponent(f.id), cls = f.vertical ? "media vertical" : "media";
   let m = document.querySelector(`[data-yt="${id}"]`);
   if (!m) {
