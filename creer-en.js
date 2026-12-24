@@ -185,7 +185,7 @@ ${reel(pied("./"))}
 <h2>YouTube videos</h2>
 <p>Videos are hosted by YouTube and embedded in “no-cookie” mode: the player only loads on click. By playing a video you are subject to YouTube’s (Google’s) terms and privacy policy.</p>
 <h2>Personal data</h2>
-<p>This site collects no personal data and uses no accounts, forms, audience-measurement tools or tracking cookies. If you write to us, your e-mail address is used only to reply. You may exercise your rights of access, rectification and erasure by writing through the contact above, and lodge a complaint with the CNIL (cnil.fr).</p>
+<p>This site collects no personal data and uses no accounts, forms, or tracking cookies without your consent. Audience measurement (Google Tag Manager / Google Analytics) only loads after you consent through the banner shown on your first visit; you may refuse it, or change your mind at any time: <a href=\"#\" data-cookies>cookie settings</a>. Your choice is kept for 6 months in your browser. If you write to us, your e-mail address is used only to reply. You may exercise your rights of access, rectification and erasure by writing through the contact above, and lodge a complaint with the CNIL (cnil.fr).</p>
 <h2>Liability</h2>
 <p>The editor strives to provide accurate information but cannot guarantee the absence of errors. They are not responsible for the content of third-party sites linked from this one.</p>
 <p class="maj">Last updated: 17 December 2026</p>`);

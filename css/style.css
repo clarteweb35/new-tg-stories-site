@@ -354,3 +354,10 @@ footer{line-height:1.4}
   .featured-bd .actions a.cta.big{padding:.5rem .8rem;font-size:.85rem}
 }
 .voir{padding:0 .5rem}.voir a.cta.big{max-width:100%;box-sizing:border-box;white-space:normal;text-align:center;line-height:1.3}
+
+/* Bandeau de consentement (js/rgpd.js) */
+#rgpd{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center;justify-content:space-between;padding:1rem 1.2rem;background:#181b22f5;border-top:1px solid var(--line);box-shadow:0 -8px 30px #000a}
+#rgpd p{margin:0;flex:1 1 320px;font-size:.92rem;color:var(--mut)}#rgpd strong{color:var(--txt)}
+#rgpd div{display:flex;gap:.6rem}
+#rgpd button{font:inherit;cursor:pointer;padding:.55rem 1.3rem;border-radius:8px;border:1px solid var(--acc);background:transparent;color:var(--acc)}
+#rgpd button[data-v="1"]{background:var(--acc);color:#0f1115;font-weight:600}

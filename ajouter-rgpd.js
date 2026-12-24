@@ -1,0 +1,25 @@
+// Ajoute le bandeau RGPD (js/rgpd.js) à toutes les pages HTML et ouvre la CSP à Google Tag Manager. Idempotent.
+// Appelé en fin de creer-pages.js ; utilisable seul : node ajouter-rgpd.js
+const fs = require("fs"), path = require("path");
+module.exports = (racine = __dirname) => {
+  const GTM_SCRIPT = "https://www.googletagmanager.com", GTM_CO = "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com";
+  let n = 0;
+  const parcourir = d => fs.readdirSync(d, { withFileTypes: true }).forEach(x => {
+    const p = path.join(d, x.name);
+    if (x.isDirectory()) { if (!/^(node_modules|\.git|\.githooks)$/.test(x.name)) parcourir(p); return; }
+    if (!/\.html$/.test(x.name)) return;
+    let t = fs.readFileSync(p, "utf8"), o = t;
+    const prefixe = "../".repeat(path.relative(racine, p).split(path.sep).length - 1);
+    t = t.replace(/(<meta http-equiv="Content-Security-Policy" content=")([^"]*)(")/, (m, a, csp, z) => {
+      const d = {}; csp.split(";").map(s => s.trim()).filter(Boolean).forEach(s => { const [k, ...v] = s.split(/\s+/); d[k] = v; });
+      const ajoute = (k, vals) => { d[k] = d[k] || (k === "script-src" ? ["'self'"] : []); vals.forEach(v => { if (!d[k].includes(v)) d[k].push(v); }); };
+      ajoute("script-src", [GTM_SCRIPT]); ajoute("connect-src", GTM_CO.split(" ")); ajoute("img-src", GTM_CO.split(" "));
+      return a + Object.entries(d).map(([k, v]) => [k, ...v].join(" ")).join("; ") + z;
+    });
+    if (!t.includes("js/rgpd.js") && t.includes("</body>")) t = t.replace("</body>", `<script src="${prefixe}js/rgpd.js"></script>\n</body>`);
+    if (t !== o) { fs.writeFileSync(p, t); n++; }
+  });
+  parcourir(racine);
+  return n;
+};
+if (require.main === module) console.log(module.exports() + " pages mises à jour (bandeau RGPD).");

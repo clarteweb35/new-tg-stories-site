@@ -449,4 +449,6 @@ const pages = [
 ];
 const resultatIA = require("./generer-ia.js")(S, { base, NOM, romans, e, aujourdhui, DESC_SITE, fanvue, racine: __dirname, pages });
 
+const pagesRgpd = require("./ajouter-rgpd.js")(__dirname); // bandeau de consentement + CSP, sur toutes les pages
+
 console.log(`${n} pages d'histoire, accueil mis à jour, robots.txt, sitemap.xml, llms.txt, llms-full.txt, feed.xml, ${resultatIA.api} fichiers API et ${resultatIA.markdown} miroirs markdown créés.`);

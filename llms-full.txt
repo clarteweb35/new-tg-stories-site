@@ -1,7 +1,7 @@
 # New TG Stories : contenu complet
 
 > Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.
-Version à jour au 2026-12-23. Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+Version à jour au 2026-12-24. Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
 Version anglaise des fiches, de la BD et du blog : ajouter /en/ devant le chemin.
 
 
