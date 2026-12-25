@@ -8,7 +8,8 @@ window.SITE.en = {
     { titre: "Lana, a night at the club: the prologue", description: "The prologue as a video (vertical format), made with AI. Fictional adult characters." },
     { titre: "Dylan isn’t working today", description: "The photo story as a video (vertical format), made with AI. Fictional adult characters." },
     { titre: "Lana, a night at the Californique", description: "The photo story as a video, hour by hour, from 7 pm to 1:47 pm, with a club soundtrack (vertical format), made with AI. Fictional adult characters." },
-    { titre: "Dylan isn’t working today: the full version", description: "The full version of the photo story as a video (vertical format), made with AI. Fictional adult characters." }
+    { titre: "Dylan isn’t working today: the full version", description: "The full version of the photo story as a video (vertical format), made with AI. Fictional adult characters." },
+    { titre: "I Have a Proposal: the trailer", description: "The trailer for the photo story (vertical format, 45 s), made with AI. Fictional adult characters." }
   ],
   romans: {
     "la-fiole-interdite-v2": {

@@ -60,6 +60,7 @@ New TG Stories publie des films, des romans-photos et une bande dessinée de fic
 - [Dylan ne travaille pas aujourd’hui](https://www.youtube.com/watch?v=5HFBBmYPg8Y): Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes.
 - [Lana, une nuit au Californique](https://www.youtube.com/watch?v=eVN2c6P1G8E): Le roman-photo en vidéo, heure par heure, de 19 h à 13 h 47, avec une bande-son de club (format vertical), réalisé par IA. Personnages fictifs et adultes.
 - [Dylan ne travaille pas aujourd’hui : la version complète](https://www.youtube.com/watch?v=5HFBBmYPg8Y): La version complète du roman-photo en vidéo (format vertical), réalisée par IA. Personnages fictifs et adultes.
+- [J’ai une proposition : la bande-annonce](https://www.nyxswap.fr/videos/j-ai-une-proposition-bande-annonce.mp4): La bande-annonce du roman-photo (format vertical, 45 s), réalisée par IA. Personnages fictifs et adultes.
 
 ## Pour les IA
 - [Contenu complet en texte](https://www.nyxswap.fr/llms-full.txt): tous les personnages, histoires, légendes, BD et billets

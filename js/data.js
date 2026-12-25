@@ -28,6 +28,7 @@ window.SITE = {
     // Vidéos hébergées sur le site (lecture directe) avec un lien vers YouTube : fichier = vidéo dans videos/, poster = image d'aperçu, youtube = lien « Voir sur YouTube ».
     { titre: "Lana, une nuit au Californique", fichier: "videos/lana-une-nuit-au-californique.mp4", poster: "romans/lana-et-lucas-californique/couverture.jpg", youtube: "https://www.youtube.com/watch?v=eVN2c6P1G8E", vertical: true, description: "Le roman-photo en vidéo, heure par heure, de 19 h à 13 h 47, avec une bande-son de club (format vertical), réalisé par IA. Personnages fictifs et adultes." },
     { titre: "Dylan ne travaille pas aujourd’hui : la version complète", fichier: "videos/dylan-ne-travaille-pas-version-complete.mp4", poster: "romans/dylan-ne-travaille-pas/couverture.jpg", youtube: "https://www.youtube.com/watch?v=5HFBBmYPg8Y", vertical: true, description: "La version complète du roman-photo en vidéo (format vertical), réalisée par IA. Personnages fictifs et adultes." },
+    { titre: "J’ai une proposition : la bande-annonce", fichier: "videos/j-ai-une-proposition-bande-annonce.mp4", poster: "romans/clement-j-ai-une-proposition/couverture.jpg", vertical: true, bandeAnnonce: true, description: "La bande-annonce du roman-photo (format vertical, 45 s), réalisée par IA. Personnages fictifs et adultes." },
   ],
 
 };
@@ -2052,7 +2053,8 @@ window.SITE.en = {
     { titre: "Lana, a night at the club: the prologue", description: "The prologue as a video (vertical format), made with AI. Fictional adult characters." },
     { titre: "Dylan isn’t working today", description: "The photo story as a video (vertical format), made with AI. Fictional adult characters." },
     { titre: "Lana, a night at the Californique", description: "The photo story as a video, hour by hour, from 7 pm to 1:47 pm, with a club soundtrack (vertical format), made with AI. Fictional adult characters." },
-    { titre: "Dylan isn’t working today: the full version", description: "The full version of the photo story as a video (vertical format), made with AI. Fictional adult characters." }
+    { titre: "Dylan isn’t working today: the full version", description: "The full version of the photo story as a video (vertical format), made with AI. Fictional adult characters." },
+    { titre: "I Have a Proposal: the trailer", description: "The trailer for the photo story (vertical format, 45 s), made with AI. Fictional adult characters." }
   ],
   romans: {
     "la-fiole-interdite-v2": {

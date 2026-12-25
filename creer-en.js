@@ -36,6 +36,7 @@ ${ld ? `<script type="application/ld+json">${json(ld)}</script>\n` : ""}<link re
   const filmEn = (f, i) => Object.assign({}, f, (EN.films || [])[S.films.indexOf(f)] || {});
   const cartesFilms = liste => liste.map((f0, i) => {
     const f = filmEn(f0), id = encodeURIComponent(f.id);
+    if (f.fichier) return `<article class="card"><div class="media video${f.vertical ? " vertical" : ""}"><video controls preload="none" playsinline poster="../${e(f.poster)}"><source src="../${e(f.fichier)}" type="video/mp4"></video><span class="ia-tag">AI-generated video</span></div><div class="body"><h3>${e(f.titre)}</h3><p>${e(f.description)}</p>${f.youtube ? `<p><a class="cta ghost" href="${e(f.youtube)}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>` : ""}</div></article>`;
     return `<article class="card"><a class="media${f.vertical ? " vertical" : ""}" href="https://www.youtube.com/watch?v=${id}" data-yt="${id}" title="Watch the video"><img ${i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" alt="${e(f.titre)}" src="https://img.youtube.com/vi/${id}/hqdefault.jpg"><span class="ia-tag">AI-generated video</span><span class="play">▶</span></a><div class="body"><h3>${e(f.titre)}</h3><p>${e(f.description)}</p></div></article>`;
   }).join("\n");
   const romansEn = romans.map(rEn);
