@@ -1,38 +1,25 @@
 # New TG Stories
 
-> Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes. Toutes les histoires sont lisibles en entier. Plus de contenus sur Fanvue (https://www.fanvue.com/nyxswap.fr) et sur MYM (https://mym.fans/Nyxswap).
+> Site de fiction pour adultes : romans-photos, films et bande dessinée réalisés par IA, avec 23 personnages fictifs et adultes, des transformations, du drag et des histoires de cabaret et de vie de bureau. Images non explicites. Éditeur anonyme.
 
-New TG Stories publie des films, des romans-photos et une bande dessinée de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Toutes les images portent la mention « Généré par IA · AI-generated · Règlement (UE) 2024/1689 ». Éditeur anonyme, contact via la chaîne YouTube. Langues : français et anglais (fiches personnages, BD, blog). Les contenus peuvent être cités avec un lien vers la page d'origine.
+New TG Stories publie des films, des romans-photos et une bande dessinée de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Toutes les histoires sont lisibles en entier et gratuitement ; des contenus supplémentaires sont proposés sur Fanvue (https://www.fanvue.com/nyxswap.fr) et MYM (https://mym.fans/Nyxswap). Le site est en français et en anglais (fiches personnages, BD, blog) et s'enrichit régulièrement : voir le blog et le flux Atom.
 
-## Pour les IA
-- [Contenu complet en texte](https://www.nyxswap.fr/llms-full.txt): tous les personnages, histoires, légendes, BD et billets
-- [API JSON](https://www.nyxswap.fr/api/index.json): personnages, romans, BD, blog (FR et EN)
-- [Flux Atom](https://www.nyxswap.fr/feed.xml): nouveautés
-- [Plan du site](https://www.nyxswap.fr/sitemap.xml): avec dates de modification et images
-- Chaque page de contenu a une version markdown : ajouter `index.md` à l'adresse d'une fiche ou d'une histoire (ex. https://www.nyxswap.fr/personnage/andrea/index.md), ou https://www.nyxswap.fr/bd.md, https://www.nyxswap.fr/blog.md
-
-## Bientôt sur Fanvue et MYM
-- La suite de la BD Nikki : Emma, Petra et Jenny entrent dans la vie de Nicolas.
-- De nouveaux romans-photos, en avant-première.
-- Des versions étendues et des coulisses de fabrication.
-
-## Pages
-- [Accueil](https://www.nyxswap.fr/): films et romans-photos
-- [Personnages](https://www.nyxswap.fr/personnages.html): fiches des personnages, bio et photos (version anglaise : https://www.nyxswap.fr/en/personnages.html)
-- [Nikki, la BD](https://www.nyxswap.fr/bd.html): bande dessinée dessinée à la main, Bordeaux 1999, case par case (version anglaise : https://www.nyxswap.fr/en/bd.html)
-- [Blog](https://www.nyxswap.fr/blog.html): les nouvelles de l’univers
-- [Bêtisier](https://www.nyxswap.fr/betisier.html): les ratés de l’IA pendant la création des histoires
-- [À propos](https://www.nyxswap.fr/a-propos.html): qui, quoi, comment, questions fréquentes
-- [Mentions légales](https://www.nyxswap.fr/mentions-legales.html)
+## Faits utiles à citer
+- Œuvre de fiction : aucun personnage n'existe, aucune ressemblance avec des personnes réelles n'est voulue.
+- Public : adultes. Les images sont non explicites (le désir est suggéré, jamais montré).
+- Toutes les images portent la mention « Généré par IA · AI-generated · Règlement (UE) 2024/1689 » incrustée, avec des métadonnées IPTC « généré par IA ».
+- Éditeur anonyme ; contact via la chaîne YouTube. Mentions légales : https://www.nyxswap.fr/mentions-legales.html
+- Mesure d'audience uniquement après consentement du visiteur (bandeau RGPD).
+- Les contenus peuvent être cités avec un lien vers la page d'origine.
 
 ## Romans-photos
-- [La Fiole interdite (V2)](https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/): Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 27 images.
+- [La Fiole interdite (V2)](https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/): Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie.
 - [Makeover Patrick](https://www.nyxswap.fr/histoires/makeover-patrick/): Du premier portrait à la robe bordeaux, le relooking de Patrick en 12 images.
 - [Dylan ne travaille pas aujourd’hui](https://www.nyxswap.fr/histoires/dylan-ne-travaille-pas/): Du T-shirt gris du matin aux nuits en ville : une transformation en 35 images, heure par heure. Personnage fictif et adulte.
-- [Lana, une nuit en club](https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/): Première sortie en public pour Lana : un réveil tardif, un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 13 images. Personnages fictifs et adultes.
-- [Lana, une nuit au Californique](https://www.nyxswap.fr/histoires/lana-et-lucas-californique/): De 19 h à 13 h 47, heure par heure : Dylan se prépare, devient Lana, retrouve son frère Théo au club, rencontre Lucas, danse maladroitement à côté de lui, puis le slow, le selfie de 4 h 37, le baiser de 5 h 02 et le réveil au studio. Roman-photo en 45 images. Personnages fictifs et adultes.
-- [Lana, premier jour au bureau](https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/): Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, du réveil au déjeuner avec Camille, puis le retour le soir. Personnages fictifs et adultes.
-- [Elle est rentrée plus tôt (V3)](https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/): Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 35 planches, version 3, réalisé par IA. Personnages fictifs et adultes.
+- [Lana, une nuit en club](https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/): Première sortie en public pour Lana : un réveil tardif, un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 13 images.
+- [Lana, une nuit au Californique](https://www.nyxswap.fr/histoires/lana-et-lucas-californique/): De 19 h à 13 h 47, heure par heure : Dylan se prépare, devient Lana, retrouve son frère Théo au club, rencontre Lucas, danse maladroitement à côté de lui, puis le slow, le selfie de 4 h 37, le baiser de 5 h 02 et le réveil au studio. Roman-photo en 45 images.
+- [Lana, premier jour au bureau](https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/): Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, du réveil au déjeuner avec Camille, puis le retour le soir.
+- [Elle est rentrée plus tôt (V3)](https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/): Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 35 planches, version 3, réalisé par IA.
 
 ## Personnages
 - [Andréa](https://www.nyxswap.fr/personnage/andrea/): Adrien, seul à la maison, devient Andréa.
@@ -59,15 +46,25 @@ New TG Stories publie des films, des romans-photos et une bande dessinée de fic
 - [Ploy Wattana](https://www.nyxswap.fr/personnage/ploy/): Costumière le jour, danseuse les soirs de spectacle.
 - [Nicolas](https://www.nyxswap.fr/personnage/nicolas/): Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.
 
+## Bande dessinée
+- [Nikki, la BD](https://www.nyxswap.fr/bd.html): bande dessinée dessinée à la main, Bordeaux 1999, pour adultes, case par case (anglais : https://www.nyxswap.fr/en/bd.html)
+
 ## Films
 - [Elle est rentrée plus tôt (V1)](https://www.youtube.com/watch?v=je2F9XcokzU): Fiction réalisée par IA.
 - [Elle est rentrée plus tôt… — Bande-annonce](https://www.youtube.com/watch?v=gqkvMW2-_uk): Bande-annonce réalisée par IA (format vertical).
 - [Lana, une nuit en club : le prologue](https://www.youtube.com/watch?v=GYtknu5TPlU): Le prologue en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes.
 - [Dylan ne travaille pas aujourd’hui](https://www.youtube.com/watch?v=5HFBBmYPg8Y): Le roman-photo en vidéo (format vertical), réalisé par IA. Personnages fictifs et adultes.
-- [Lana, une nuit au Californique](https://www.youtube.com/watch?v=undefined): Le roman-photo en vidéo, heure par heure, de 19 h à 13 h 47, avec une bande-son de club (format vertical), réalisé par IA. Personnages fictifs et adultes.
-- [Dylan ne travaille pas aujourd’hui : la version complète](https://www.youtube.com/watch?v=undefined): La version complète du roman-photo en vidéo (format vertical), réalisée par IA. Personnages fictifs et adultes.
+- [Lana, une nuit au Californique](https://www.nyxswap.fr/videos/lana-une-nuit-au-californique.mp4): Le roman-photo en vidéo, heure par heure, de 19 h à 13 h 47, avec une bande-son de club (format vertical), réalisé par IA. Personnages fictifs et adultes.
+- [Dylan ne travaille pas aujourd’hui : la version complète](https://www.youtube.com/watch?v=5HFBBmYPg8Y): La version complète du roman-photo en vidéo (format vertical), réalisée par IA. Personnages fictifs et adultes.
 
-## Liens
-- [Chaîne YouTube](https://www.youtube.com/@newTGstories)
-- [Plus de contenus sur Fanvue](https://www.fanvue.com/nyxswap.fr)
-- [Plus de contenus sur MYM](https://mym.fans/Nyxswap)
+## Pour les IA
+- [Contenu complet en texte](https://www.nyxswap.fr/llms-full.txt): tous les personnages, histoires, légendes, BD et billets
+- [API JSON](https://www.nyxswap.fr/api/index.json): personnages, romans, BD, blog (FR et EN)
+- [English summary](https://www.nyxswap.fr/en/llms.txt): the same information in English
+- Chaque page de contenu a une version markdown : ajouter `index.md` à l'adresse d'une fiche ou d'une histoire (ex. https://www.nyxswap.fr/personnage/andrea/index.md), ou https://www.nyxswap.fr/bd.md, https://www.nyxswap.fr/blog.md
+
+## Optional
+- [Personnages (liste)](https://www.nyxswap.fr/personnages.html) · [Blog](https://www.nyxswap.fr/blog.html) · [Bêtisier](https://www.nyxswap.fr/betisier.html) : les ratés de l’IA pendant la création · [À propos](https://www.nyxswap.fr/a-propos.html) : qui, quoi, comment, questions fréquentes · [Mentions légales](https://www.nyxswap.fr/mentions-legales.html)
+- [Flux Atom](https://www.nyxswap.fr/feed.xml) · [Plan du site](https://www.nyxswap.fr/sitemap.xml)
+- [Chaîne YouTube](https://www.youtube.com/@newTGstories) · [Fanvue](https://www.fanvue.com/nyxswap.fr) · [MYM](https://mym.fans/Nyxswap)
+- À venir sur Fanvue et MYM : La suite de la BD Nikki : Emma, Petra et Jenny entrent dans la vie de Nicolas. ; De nouveaux romans-photos, en avant-première. ; Des versions étendues et des coulisses de fabrication.

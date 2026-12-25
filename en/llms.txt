@@ -1,0 +1,57 @@
+# New TG Stories
+
+> Adult fiction site: photo stories, films and a comic made with AI, 23 fictional adult characters, transformation, drag, cabaret and office-life stories. Non-explicit images. Anonymous publisher.
+
+New TG Stories publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (https://www.fanvue.com/nyxswap.fr) and MYM (https://mym.fans/Nyxswap). The site is in French and English (character pages, comic, blog). Photo story texts are in French; English texts are being added.
+
+## Key facts
+- Work of fiction: no character is real; any resemblance to real people is unintended.
+- Audience: adults. Images are non-explicit (desire is suggested, never shown).
+- Every image carries the embedded notice « Généré par IA · AI-generated · Règlement (UE) 2024/1689 » and IPTC "AI-generated" metadata.
+- Anonymous publisher; contact through the YouTube channel. Legal notice: https://www.nyxswap.fr/en/mentions-legales.html
+- Audience measurement only after the visitor's consent (cookie banner).
+- Content may be quoted with a link back to the original page.
+
+## Characters
+- [Andréa](https://www.nyxswap.fr/en/personnage/andrea/)
+- [Patrick](https://www.nyxswap.fr/en/personnage/patrick/)
+- [Dylan Jones](https://www.nyxswap.fr/en/personnage/dylan/)
+- [Laurence](https://www.nyxswap.fr/en/personnage/laurence/)
+- [Noé Le Goff](https://www.nyxswap.fr/en/personnage/noe/)
+- [Sofiane](https://www.nyxswap.fr/en/personnage/sofiane/)
+- [Gabriel](https://www.nyxswap.fr/en/personnage/gabriel/)
+- [Marcel Le Goff (I)](https://www.nyxswap.fr/en/personnage/marcel/)
+- [Bruno Le Goff](https://www.nyxswap.fr/en/personnage/bruno/)
+- [Julie](https://www.nyxswap.fr/en/personnage/julie/)
+- [Malik](https://www.nyxswap.fr/en/personnage/malik/)
+- [Christiane](https://www.nyxswap.fr/en/personnage/christiane/)
+- [Chloé Le Goff](https://www.nyxswap.fr/en/personnage/chloe/)
+- [Théo](https://www.nyxswap.fr/en/personnage/theo/)
+- [Lucas](https://www.nyxswap.fr/en/personnage/lucas/)
+- [Marcel Le Goff (II)](https://www.nyxswap.fr/en/personnage/marcel-2/)
+- [Marcel Le Goff (III)](https://www.nyxswap.fr/en/personnage/marcel-3/)
+- [Jeanne](https://www.nyxswap.fr/en/personnage/jeanne/)
+- [Camille](https://www.nyxswap.fr/en/personnage/camille/)
+- [M. Vidal](https://www.nyxswap.fr/en/personnage/vidal/)
+- [Élias](https://www.nyxswap.fr/en/personnage/elias/)
+- [Ploy Wattana](https://www.nyxswap.fr/en/personnage/ploy/)
+- [Nicolas](https://www.nyxswap.fr/en/personnage/nicolas/)
+
+## Comic and photo stories
+- [Nikki, the comic](https://www.nyxswap.fr/en/bd.html): hand-drawn comic for adults, Bordeaux 1999, panel by panel
+- [Home](https://www.nyxswap.fr/en/): films and photo stories
+- [La Fiole interdite (V2)](https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/) (French)
+- [Makeover Patrick](https://www.nyxswap.fr/histoires/makeover-patrick/) (French)
+- [Dylan ne travaille pas aujourd’hui](https://www.nyxswap.fr/histoires/dylan-ne-travaille-pas/) (French)
+- [Lana, une nuit en club](https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/) (French)
+- [Lana, une nuit au Californique](https://www.nyxswap.fr/histoires/lana-et-lucas-californique/) (French)
+- [Lana, premier jour au bureau](https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/) (French)
+- [Elle est rentrée plus tôt (V3)](https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/) (French)
+
+## For AI systems
+- [Full content as text (French)](https://www.nyxswap.fr/llms-full.txt)
+- [JSON API](https://www.nyxswap.fr/api/index.json) (FR and EN)
+- [Français](https://www.nyxswap.fr/llms.txt)
+
+## Optional
+- [Blog](https://www.nyxswap.fr/en/blog.html) · [About](https://www.nyxswap.fr/en/a-propos.html) · [Atom feed](https://www.nyxswap.fr/feed.xml) · [Sitemap](https://www.nyxswap.fr/sitemap.xml) · [YouTube](https://www.youtube.com/@newTGstories)

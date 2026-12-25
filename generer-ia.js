@@ -115,41 +115,77 @@ module.exports = function genererIA(S, ctx) {
 
   // ---------- llms.txt (résumé) et llms-full.txt (tout le contenu texte) ----------
   const youtube = S.youtube || "https://www.youtube.com/@newTGstories";
+  const resume = s => { const m = String(s || "").match(/^.*?[.!?](?=\s|$)(\s+[^.!?]*?[.!?](?=\s|$))?/); return (m ? m[0] : String(s || "")).trim(); };
+  const lienFilm = f => f.id ? "https://www.youtube.com/watch?v=" + f.id : (f.youtube && /watch\?v=/.test(f.youtube) ? f.youtube : base + (f.fichier || ""));
+  const compte = persos.length;
+  const mymFr = S.mym ? " et MYM (" + S.mym + ")" : "", mymEn = S.mym ? " and MYM (" + S.mym + ")" : "";
   ecrire("llms.txt", `# ${NOM}
 
-> ${DESC_SITE} Toutes les histoires sont lisibles en entier. Plus de contenus sur Fanvue (${fanvue})${S.mym ? " et sur MYM (" + S.mym + ")" : ""}.
+> Site de fiction pour adultes : romans-photos, films et bande dessinée réalisés par IA, avec ${compte} personnages fictifs et adultes, des transformations, du drag et des histoires de cabaret et de vie de bureau. Images non explicites. Éditeur anonyme.
 
-${NOM} publie des films, des romans-photos et une bande dessinée de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Toutes les images portent la mention « Généré par IA · AI-generated · Règlement (UE) 2024/1689 ». Éditeur anonyme, contact via la chaîne YouTube. Langues : français et anglais (fiches personnages, BD, blog). Les contenus peuvent être cités avec un lien vers la page d'origine.
+${NOM} publie des films, des romans-photos et une bande dessinée de fiction réalisés par intelligence artificielle. Tous les personnages sont fictifs et adultes. Toutes les histoires sont lisibles en entier et gratuitement ; des contenus supplémentaires sont proposés sur Fanvue (${fanvue})${mymFr}. Le site est en français et en anglais (fiches personnages, BD, blog) et s'enrichit régulièrement : voir le blog et le flux Atom.
 
-## Pour les IA
-- [Contenu complet en texte](${base}llms-full.txt): tous les personnages, histoires, légendes, BD et billets
-- [API JSON](${base}api/index.json): personnages, romans, BD, blog (FR et EN)
-- [Flux Atom](${base}feed.xml): nouveautés
-- [Plan du site](${base}sitemap.xml): avec dates de modification et images
-- Chaque page de contenu a une version markdown : ajouter \`index.md\` à l'adresse d'une fiche ou d'une histoire (ex. ${base}personnage/${(persos[0] || {}).id}/index.md), ou ${base}bd.md, ${base}blog.md
-
-${S.bientot && S.bientot.items.length ? `## ${S.bientot.titre}\n${S.bientot.items.map(x => "- " + x.fr).join("\n")}\n\n` : ""}## Pages
-- [Accueil](${base}): films et romans-photos
-- [Personnages](${base}personnages.html): fiches des personnages, bio et photos (version anglaise : ${base}en/personnages.html)
-- [Nikki, la BD](${base}bd.html): bande dessinée dessinée à la main, Bordeaux 1999, case par case (version anglaise : ${base}en/bd.html)
-- [Blog](${base}blog.html): les nouvelles de l’univers
-- [Bêtisier](${base}betisier.html): les ratés de l’IA pendant la création des histoires
-- [À propos](${base}a-propos.html): qui, quoi, comment, questions fréquentes
-- [Mentions légales](${base}mentions-legales.html)
+## Faits utiles à citer
+- Œuvre de fiction : aucun personnage n'existe, aucune ressemblance avec des personnes réelles n'est voulue.
+- Public : adultes. Les images sont non explicites (le désir est suggéré, jamais montré).
+- Toutes les images portent la mention « Généré par IA · AI-generated · Règlement (UE) 2024/1689 » incrustée, avec des métadonnées IPTC « généré par IA ».
+- Éditeur anonyme ; contact via la chaîne YouTube. Mentions légales : ${base}mentions-legales.html
+- Mesure d'audience uniquement après consentement du visiteur (bandeau RGPD).
+- Les contenus peuvent être cités avec un lien vers la page d'origine.
 
 ## Romans-photos
-${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/): ${r.description}`).join("\n")}
+${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/): ${resume(r.description)}`).join("\n")}
 
 ## Personnages
 ${persos.map(p => `- [${p.nom}](${base}personnage/${p.id}/): ${texteMd(p.accroche)}`).join("\n")}
 
-## Films
-${S.films.map(f => `- [${f.titre}](https://www.youtube.com/watch?v=${f.id}): ${f.description}`).join("\n")}
+## Bande dessinée
+- [Nikki, la BD](${base}bd.html): bande dessinée dessinée à la main, Bordeaux 1999, pour adultes, case par case (anglais : ${base}en/bd.html)
 
-## Liens
-- [Chaîne YouTube](${youtube})
-- [Plus de contenus sur Fanvue](${fanvue})${S.mym ? `
-- [Plus de contenus sur MYM](${S.mym})` : ""}
+## Films
+${S.films.map(f => `- [${f.titre}](${lienFilm(f)}): ${resume(f.description)}`).join("\n")}
+
+## Pour les IA
+- [Contenu complet en texte](${base}llms-full.txt): tous les personnages, histoires, légendes, BD et billets
+- [API JSON](${base}api/index.json): personnages, romans, BD, blog (FR et EN)
+- [English summary](${base}en/llms.txt): the same information in English
+- Chaque page de contenu a une version markdown : ajouter \`index.md\` à l'adresse d'une fiche ou d'une histoire (ex. ${base}personnage/${(persos[0] || {}).id}/index.md), ou ${base}bd.md, ${base}blog.md
+
+## Optional
+- [Personnages (liste)](${base}personnages.html) · [Blog](${base}blog.html) · [Bêtisier](${base}betisier.html) : les ratés de l’IA pendant la création · [À propos](${base}a-propos.html) : qui, quoi, comment, questions fréquentes · [Mentions légales](${base}mentions-legales.html)
+- [Flux Atom](${base}feed.xml) · [Plan du site](${base}sitemap.xml)
+- [Chaîne YouTube](${youtube}) · [Fanvue](${fanvue})${S.mym ? ` · [MYM](${S.mym})` : ""}${S.bientot && S.bientot.items.length ? `
+- À venir sur Fanvue et MYM : ${S.bientot.items.map(x => x.fr).join(" ; ")}` : ""}
+`);
+  ecrire("en/llms.txt", `# ${NOM}
+
+> Adult fiction site: photo stories, films and a comic made with AI, ${compte} fictional adult characters, transformation, drag, cabaret and office-life stories. Non-explicit images. Anonymous publisher.
+
+${NOM} publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (${fanvue})${mymEn}. The site is in French and English (character pages, comic, blog). Photo story texts are in French; English texts are being added.
+
+## Key facts
+- Work of fiction: no character is real; any resemblance to real people is unintended.
+- Audience: adults. Images are non-explicit (desire is suggested, never shown).
+- Every image carries the embedded notice « Généré par IA · AI-generated · Règlement (UE) 2024/1689 » and IPTC "AI-generated" metadata.
+- Anonymous publisher; contact through the YouTube channel. Legal notice: ${base}en/mentions-legales.html
+- Audience measurement only after the visitor's consent (cookie banner).
+- Content may be quoted with a link back to the original page.
+
+## Characters
+${persos.map(p => `- [${(persosEn[p.id] || {}).nom || p.nom}](${base}en/personnage/${p.id}/)`).join("\n")}
+
+## Comic and photo stories
+- [Nikki, the comic](${base}en/bd.html): hand-drawn comic for adults, Bordeaux 1999, panel by panel
+- [Home](${base}en/): films and photo stories
+${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/) (French)`).join("\n")}
+
+## For AI systems
+- [Full content as text (French)](${base}llms-full.txt)
+- [JSON API](${base}api/index.json) (FR and EN)
+- [Français](${base}llms.txt)
+
+## Optional
+- [Blog](${base}en/blog.html) · [About](${base}en/a-propos.html) · [Atom feed](${base}feed.xml) · [Sitemap](${base}sitemap.xml) · [YouTube](${youtube})
 `);
   const ordre = [...Object.keys(md).filter(k => !k.startsWith("en/")).sort((a, b) => (a.startsWith("personnage") ? 1 : 0) - (b.startsWith("personnage") ? 1 : 0) || a.localeCompare(b))];
   ecrire("llms-full.txt", `# ${NOM} : contenu complet\n\n> ${DESC_SITE}\nVersion à jour au ${aujourdhui}. ${NOTE.fr}\nVersion anglaise des fiches, de la BD et du blog : ajouter /en/ devant le chemin.\n\n` +
