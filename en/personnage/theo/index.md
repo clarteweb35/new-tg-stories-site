@@ -17,7 +17,7 @@
 
 **Pattaya.** He went to Pattaya with Gabriel. While his friend and Camille were falling in love, he noticed Ploy backstage at the cabaret and found that loving someone is not the same as supporting his brother.
 
-**Photographer, 2018.** He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during a photo shoot. He then settles in Paris and changes careers.
+**Photographer, 2018.** He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the photo shoot he directs at the MEGArama studios. He then settles in Paris and changes careers.
 
 ## Around Théo
 

@@ -17,7 +17,7 @@
 
 **Pattaya.** Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Ploy dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère.
 
-**Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant un shooting. Il s’installe ensuite à Paris et change de métier.
+**Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.
 
 ## Autour de Théo
 

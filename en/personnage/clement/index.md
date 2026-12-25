@@ -13,6 +13,7 @@ a.k.a. Océane
 - Job (2018) : Intern at a drag club in Paris, guide and interpreter for Sophie and Théo
 - Hair : Black, curly (honey-blond bob for Océane)
 - Build : Slim young man
+- Océane’s outfit (2018) : Black T-shirt, corset and leather skirt
 
 ## Biography
 
@@ -21,6 +22,8 @@ a.k.a. Océane
 **Paris, 2018.** At 19, he interns at a drag club in Paris and acts as guide and interpreter for British makeup artist Sophie Mitchell and her partner, American photographer Théo.
 
 **The proposal.** Sophie offers him a makeover and a photo shoot. He accepts on one condition: that Adrien comes along. He becomes Océane, with a honey-blond bob, and translates everything, even while posing.
+
+**Océane doesn’t want to take it off.** At the end of the shoot, Océane looks so good that she wants to travel back to Lyon like this, by train, with Andréa. Coming up: The Return to Lyon, on nyxswap.fr.
 
 ## Around Clément
 

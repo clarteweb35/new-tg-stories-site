@@ -9,12 +9,13 @@
 - Hair : Red, in a messy updo
 - Trademark : Her makeup belt, with brushes and lipsticks
 - Partner (2018) : Théo, photographer
+- Shoot location (2018) : MEGArama Productions studios, Paris
 
 ## Biography
 
 **A trade, a passion.** A British makeup artist, at ease among drag queens and cross-dressers, she welcomes every transformation with the same enthusiasm.
 
-**Paris, 2018.** She comes to Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, acts as her guide and interpreter; she offers him a makeover and a photo shoot, and turns Adrien and Clément into Andréa and Océane.
+**Paris, 2018.** She comes to Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, acts as her guide and interpreter; she offers him a makeover and a photo shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios, in Laurence’s Paris building.
 
 ## Around Sophie Mitchell
 

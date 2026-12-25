@@ -2315,9 +2315,15 @@ window.SITE.arbre = {
     {"id":"andrea","nom":"Andréa","x":730,"y":560,"photo":"personnages/andrea-visage.jpg","cadre":[15,10,70],"fiche":"andrea"},
     {"id":"gabriel","nom":"Gabriel","x":900,"y":600,"photo":"personnages/gabriel.jpg","cadre":[36,1,23],"fiche":"gabriel"},
     {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"lucas"},
+    {"id":"clement","nom":"Clément","x":890,"y":790,"photo":"personnages/clement.jpg","cadre":[33,1,32],"fiche":"clement"},
+    {"id":"sophie-mitchell","nom":"Sophie","x":90,"y":700,"photo":"personnages/sophie-visage.jpg","cadre":[15,10,70],"fiche":"sophie-mitchell"},
     {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"malik"}
   ],
   liens: [
+    {"a":"clement","b":"andrea","cfr":"cousins","cen":"cousins","fr":"Clément (Océane) est le cousin d’Adrien (Andréa).","en":"Clément (Océane) is Adrien’s (Andréa’s) cousin."},
+    {"a":"sophie-mitchell","b":"theo","cfr":"en couple (2018)","cen":"couple (2018)","fr":"Sophie et Théo sont en couple en 2018.","en":"Sophie and Théo are a couple in 2018."},
+    {"a":"sophie-mitchell","b":"clement","cfr":"makeover","cen":"makeover","fr":"Sophie fait d’Adrien et de Clément Andréa et Océane.","en":"Sophie turns Adrien and Clément into Andréa and Océane.","pli":260},
+    {"a":"theo","b":"clement","cfr":"interprète","cen":"interpreter","fr":"Clément (Océane) sert d’interprète à Théo pendant le shooting.","en":"Clément (Océane) interprets for Théo during the shoot.","pli":-240},
     {"a":"jeanne","b":"marcel","cfr":"mariés (1909)","cen":"married (1909)","fr":"Marcel épouse Jeanne en 1909.","en":"Marcel married Jeanne in 1909."},
     {"a":"dylan","b":"camille","cfr":"accueil au bureau","cen":"office welcome","fr":"Camille accueille Lana au bureau.","en":"Camille welcomes Lana at the office."},
     {"a":"dylan","b":"vidal","cfr":"manager","cen":"manager","fr":"M. Vidal est le manager de Lana.","en":"Mr Vidal is Lana’s manager."},
@@ -2565,11 +2571,11 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   const th = S.personnages.find(x => x.id === "theo"), thEn = S.personnagesEn.theo;
   th.age = "34 ans";
   th.infos = [["Âge", "34 ans"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"], ["Compagne (2018)", "Sophie Mitchell, maquilleuse"]];
-  th.bio.push({ titre: "Photographe, 2018.", texte: "Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant un shooting. Il s’installe ensuite à Paris et change de métier." });
+  th.bio.push({ titre: "Photographe, 2018.", texte: "Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier." });
   th.histoires = (th.histoires || []).concat(ID);
   thEn.age = "34 years old";
   thEn.infos = [["Age", "34"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris"], ["Partner (2018)", "Sophie Mitchell, makeup artist"]];
-  thEn.bio = (thEn.bio || []).concat({ titre: "Photographer, 2018.", texte: "He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during a photo shoot. He then settles in Paris and changes careers." });
+  thEn.bio = (thEn.bio || []).concat({ titre: "Photographer, 2018.", texte: "He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the photo shoot he directs at the MEGArama studios. He then settles in Paris and changes careers." });
   const dy = S.personnages.find(x => x.id === "dylan"), dyAutre = (dy.autres || []).find(a => a.nom === "Théo");
   if (dyAutre) { dyAutre.age = "34 ans"; dyAutre.texte = dyAutre.texte.replace("installé à Paris depuis trois ans", "installé à Paris depuis 2018, d’abord comme photographe"); }
 
@@ -2637,6 +2643,22 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
     ],
     autres: []
   };
+  // ----- Mise à jour du 2026-12-25 : fin de journée, amorce du « Retour à Lyon », nouvelles photos -----
+  const ajoutPhoto = (id, src, alt, altEn, leg, legEn) => { const p = S.personnages.find(x => x.id === id), e = S.personnagesEn[id]; p.photos.push({ src, alt, legende: leg }); e.photos = e.photos || []; while (e.photos.length < p.photos.length - 1) e.photos.push({}); e.photos.push({ alt: altEn, legende: legEn }); };
+  ajoutPhoto("andrea", "personnages/andrea-sans-perruque.jpg", "Andréa sans perruque, cheveux courts bruns ondulés, smoky eye, combinaison bordeaux, stupéfaite", "Andréa without her wig, short wavy brown hair, smoky eye, burgundy jumpsuit, stunned", "Andréa, sans perruque (2018)", "Andréa, wigless (2018)");
+  ajoutPhoto("clement", "personnages/oceane-studio.jpg", "Océane, carré blond miel, smoky eye, T-shirt noir, en train de parler avec enthousiasme", "Océane, honey-blond bob, smoky eye, black T-shirt, talking enthusiastically", "Océane, dans la loge", "Océane, in the dressing room");
+  ajoutPhoto("sophie-mitchell", "personnages/sophie-selfie.jpg", "Sophie Mitchell en plein selfie de groupe, cheveux roux en chignon, grand sourire", "Sophie Mitchell in a group selfie, red hair in an updo, big smile", "Sophie, au selfie de fin de journée", "Sophie, in the end-of-day selfie");
+  ajoutPhoto("theo", "personnages/theo-selfie.jpg", "Théo en casquette marine, barbe de trois jours, éclatant de rire, au selfie de groupe", "Théo in a navy cap, stubble, laughing in the group selfie", "Théo, au selfie de fin de journée", "Théo, in the end-of-day selfie");
+  const an2 = S.personnages.find(x => x.id === "andrea"), an2En = S.personnagesEn.andrea;
+  an2.bio.push({ titre: "La suite : Le retour à Lyon.", texte: "La journée se termine en selfies de groupe. Mais Andréa n’est pas prête pour la suite : Océane s’est trouvée si bien qu’elle veut rentrer à Lyon comme ça, en train. À suivre sur nyxswap.fr." });
+  an2En.bio = (an2En.bio || []).concat({ titre: "Next: The Return to Lyon.", texte: "The day ends with group selfies. But Andréa isn’t ready for what comes next: Océane looks so good that she wants to travel back to Lyon like this, by train. Coming up on nyxswap.fr." });
+  const cl = S.personnages.find(x => x.id === "clement"), clEn = S.personnagesEn.clement;
+  cl.infos.push(["Tenue d’Océane (2018)", "T-shirt noir, corset et jupe en cuir"]); clEn.infos.push(["Océane’s outfit (2018)", "Black T-shirt, corset and leather skirt"]);
+  cl.bio.push({ titre: "Océane ne veut plus se démaquiller.", texte: "À la fin du shooting, Océane se trouve si bien qu’elle veut rentrer à Lyon comme ça, en train, avec Andréa. À suivre : Le retour à Lyon, sur nyxswap.fr." });
+  clEn.bio.push({ titre: "Océane doesn’t want to take it off.", texte: "At the end of the shoot, Océane looks so good that she wants to travel back to Lyon like this, by train, with Andréa. Coming up: The Return to Lyon, on nyxswap.fr." });
+  const so = S.personnages.find(x => x.id === "sophie-mitchell"), soEn = S.personnagesEn["sophie-mitchell"];
+  so.infos.push(["Lieu du shooting (2018)", "Studios MEGArama Productions, Paris"]); soEn.infos.push(["Shoot location (2018)", "MEGArama Productions studios, Paris"]);
+  so.bio[1].texte += " Le shooting a lieu aux studios MEGArama Productions, dans l’immeuble parisien de Laurence."; soEn.bio[1].texte += " The shoot takes place at the MEGArama Productions studios, in Laurence’s Paris building.";
   // Liens entre les fiches (bloc « Autour de … »)
   const autour = (chez, qui, role, roleEn, texte, texteEn, lien, lienEn) => {
     const p = S.personnages.find(x => x.id === chez), en = S.personnagesEn[chez], q = S.personnages.find(x => x.id === qui);

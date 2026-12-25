@@ -13,6 +13,7 @@ alias Océane
 - Métier (2018) : Stagiaire dans un club transformiste de Paris, guide et interprète de Sophie et Théo
 - Cheveux : Noirs, bouclés (carré blond miel pour Océane)
 - Silhouette : Jeune homme mince
+- Tenue d’Océane (2018) : T-shirt noir, corset et jupe en cuir
 
 ## Biographie
 
@@ -21,6 +22,8 @@ alias Océane
 **Paris, 2018.** À 19 ans, il fait un stage dans un club transformiste parisien et sert de guide et d’interprète à la maquilleuse britannique Sophie Mitchell et à son compagnon, le photographe américain Théo.
 
 **La proposition.** Sophie lui offre un makeover et un shooting. Il accepte, à une condition : qu’Adrien l’accompagne. Il devient Océane, carré blond miel, et traduit tout, même quand il pose.
+
+**Océane ne veut plus se démaquiller.** À la fin du shooting, Océane se trouve si bien qu’elle veut rentrer à Lyon comme ça, en train, avec Andréa. À suivre : Le retour à Lyon, sur nyxswap.fr.
 
 ## Autour de Clément
 

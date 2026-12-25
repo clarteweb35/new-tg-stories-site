@@ -34,6 +34,8 @@ a.k.a. Adrien
 
 **2018: the photo shoot.** At his sister Manon’s wedding, his cousin Clément whispers: “I have a proposal.” A British makeup artist, an American photographer, a TV studio: Adrien says yes, and meets Andréa, with long wavy chestnut hair and a smoky eye, eight years before recognising her alone at home.
 
+**Next: The Return to Lyon.** The day ends with group selfies. But Andréa isn’t ready for what comes next: Océane looks so good that she wants to travel back to Lyon like this, by train. Coming up on nyxswap.fr.
+
 ## Around Andréa
 
 - **Julie** (His partner) : Marketing project manager at the Paris company founded by Bruno, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk. — Adrien’s partner. Comes home with her colleague Malik.

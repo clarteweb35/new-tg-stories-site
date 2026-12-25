@@ -21,9 +21,15 @@ window.SITE.arbre = {
     {"id":"andrea","nom":"Andréa","x":730,"y":560,"photo":"personnages/andrea-visage.jpg","cadre":[15,10,70],"fiche":"andrea"},
     {"id":"gabriel","nom":"Gabriel","x":900,"y":600,"photo":"personnages/gabriel.jpg","cadre":[36,1,23],"fiche":"gabriel"},
     {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"lucas"},
+    {"id":"clement","nom":"Clément","x":890,"y":790,"photo":"personnages/clement.jpg","cadre":[33,1,32],"fiche":"clement"},
+    {"id":"sophie-mitchell","nom":"Sophie","x":90,"y":700,"photo":"personnages/sophie-visage.jpg","cadre":[15,10,70],"fiche":"sophie-mitchell"},
     {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"malik"}
   ],
   liens: [
+    {"a":"clement","b":"andrea","cfr":"cousins","cen":"cousins","fr":"Clément (Océane) est le cousin d’Adrien (Andréa).","en":"Clément (Océane) is Adrien’s (Andréa’s) cousin."},
+    {"a":"sophie-mitchell","b":"theo","cfr":"en couple (2018)","cen":"couple (2018)","fr":"Sophie et Théo sont en couple en 2018.","en":"Sophie and Théo are a couple in 2018."},
+    {"a":"sophie-mitchell","b":"clement","cfr":"makeover","cen":"makeover","fr":"Sophie fait d’Adrien et de Clément Andréa et Océane.","en":"Sophie turns Adrien and Clément into Andréa and Océane.","pli":260},
+    {"a":"theo","b":"clement","cfr":"interprète","cen":"interpreter","fr":"Clément (Océane) sert d’interprète à Théo pendant le shooting.","en":"Clément (Océane) interprets for Théo during the shoot.","pli":-240},
     {"a":"jeanne","b":"marcel","cfr":"mariés (1909)","cen":"married (1909)","fr":"Marcel épouse Jeanne en 1909.","en":"Marcel married Jeanne in 1909."},
     {"a":"dylan","b":"camille","cfr":"accueil au bureau","cen":"office welcome","fr":"Camille accueille Lana au bureau.","en":"Camille welcomes Lana at the office."},
     {"a":"dylan","b":"vidal","cfr":"manager","cen":"manager","fr":"M. Vidal est le manager de Lana.","en":"Mr Vidal is Lana’s manager."},
