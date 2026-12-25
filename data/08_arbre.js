@@ -23,9 +23,13 @@ window.SITE.arbre = {
     {"id":"lucas","nom":"Lucas","x":230,"y":720,"photo":"personnages/lucas.jpg","cadre":[32,6,34],"fiche":"lucas"},
     {"id":"clement","nom":"Clément","x":890,"y":790,"photo":"personnages/clement.jpg","cadre":[33,1,32],"fiche":"clement"},
     {"id":"sophie-mitchell","nom":"Sophie","x":90,"y":700,"photo":"personnages/sophie-visage.jpg","cadre":[15,10,70],"fiche":"sophie-mitchell"},
+    {"id":"nicolas","nom":"Nicolas","x":900,"y":210,"photo":"personnages/nicolas.jpg","cadre":[30,2,40],"fiche":"nicolas"},
+    {"id":"emma","nom":"Emma","x":900,"y":60,"photo":"personnages/emma-visage.jpg","cadre":[15,10,70],"fiche":"emma"},
     {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"malik"}
   ],
   liens: [
+    {"a":"emma","b":"nicolas","cfr":"Erasmus à Bordeaux","cen":"Erasmus in Bordeaux","fr":"Emma, étudiante Erasmus, rencontre Nicolas et devient le guide de Nikki.","en":"Emma, an Erasmus student, meets Nicolas and becomes Nikki’s guide."},
+    {"a":"nicolas","b":"sofiane","cfr":"camarades de promotion","cen":"classmates","fr":"Nicolas et Sofiane sont dans la même promotion à l’IUT de Bordeaux.","en":"Nicolas and Sofiane are in the same class at the IUT in Bordeaux."},
     {"a":"clement","b":"andrea","cfr":"cousins","cen":"cousins","fr":"Clément (Océane) est le cousin d’Adrien (Andréa).","en":"Clément (Océane) is Adrien’s (Andréa’s) cousin."},
     {"a":"sophie-mitchell","b":"theo","cfr":"en couple (2018)","cen":"couple (2018)","fr":"Sophie et Théo sont en couple en 2018.","en":"Sophie and Théo are a couple in 2018."},
     {"a":"sophie-mitchell","b":"clement","cfr":"makeover","cen":"makeover","fr":"Sophie fait d’Adrien et de Clément Andréa et Océane.","en":"Sophie turns Adrien and Clément into Andréa and Océane.","pli":260},
