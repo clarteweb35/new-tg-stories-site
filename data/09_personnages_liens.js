@@ -198,9 +198,9 @@ window.SITE.personnages.push({
     { src: "personnages/emma-en-pied.jpg", alt: "Emma en pied sur fond gris : cheveux blonds en chignon, lunettes de soleil sur la tête, haut Union Jack, mini-jupe en jean, ceinture cloutée et bottes noires à plateforme", legende: "Emma, en pied" },
     { src: "personnages/emma-visage.jpg", alt: "Portrait d’Emma, blonde aux yeux verts, lunettes de soleil sur la tête, grandes créoles, la main sous le menton, pendentif Union Jack", legende: "Emma" }
   ],
-  infos: [["Origine", "Royaume-Uni"], ["Situation (1999)", "Étudiante Erasmus à Bordeaux, aux moyens modestes"], ["Passé", "Ancienne lauréate d’un concours de beauté transformiste dans son pays"], ["Caractère", "Séduisante, extravertie, expérimentée"], ["Style", "Pop britannique : haut Union Jack, grandes créoles, lunettes de soleil dans les cheveux"], ["Entourage", "Petra, son amie ; Jenny, sa sœur"]],
+  infos: [["Origine", "Royaume-Uni"], ["Situation (1999)", "Étudiante Erasmus à Bordeaux, aux moyens modestes"], ["Parcours", "Femme trans, post-op (transition médicale achevée)"], ["Passé", "Ancienne lauréate d’un concours de beauté transformiste dans son pays"], ["Caractère", "Séduisante, extravertie, expérimentée"], ["Style", "Pop britannique : haut Union Jack, grandes créoles, lunettes de soleil dans les cheveux"], ["Entourage", "Petra, son amie ; Jenny, sa sœur"]],
   bio: [
-    { titre: "Une Britannique à Bordeaux.", texte: "Étudiante Erasmus, Emma vit en femme depuis longtemps. Dans son pays, elle a remporté un concours de beauté transformiste. Loin de chez elle et avec peu de moyens, elle profite de son séjour pour se retrouver." },
+    { titre: "Une Britannique à Bordeaux.", texte: "Étudiante Erasmus, Emma est une femme trans post-op : elle vit en femme depuis longtemps. Dans son pays, elle a remporté un concours de beauté transformiste. Loin de chez elle et avec peu de moyens, elle profite de son séjour pour se retrouver." },
     { titre: "Nikki.", texte: "Elle tombe sur les photos de Nikki sur Internet et engage la conversation. Elle croit d’abord parler à une autre femme trans." },
     { titre: "Nicolas.", texte: "Quand elle rencontre Nicolas, venu en garçon, elle est surprise, puis sous le charme. Elle devient le guide de Nikki : coiffure, maquillage, sorties à Bordeaux avec ses amies Petra et Jenny." }
   ],
@@ -214,9 +214,9 @@ window.SITE.personnages.push({
 window.SITE.personnagesEn.emma = {
   accroche: "The British Erasmus student who meets Nicolas, then Nikki.", age: "Erasmus student (1999)",
   photos: [{ alt: "Emma full length against a grey background: blonde hair in an updo, sunglasses on her head, Union Jack top, denim mini skirt, studded belt and black platform boots", legende: "Emma, full length" }, { alt: "Portrait of Emma, blonde with green eyes, sunglasses on her head, big hoop earrings, hand under her chin, Union Jack pendant", legende: "Emma" }],
-  infos: [["Origin", "United Kingdom"], ["Situation (1999)", "Erasmus student in Bordeaux, on a modest budget"], ["Past", "Former winner of a transformist beauty contest in her home country"], ["Personality", "Seductive, outgoing, experienced"], ["Style", "British pop: Union Jack top, big hoops, sunglasses in her hair"], ["Circle", "Petra, her friend; Jenny, her sister"]],
+  infos: [["Origin", "United Kingdom"], ["Situation (1999)", "Erasmus student in Bordeaux, on a modest budget"], ["Journey", "Trans woman, post-op (medical transition completed)"], ["Past", "Former winner of a transformist beauty contest in her home country"], ["Personality", "Seductive, outgoing, experienced"], ["Style", "British pop: Union Jack top, big hoops, sunglasses in her hair"], ["Circle", "Petra, her friend; Jenny, her sister"]],
   bio: [
-    { titre: "A Briton in Bordeaux.", texte: "An Erasmus student, Emma has lived as a woman for a long time. Back home, she won a transformist beauty contest. Far from home and on little money, she uses her stay to find herself." },
+    { titre: "A Briton in Bordeaux.", texte: "An Erasmus student, Emma is a post-op trans woman: she has lived as a woman for a long time. Back home, she won a transformist beauty contest. Far from home and on little money, she uses her stay to find herself." },
     { titre: "Nikki.", texte: "She comes across Nikki’s photos online and starts a conversation. At first she thinks she is talking to another trans woman." },
     { titre: "Nicolas.", texte: "When she meets Nicolas, who turns up as a boy, she is surprised, then charmed. She becomes Nikki’s guide: hair, makeup, nights out in Bordeaux with her friends Petra and Jenny." }
   ],
