@@ -153,7 +153,7 @@ window.SITE.personnages = [
       ],
       bio: [
         { titre: "Origines.", texte: "Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques." },
-        { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville." },
+        { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis 2018, il habite un petit studio à Belleville." },
         { titre: "Ce qu’il fait.", texte: "Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien." },
         { titre: "Double facette.", texte: "En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre." },
         { titre: "Routine et QG.", texte: "Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme." }
@@ -183,8 +183,8 @@ window.SITE.personnages = [
       ] },
       documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
       autres: [
-        { nom: "Théo", age: "29 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
-          texte: "Responsable de salle dans un restaurant du 11e, installé à Paris depuis trois ans. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir.",
+        { nom: "Théo", age: "34 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
+          texte: "Responsable de salle dans un restaurant du 11e, installé à Paris depuis 2018, d’abord comme photographe. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir.",
           liens: "Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé." },
         { nom: "Lucas", age: "32 ans", role: "L’ami de Théo", photo: "personnages/lucas.jpg", alt: "Portrait de Lucas, barbe courte soignée, blazer anthracite sur chemise blanche",
           texte: "Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo.",
@@ -711,7 +711,7 @@ window.SITE.personnages = [
     {
       "id": "theo",
       "nom": "Théo",
-      "age": "29 ans",
+      "age": "34 ans",
       "accroche": "Le frère de Dylan, son premier soutien.",
       "vignette": "personnages/theo.jpg",
       "photos": [
@@ -724,7 +724,7 @@ window.SITE.personnages = [
       "infos": [
         [
           "Âge",
-          "29 ans"
+          "34 ans"
         ],
         [
           "Origine",
@@ -732,7 +732,7 @@ window.SITE.personnages = [
         ],
         [
           "Vit à",
-          "Paris, depuis trois ans"
+          "Paris, depuis 2018"
         ],
         [
           "Métier",
@@ -1159,7 +1159,7 @@ window.SITE.personnagesEn = {
     },
     theo: {
       "accroche": "Dylan’s brother and first supporter.",
-      "age": "29 years old",
+      "age": "34 years old",
       "photos": [
         {
           "alt": "Portrait of Théo, wavy brown hair, grey-blue shirt",
@@ -1169,7 +1169,7 @@ window.SITE.personnagesEn = {
       "infos": [
         [
           "Age",
-          "29"
+          "34"
         ],
         [
           "Origin",
@@ -1177,7 +1177,7 @@ window.SITE.personnagesEn = {
         ],
         [
           "Lives in",
-          "Paris, for three years"
+          "Paris, since 2018"
         ],
         [
           "Job",
@@ -1777,13 +1777,13 @@ window.SITE.personnagesEn = {
       ],
       bio: [
         { titre: "Origins.", texte: "Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother." },
-        { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville." },
+        { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris since 2018. He lives in a small studio in Belleville." },
         { titre: "What he does.", texte: "Video editor and title-sequence designer at the Paris company founded by Bruno. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris." },
         { titre: "Two sides.", texte: "By day he lives in a faded grey T-shirt, messy hair, cold coffee on the desk and the dark circles of the end of an edit. In the evening or at the weekend he gladly switches to a far more polished look: bold makeup, platinum blond wig, hoops and dark red lips, for alternative drag and clubbing nights, performances or shoots with friends in Pigalle and République. Now and then he also sells himself." },
         { titre: "Routine and HQ.", texte: "Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down." }
       ],
       autres: [
-        { role: "His brother", texte: "Floor manager at a restaurant in the 11th arrondissement, in Paris for three years. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him.", liens: "Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé." },
+        { role: "His brother", texte: "Floor manager at a restaurant in the 11th arrondissement, in Paris since 2018, at first as a photographer. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him.", liens: "Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé." },
         { role: "Théo’s friend", texte: "From Marseille and a musician, he is a freelance interior architect: his days go between building sites, quotes and client meetings, his evenings among friends. He meets Dylan one night at a club, introduced by Théo.", liens: "Théo’s friend. Meets Dylan (Lana) at the club." },
         { role: "Théo’s date", texte: "Secretary to the boss at the company where Dylan works, juggling diaries, meetings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie.", liens: "Met at the club with Théo. A friend of Dylan’s end of the night." }
       ]
@@ -2558,6 +2558,100 @@ window.SITE.personnagesEn.nicolas = {
 
 // Dans les blocs « Autour de … », chaque nom qui a une fiche devient un lien
 window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = window.SITE.personnages.find(x => x.nom === a.nom || x.nom === a.nom + " Le Goff"); if (f) a.fiche = f.id; }));
+
+// ===== Roman-photo « J'ai une proposition (2018) » : Clément (Océane), Sophie Mitchell ; Théo vieilli ; Adrien/Andréa en 2018 =====
+(() => {
+  const S = window.SITE, ID = "clement-j-ai-une-proposition";
+  // Théo : 34 ans en 2026, photographe américain à Paris en 2018, puis restaurateur
+  const th = S.personnages.find(x => x.id === "theo"), thEn = S.personnagesEn.theo;
+  th.age = "34 ans";
+  th.infos = [["Âge", "34 ans"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"], ["Compagne (2018)", "Sophie Mitchell, maquilleuse"]];
+  th.bio.push({ titre: "Photographe, 2018.", texte: "Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant un shooting. Il s’installe ensuite à Paris et change de métier." });
+  th.histoires = (th.histoires || []).concat(ID);
+  thEn.age = "34 years old";
+  thEn.infos = [["Age", "34"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris"], ["Partner (2018)", "Sophie Mitchell, makeup artist"]];
+  thEn.bio = (thEn.bio || []).concat({ titre: "Photographer, 2018.", texte: "He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during a photo shoot. He then settles in Paris and changes careers." });
+  const dy = S.personnages.find(x => x.id === "dylan"), dyAutre = (dy.autres || []).find(a => a.nom === "Théo");
+  if (dyAutre) { dyAutre.age = "34 ans"; dyAutre.texte = dyAutre.texte.replace("installé à Paris depuis trois ans", "installé à Paris depuis 2018, d’abord comme photographe"); }
+
+  // Adrien / Andréa : le shooting de 2018
+  const an = S.personnages.find(x => x.id === "andrea"), anEn = S.personnagesEn.andrea;
+  an.histoires.push(ID); an.bio.push({ titre: "2018 : le shooting.", texte: "Au mariage de sa sœur Manon, son cousin Clément lui glisse : « J’ai une proposition. » Une maquilleuse anglaise, un photographe américain, un studio de télé : Adrien dit oui, et découvre Andréa, en longs cheveux châtain ondulés et smoky eye, huit ans avant de s’y reconnaître seul chez lui." });
+  anEn.bio = (anEn.bio || []).concat({ titre: "2018: the photo shoot.", texte: "At his sister Manon’s wedding, his cousin Clément whispers: “I have a proposal.” A British makeup artist, an American photographer, a TV studio: Adrien says yes, and meets Andréa, with long wavy chestnut hair and a smoky eye, eight years before recognising her alone at home." });
+
+  // Nouvelles fiches
+  const luciani = "Luciani";
+  S.personnages.push({
+    id: "clement", nom: "Clément", alias: "Océane", age: "27 ans",
+    accroche: "Le cousin bilingue d’Adrien, et son alter ego Océane.",
+    vignette: "personnages/clement.jpg",
+    photos: [
+      { src: "personnages/clement.jpg", alt: "Portrait de Clément, cheveux noirs bouclés, costume sombre et nœud papillon", legende: "Clément" },
+      { src: "personnages/oceane.jpg", alt: "Portrait d’Océane, carré blond miel, smoky eye, boucles d’oreilles dorées, haut noir", legende: "Océane" }
+    ],
+    infos: [["Âge", "27 ans (19 ans en 2018)"], ["Nom", luciani], ["Prénom d’usage", "Océane"], ["Origine", "Famille de Lyon, mère anglaise"], ["Langues", "Français et anglais"], ["Métier (2018)", "Stagiaire dans un club transformiste de Paris, guide et interprète de Sophie et Théo"], ["Cheveux", "Noirs, bouclés (carré blond miel pour Océane)"], ["Silhouette", "Jeune homme mince"]],
+    bio: [
+      { titre: "Le cousin.", texte: "Cousin d’Adrien, né en 1999, avec une mère anglaise qui l’a fait grandir entre deux langues. Il adore la fête et ne laisse jamais son cousin s’ennuyer." },
+      { titre: "Paris, 2018.", texte: "À 19 ans, il fait un stage dans un club transformiste parisien et sert de guide et d’interprète à la maquilleuse britannique Sophie Mitchell et à son compagnon, le photographe américain Théo." },
+      { titre: "La proposition.", texte: "Sophie lui offre un makeover et un shooting. Il accepte, à une condition : qu’Adrien l’accompagne. Il devient Océane, carré blond miel, et traduit tout, même quand il pose." }
+    ],
+    histoires: [ID],
+    carrousel: [], autres: []
+  });
+  S.personnages.push({
+    id: "sophie-mitchell", nom: "Sophie Mitchell", age: "46 ans",
+    accroche: "La maquilleuse britannique qui transforme les cousins.",
+    vignette: "personnages/sophie-mitchell.jpg",
+    photos: [{ src: "personnages/sophie-mitchell.jpg", alt: "Portrait de Sophie Mitchell, cheveux roux relevés, haut bordeaux, ceinture de maquilleuse", legende: "Sophie Mitchell" }],
+    infos: [["Âge", "46 ans (38 ans en 2018)"], ["Origine", "Royaume-Uni"], ["Métier", "Maquilleuse"], ["Cheveux", "Roux, relevés en chignon désordonné"], ["Signe distinctif", "Sa ceinture de maquilleuse, pinceaux et rouges à lèvres"], ["Compagnon (2018)", "Théo, photographe"]],
+    bio: [
+      { titre: "Un métier, une passion.", texte: "Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme." },
+      { titre: "Paris, 2018.", texte: "Elle arrive à Paris avec son compagnon Théo, de douze ans son cadet. Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane." }
+    ],
+    histoires: [ID],
+    carrousel: [], autres: []
+  });
+  S.personnagesEn.clement = {
+    accroche: "Adrien’s bilingual cousin, and his alter ego Océane.", age: "27 years old",
+    photos: [{ alt: "Portrait of Clément, curly black hair, dark suit and bow tie", legende: "Clément" }, { alt: "Portrait of Océane, honey-blond bob, smoky eye, gold earrings, black top", legende: "Océane" }],
+    infos: [["Age", "27 (19 in 2018)"], ["Surname", luciani], ["Name used", "Océane"], ["Origin", "Family from Lyon, English mother"], ["Languages", "French and English"], ["Job (2018)", "Intern at a drag club in Paris, guide and interpreter for Sophie and Théo"], ["Hair", "Black, curly (honey-blond bob for Océane)"], ["Build", "Slim young man"]],
+    bio: [
+      { titre: "The cousin.", texte: "Adrien’s cousin, born in 1999, raised between two languages by an English mother. He loves a party and never lets his cousin get bored." },
+      { titre: "Paris, 2018.", texte: "At 19, he interns at a drag club in Paris and acts as guide and interpreter for British makeup artist Sophie Mitchell and her partner, American photographer Théo." },
+      { titre: "The proposal.", texte: "Sophie offers him a makeover and a photo shoot. He accepts on one condition: that Adrien comes along. He becomes Océane, with a honey-blond bob, and translates everything, even while posing." }
+    ],
+    autres: []
+  };
+  S.personnagesEn["sophie-mitchell"] = {
+    accroche: "The British makeup artist who transforms the cousins.", age: "46 years old",
+    photos: [{ alt: "Portrait of Sophie Mitchell, red hair pinned up, burgundy top, makeup belt", legende: "Sophie Mitchell" }],
+    infos: [["Age", "46 (38 in 2018)"], ["Origin", "United Kingdom"], ["Job", "Makeup artist"], ["Hair", "Red, in a messy updo"], ["Trademark", "Her makeup belt, with brushes and lipsticks"], ["Partner (2018)", "Théo, photographer"]],
+    bio: [
+      { titre: "A trade, a passion.", texte: "A British makeup artist, at ease among drag queens and cross-dressers, she welcomes every transformation with the same enthusiasm." },
+      { titre: "Paris, 2018.", texte: "She comes to Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, acts as her guide and interpreter; she offers him a makeover and a photo shoot, and turns Adrien and Clément into Andréa and Océane." }
+    ],
+    autres: []
+  };
+  // Liens entre les fiches (bloc « Autour de … »)
+  const autour = (chez, qui, role, roleEn, texte, texteEn, lien, lienEn) => {
+    const p = S.personnages.find(x => x.id === chez), en = S.personnagesEn[chez], q = S.personnages.find(x => x.id === qui);
+    p.autres = p.autres || []; en.autres = en.autres || [];
+    while (en.autres.length < p.autres.length) en.autres.push({});
+    p.autres.push({ nom: q.nom, age: q.age, role, photo: q.vignette, alt: q.photos[0].alt, texte, liens: lien, fiche: qui });
+    en.autres.push({ role: roleEn, texte: texteEn, liens: lienEn });
+  };
+  autour("andrea", "clement", "Son cousin", "His cousin", "Bilingue, fêtard, c’est lui qui lance le « J’ai une proposition » du mariage de 2018.", "Bilingual and fond of a party, he is the one who says “I have a proposal” at the 2018 wedding.", "Cousin d’Adrien. Devient Océane.", "Adrien’s cousin. Becomes Océane.");
+  autour("andrea", "sophie-mitchell", "La maquilleuse de 2018", "The 2018 makeup artist", "Elle maquille Adrien pour la première fois et fait naître Andréa.", "She makes Adrien up for the first time and brings Andréa to life.", "Compagne de Théo.", "Théo’s partner.");
+  autour("clement", "andrea", "Son cousin", "His cousin", "Adrien accepte de l’accompagner au shooting. Il devient Andréa.", "Adrien agrees to go with him to the shoot. He becomes Andréa.", "Cousin de Clément.", "Clément’s cousin.");
+  autour("clement", "sophie-mitchell", "La maquilleuse", "The makeup artist", "Elle lui propose un makeover et un shooting.", "She offers him a makeover and a photo shoot.", "Compagne de Théo.", "Théo’s partner.");
+  autour("clement", "theo", "Le photographe", "The photographer", "Américain, il ne parle pas français : Clément lui sert d’interprète.", "American, he doesn’t speak French: Clément interprets for him.", "Compagnon de Sophie, frère de Dylan.", "Sophie’s partner, Dylan’s brother.");
+  autour("sophie-mitchell", "clement", "Son guide et interprète", "Her guide and interpreter", "Stagiaire dans un club transformiste, il traduit tout et devient Océane.", "An intern at a drag club, he translates everything and becomes Océane.", "Cousin d’Adrien.", "Adrien’s cousin.");
+  autour("sophie-mitchell", "andrea", "Son modèle", "Her model", "Elle fait d’Adrien Andréa, aux cheveux châtain ondulés.", "She turns Adrien into Andréa, with wavy chestnut hair.", "Cousin de Clément.", "Clément’s cousin.");
+  autour("sophie-mitchell", "theo", "Son compagnon", "Her partner", "Photographe américain, il dirige le shooting.", "An American photographer, he directs the shoot.", "Douze ans de moins qu’elle.", "Twelve years younger than her.");
+  autour("theo", "sophie-mitchell", "Sa compagne (2018)", "His partner (2018)", "Maquilleuse britannique, elle l’accompagne à Paris en 2018.", "A British makeup artist, she comes with him to Paris in 2018.", "Douze ans de plus que Théo.", "Twelve years older than Théo.");
+  autour("theo", "clement", "Son interprète (2018)", "His interpreter (2018)", "Il traduit pour Théo pendant le shooting, sous les traits d’Océane.", "He interprets for Théo during the shoot, as Océane.", "Cousin d’Adrien.", "Adrien’s cousin.");
+  S.grille.push("clement");
+})();
 
 // ----- data/10_cartons.js -----
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».

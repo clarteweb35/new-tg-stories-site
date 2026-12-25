@@ -19,7 +19,7 @@ a.k.a. Lana
 
 **Origins.** Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother.
 
-**Arriving in Paris.** He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville.
+**Arriving in Paris.** He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris since 2018. He lives in a small studio in Belleville.
 
 **What he does.** Video editor and title-sequence designer at the Paris company founded by Bruno. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris.
 
@@ -29,7 +29,7 @@ a.k.a. Lana
 
 ## Around Dylan Jones
 
-- **Théo** (His brother) : Floor manager at a restaurant in the 11th arrondissement, in Paris for three years. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him. — Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé.
+- **Théo** (His brother) : Floor manager at a restaurant in the 11th arrondissement, in Paris since 2018, at first as a photographer. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him. — Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé.
 - **Lucas** (Théo’s friend) : From Marseille and a musician, he is a freelance interior architect: his days go between building sites, quotes and client meetings, his evenings among friends. He meets Dylan one night at a club, introduced by Théo. — Théo’s friend. Meets Dylan (Lana) at the club.
 - **Chloé** (Théo’s date) : Secretary to the boss at the company where Dylan works, juggling diaries, meetings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie. — Met at the club with Théo. A friend of Dylan’s end of the night.
 - **Bruno** (Company founder) : He founded the company where Dylan works. His daughter Chloé is the boss’s secretary there. — Dylan’s employer, Chloé’s father.

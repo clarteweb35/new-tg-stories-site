@@ -2,11 +2,12 @@
 
 > Dylan’s brother and first supporter.
 
-- Age : 29 years old
-- Age : 29
+- Age : 34 years old
+- Age : 34
 - Origin : Portland, Oregon
-- Lives in : Paris, for three years
-- Job : Floor manager at a restaurant in the 11th arrondissement
+- Lives in : Paris, since 2018
+- Job : Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris
+- Partner (2018) : Sophie Mitchell, makeup artist
 
 ## Biography
 
@@ -16,11 +17,15 @@
 
 **Pattaya.** He went to Pattaya with Gabriel. While his friend and Camille were falling in love, he noticed Ploy backstage at the cabaret and found that loving someone is not the same as supporting his brother.
 
+**Photographer, 2018.** He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during a photo shoot. He then settles in Paris and changes careers.
+
 ## Around Théo
 
 - **Camille** (Met in Pattaya) : His brother Dylan’s colleague. — Met Gabriel on that holiday.
 - **Gabriel** (Also in Pattaya) : There on the same holiday. — Met Camille there.
 - **Ploy Wattana** (The Pattaya encounter) : Costume maker and dancer at the cabaret where Gabriel performs. — He wavers between promising to return and saying goodbye.
+- **Sophie Mitchell** (His partner (2018)) : A British makeup artist, she comes with him to Paris in 2018. — Twelve years older than Théo.
+- **Clément** (His interpreter (2018)) : He interprets for Théo during the shoot, as Océane. — Adrien’s cousin.
 
 Page : https://www.nyxswap.fr/en/personnage/theo/
 

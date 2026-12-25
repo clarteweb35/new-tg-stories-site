@@ -19,7 +19,7 @@ alias Lana
 
 **Origines.** Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques.
 
-**Arrivée à Paris.** Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville.
+**Arrivée à Paris.** Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis 2018, il habite un petit studio à Belleville.
 
 **Ce qu’il fait.** Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien.
 
@@ -29,7 +29,7 @@ alias Lana
 
 ## Autour de Dylan Jones
 
-- **Théo** (Son frère) : Responsable de salle dans un restaurant du 11e, installé à Paris depuis trois ans. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir. — Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé.
+- **Théo** (Son frère) : Responsable de salle dans un restaurant du 11e, installé à Paris depuis 2018, d’abord comme photographe. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir. — Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé.
 - **Lucas** (L’ami de Théo) : Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo. — Ami de Théo. Rencontre Dylan (Lana) au club.
 - **Chloé** (La rencontre de Théo) : Secrétaire du patron dans l’entreprise où travaille Dylan : elle jongle entre agendas, rendez-vous et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe. — Croisée au club avec Théo. Amie de la fin de soirée de Dylan.
 - **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron. — Employeur de Dylan, père de Chloé.

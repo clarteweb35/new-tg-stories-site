@@ -146,7 +146,7 @@ window.SITE.personnagesEn = {
     },
     theo: {
       "accroche": "Dylan’s brother and first supporter.",
-      "age": "29 years old",
+      "age": "34 years old",
       "photos": [
         {
           "alt": "Portrait of Théo, wavy brown hair, grey-blue shirt",
@@ -156,7 +156,7 @@ window.SITE.personnagesEn = {
       "infos": [
         [
           "Age",
-          "29"
+          "34"
         ],
         [
           "Origin",
@@ -164,7 +164,7 @@ window.SITE.personnagesEn = {
         ],
         [
           "Lives in",
-          "Paris, for three years"
+          "Paris, since 2018"
         ],
         [
           "Job",
@@ -764,13 +764,13 @@ window.SITE.personnagesEn = {
       ],
       bio: [
         { titre: "Origins.", texte: "Portland, Oregon. Dylan grew up among independent bookshops and the rain of the Pacific coast, with a sound-technician father and an art-teacher mother." },
-        { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris for three years. He lives in a small studio in Belleville." },
+        { titre: "Arriving in Paris.", texte: "He settled here three weeks ago on a working-holiday visa extended by an employment contract, with the support of his brother Théo, who has lived in Paris since 2018. He lives in a small studio in Belleville." },
         { titre: "What he does.", texte: "Video editor and title-sequence designer at the Paris company founded by Bruno. He left the United States because he wanted to change his life. On his days off, he does photo retouching, experimental sound design and location scouting in eastern Paris." },
         { titre: "Two sides.", texte: "By day he lives in a faded grey T-shirt, messy hair, cold coffee on the desk and the dark circles of the end of an edit. In the evening or at the weekend he gladly switches to a far more polished look: bold makeup, platinum blond wig, hoops and dark red lips, for alternative drag and clubbing nights, performances or shoots with friends in Pigalle and République. Now and then he also sells himself." },
         { titre: "Routine and HQ.", texte: "Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down." }
       ],
       autres: [
-        { role: "His brother", texte: "Floor manager at a restaurant in the 11th arrondissement, in Paris for three years. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him.", liens: "Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé." },
+        { role: "His brother", texte: "Floor manager at a restaurant in the 11th arrondissement, in Paris since 2018, at first as a photographer. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him.", liens: "Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé." },
         { role: "Théo’s friend", texte: "From Marseille and a musician, he is a freelance interior architect: his days go between building sites, quotes and client meetings, his evenings among friends. He meets Dylan one night at a club, introduced by Théo.", liens: "Théo’s friend. Meets Dylan (Lana) at the club." },
         { role: "Théo’s date", texte: "Secretary to the boss at the company where Dylan works, juggling diaries, meetings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie.", liens: "Met at the club with Théo. A friend of Dylan’s end of the night." }
       ]

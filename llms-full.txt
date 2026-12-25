@@ -431,11 +431,15 @@ alias Adrien
 
 **Vie à deux.** Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance.
 
+**2018 : le shooting.** Au mariage de sa sœur Manon, son cousin Clément lui glisse : « J’ai une proposition. » Une maquilleuse anglaise, un photographe américain, un studio de télé : Adrien dit oui, et découvre Andréa, en longs cheveux châtain ondulés et smoky eye, huit ans avant de s’y reconnaître seul chez lui.
+
 ## Autour de Andréa
 
 - **Julie** (Sa compagne) : Chargée de projet marketing dans l’entreprise fondée par Bruno, à Paris, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler. — Compagne d’Adrien. Rentre avec son collègue Malik.
 - **Malik** (Collègue de Julie) : Directeur artistique dans la même entreprise que Julie. Originaire de Marseille, musicien, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance. — Collègue de Julie, qui l’invite à la maison. Il rencontre Andréa le jour même.
 - **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaillent Andréa et Julie. — Employeur d’Andréa et de Julie.
+- **Clément** (Son cousin) : Bilingue, fêtard, c’est lui qui lance le « J’ai une proposition » du mariage de 2018. — Cousin d’Adrien. Devient Océane.
+- **Sophie Mitchell** (La maquilleuse de 2018) : Elle maquille Adrien pour la première fois et fait naître Andréa. — Compagne de Théo.
 
 Page : https://www.nyxswap.fr/personnage/andrea/
 
@@ -555,6 +559,44 @@ Page : https://www.nyxswap.fr/personnage/christiane/
 
 
 ---
+Source : https://www.nyxswap.fr/personnage/clement/
+
+# Clément
+
+> Le cousin bilingue d’Adrien, et son alter ego Océane.
+
+alias Océane
+
+- Âge : 27 ans
+- Âge : 27 ans (19 ans en 2018)
+- Nom : Luciani
+- Prénom d’usage : Océane
+- Origine : Famille de Lyon, mère anglaise
+- Langues : Français et anglais
+- Métier (2018) : Stagiaire dans un club transformiste de Paris, guide et interprète de Sophie et Théo
+- Cheveux : Noirs, bouclés (carré blond miel pour Océane)
+- Silhouette : Jeune homme mince
+
+## Biographie
+
+**Le cousin.** Cousin d’Adrien, né en 1999, avec une mère anglaise qui l’a fait grandir entre deux langues. Il adore la fête et ne laisse jamais son cousin s’ennuyer.
+
+**Paris, 2018.** À 19 ans, il fait un stage dans un club transformiste parisien et sert de guide et d’interprète à la maquilleuse britannique Sophie Mitchell et à son compagnon, le photographe américain Théo.
+
+**La proposition.** Sophie lui offre un makeover et un shooting. Il accepte, à une condition : qu’Adrien l’accompagne. Il devient Océane, carré blond miel, et traduit tout, même quand il pose.
+
+## Autour de Clément
+
+- **Andréa** (Son cousin) : Adrien accepte de l’accompagner au shooting. Il devient Andréa. — Cousin de Clément.
+- **Sophie Mitchell** (La maquilleuse) : Elle lui propose un makeover et un shooting. — Compagne de Théo.
+- **Théo** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
+
+Page : https://www.nyxswap.fr/personnage/clement/
+
+Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+
+
+---
 Source : https://www.nyxswap.fr/personnage/dylan/
 
 # Dylan Jones
@@ -578,7 +620,7 @@ alias Lana
 
 **Origines.** Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques.
 
-**Arrivée à Paris.** Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville.
+**Arrivée à Paris.** Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis 2018, il habite un petit studio à Belleville.
 
 **Ce qu’il fait.** Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien.
 
@@ -588,7 +630,7 @@ alias Lana
 
 ## Autour de Dylan Jones
 
-- **Théo** (Son frère) : Responsable de salle dans un restaurant du 11e, installé à Paris depuis trois ans. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir. — Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé.
+- **Théo** (Son frère) : Responsable de salle dans un restaurant du 11e, installé à Paris depuis 2018, d’abord comme photographe. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir. — Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé.
 - **Lucas** (L’ami de Théo) : Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo. — Ami de Théo. Rencontre Dylan (Lana) au club.
 - **Chloé** (La rencontre de Théo) : Secrétaire du patron dans l’entreprise où travaille Dylan : elle jongle entre agendas, rendez-vous et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe. — Croisée au club avec Théo. Amie de la fin de soirée de Dylan.
 - **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron. — Employeur de Dylan, père de Chloé.
@@ -1048,17 +1090,50 @@ Page : https://www.nyxswap.fr/personnage/sofiane/
 
 
 ---
+Source : https://www.nyxswap.fr/personnage/sophie-mitchell/
+
+# Sophie Mitchell
+
+> La maquilleuse britannique qui transforme les cousins.
+
+- Âge : 46 ans
+- Âge : 46 ans (38 ans en 2018)
+- Origine : Royaume-Uni
+- Métier : Maquilleuse
+- Cheveux : Roux, relevés en chignon désordonné
+- Signe distinctif : Sa ceinture de maquilleuse, pinceaux et rouges à lèvres
+- Compagnon (2018) : Théo, photographe
+
+## Biographie
+
+**Un métier, une passion.** Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme.
+
+**Paris, 2018.** Elle arrive à Paris avec son compagnon Théo, de douze ans son cadet. Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane.
+
+## Autour de Sophie Mitchell
+
+- **Clément** (Son guide et interprète) : Stagiaire dans un club transformiste, il traduit tout et devient Océane. — Cousin d’Adrien.
+- **Andréa** (Son modèle) : Elle fait d’Adrien Andréa, aux cheveux châtain ondulés. — Cousin de Clément.
+- **Théo** (Son compagnon) : Photographe américain, il dirige le shooting. — Douze ans de moins qu’elle.
+
+Page : https://www.nyxswap.fr/personnage/sophie-mitchell/
+
+Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+
+
+---
 Source : https://www.nyxswap.fr/personnage/theo/
 
 # Théo
 
 > Le frère de Dylan, son premier soutien.
 
-- Âge : 29 ans
-- Âge : 29 ans
+- Âge : 34 ans
+- Âge : 34 ans
 - Origine : Portland, Oregon
-- Vit à : Paris, depuis trois ans
-- Métier : Responsable de salle dans un restaurant du 11e
+- Vit à : Paris, depuis 2018
+- Métier : Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris
+- Compagne (2018) : Sophie Mitchell, maquilleuse
 
 ## Biographie
 
@@ -1068,11 +1143,15 @@ Source : https://www.nyxswap.fr/personnage/theo/
 
 **Pattaya.** Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Ploy dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère.
 
+**Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant un shooting. Il s’installe ensuite à Paris et change de métier.
+
 ## Autour de Théo
 
 - **Camille** (Rencontrée à Pattaya) : Collègue de son frère Dylan. — A rencontré Gabriel pendant ces vacances.
 - **Gabriel** (À Pattaya aussi) : Présent lors des mêmes vacances. — A rencontré Camille là-bas.
 - **Ploy Wattana** (La rencontre de Pattaya) : Costumière et danseuse au cabaret où Gabriel se produit. — Il hésite entre la promesse de revenir et l’adieu.
+- **Sophie Mitchell** (Sa compagne (2018)) : Maquilleuse britannique, elle l’accompagne à Paris en 2018. — Douze ans de plus que Théo.
+- **Clément** (Son interprète (2018)) : Il traduit pour Théo pendant le shooting, sous les traits d’Océane. — Cousin d’Adrien.
 
 Page : https://www.nyxswap.fr/personnage/theo/
 

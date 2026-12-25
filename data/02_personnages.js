@@ -118,7 +118,7 @@ window.SITE.personnages = [
       ],
       bio: [
         { titre: "Origines.", texte: "Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques." },
-        { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis trois ans, il habite un petit studio à Belleville." },
+        { titre: "Arrivée à Paris.", texte: "Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis 2018, il habite un petit studio à Belleville." },
         { titre: "Ce qu’il fait.", texte: "Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien." },
         { titre: "Double facette.", texte: "En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre." },
         { titre: "Routine et QG.", texte: "Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme." }
@@ -148,8 +148,8 @@ window.SITE.personnages = [
       ] },
       documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
       autres: [
-        { nom: "Théo", age: "29 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
-          texte: "Responsable de salle dans un restaurant du 11e, installé à Paris depuis trois ans. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir.",
+        { nom: "Théo", age: "34 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
+          texte: "Responsable de salle dans un restaurant du 11e, installé à Paris depuis 2018, d’abord comme photographe. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir.",
           liens: "Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé." },
         { nom: "Lucas", age: "32 ans", role: "L’ami de Théo", photo: "personnages/lucas.jpg", alt: "Portrait de Lucas, barbe courte soignée, blazer anthracite sur chemise blanche",
           texte: "Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo.",
@@ -676,7 +676,7 @@ window.SITE.personnages = [
     {
       "id": "theo",
       "nom": "Théo",
-      "age": "29 ans",
+      "age": "34 ans",
       "accroche": "Le frère de Dylan, son premier soutien.",
       "vignette": "personnages/theo.jpg",
       "photos": [
@@ -689,7 +689,7 @@ window.SITE.personnages = [
       "infos": [
         [
           "Âge",
-          "29 ans"
+          "34 ans"
         ],
         [
           "Origine",
@@ -697,7 +697,7 @@ window.SITE.personnages = [
         ],
         [
           "Vit à",
-          "Paris, depuis trois ans"
+          "Paris, depuis 2018"
         ],
         [
           "Métier",

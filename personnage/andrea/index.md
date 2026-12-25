@@ -32,11 +32,15 @@ alias Adrien
 
 **Vie à deux.** Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance.
 
+**2018 : le shooting.** Au mariage de sa sœur Manon, son cousin Clément lui glisse : « J’ai une proposition. » Une maquilleuse anglaise, un photographe américain, un studio de télé : Adrien dit oui, et découvre Andréa, en longs cheveux châtain ondulés et smoky eye, huit ans avant de s’y reconnaître seul chez lui.
+
 ## Autour de Andréa
 
 - **Julie** (Sa compagne) : Chargée de projet marketing dans l’entreprise fondée par Bruno, à Paris, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler. — Compagne d’Adrien. Rentre avec son collègue Malik.
 - **Malik** (Collègue de Julie) : Directeur artistique dans la même entreprise que Julie. Originaire de Marseille, musicien, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance. — Collègue de Julie, qui l’invite à la maison. Il rencontre Andréa le jour même.
 - **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaillent Andréa et Julie. — Employeur d’Andréa et de Julie.
+- **Clément** (Son cousin) : Bilingue, fêtard, c’est lui qui lance le « J’ai une proposition » du mariage de 2018. — Cousin d’Adrien. Devient Océane.
+- **Sophie Mitchell** (La maquilleuse de 2018) : Elle maquille Adrien pour la première fois et fait naître Andréa. — Compagne de Théo.
 
 Page : https://www.nyxswap.fr/personnage/andrea/
 
