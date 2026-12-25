@@ -2,7 +2,7 @@
 
 > Septembre 2018, un mariage dans les vignes. Entre deux plats, Clément glisse à son cousin Adrien : « J’ai une proposition. » Un makeover et un shooting avec une maquilleuse anglaise et un photographe américain, dans un vrai studio de télé. Le journal d’Adrien, en 16 scènes. Personnages fictifs et adultes.
 
-18 planches. https://www.nyxswap.fr/histoires/clement-j-ai-une-proposition/
+19 planches. https://www.nyxswap.fr/histoires/clement-j-ai-une-proposition/
 
 ## Légendes des planches
 
@@ -24,5 +24,6 @@
 16. Sophie revient avec la deuxième tenue. Les bottes à plateforme me regardent. Je les regarde. Sophie présente les tenues et les chaussures de la deuxième série.
 17. Le résultat. Je n’ai jamais autant ri devant un objectif. Portrait d’Océane et d’Andréa en tenues techno, noir et bordeaux.
 18. Dos à dos, façon films d’espions. Mission accomplie : personne ne dirait qu’on est cousins. Océane et Andréa dos à dos, façon films d’espions.
+19. Dernière page : plus sur nyxswap.fr, liens Fanvue et MYM.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
