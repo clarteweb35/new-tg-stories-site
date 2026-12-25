@@ -34,6 +34,7 @@ for (const f of html) {
 // 3. images du contenu et filigrane
 global.window = {}; require("./js/data.js");
 const S = window.SITE, fil = new Set(JSON.parse(fs.readFileSync(path.join(R, "filigrane.json"), "utf8")));
+const logo = new Set(fs.existsSync(path.join(R, "logo.json")) ? JSON.parse(fs.readFileSync(path.join(R, "logo.json"), "utf8")) : []);
 const images = new Set();
 S.romans.forEach(r => { images.add(r.couverture); (r.planches || []).forEach(p => { images.add(p.image); if (p.photo) images.add(p.photo); }); });
 (S.personnages || []).forEach(p => { if (p.vignette) images.add(p.vignette); });
@@ -42,6 +43,7 @@ for (const i of images) {
   if (!i || /^https?:/.test(i)) continue;
   if (!fs.existsSync(path.join(R, i))) err(`image absente : ${i}`);
   else if (!fil.has(i)) av(`image sans filigrane enregistré (filigrane.json) : ${i}`);
+  else if (/^(romans|bd)\//.test(i) && !logo.has(i)) av(`image sans logo nyxswap.fr (logo.json, lancer node ajouter-logo.js) : ${i}`);
 }
 for (const f of fil) if (!fs.existsSync(path.join(R, f))) av(`filigrane.json cite un fichier absent : ${f}`);
 

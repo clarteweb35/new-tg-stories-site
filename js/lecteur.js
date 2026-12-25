@@ -81,6 +81,7 @@ window.Lecteur = (() => {
   }
   matchMedia("(orientation: portrait)").addEventListener("change", () => { if (cur) { orientation(); recaler(); } });
   function majCompteur() {
+    if (typeof zoomRaz === "function") zoomRaz();
     num.textContent = cur ? (idx >= cur.planches.length ? tr("La suite") : tr("{0} sur {1}", idx + 1, cur.planches.length)) : "";
     if (cur) { orientation(); precharger(); if (cur.id) history.replaceState(null, "", "#" + cur.id + "/" + (idx + 1)); }
   }
@@ -155,6 +156,111 @@ window.Lecteur = (() => {
   $("#partage-planche").onclick = () => copier(lienPlanche(), tr("Lien de la planche {0} copié.", idx + 1));
   $("#partage-natif").onclick = () =>
     navigator.share({ title: cur.titre, text: texte(), url: lienHistoire() }).catch(() => {});
+
+  // ----- Zoom et enregistrement de la photo affichée -----
+  // Pincer à deux doigts, double-tape (ou double-clic), boutons ＋ −, Ctrl + molette, touches + − 0. Glisser pour se déplacer quand on a zoomé.
+  const ZMAX = 5;
+  let z = 1, tx = 0, ty = 0, pincement = null, glisse = null, dernierTape = 0;
+  const outils = document.createElement("div");
+  outils.className = "outils-image"; outils.setAttribute("role", "group"); outils.setAttribute("aria-label", tr("Zoom et enregistrement"));
+  outils.innerHTML = `<button type="button" id="z-plus" aria-label="${esc(tr("Agrandir la photo"))}">＋</button><button type="button" id="z-moins" aria-label="${esc(tr("Réduire la photo"))}">−</button><button type="button" id="z-save" aria-label="${esc(tr("Enregistrer la photo"))}">⬇</button>`;
+  reader.append(outils);
+  const figureCourante = () => (cur ? track.children[idx] : null);
+  const imageCourante = () => { const f = figureCourante(); return f && f.querySelector("img"); };
+  function appliquerZoom() {
+    const img = imageCourante(), fig = figureCourante();
+    if (!img || !fig) return;
+    const mx = Math.max(0, (img.offsetWidth * z - fig.clientWidth) / 2), my = Math.max(0, (img.offsetHeight * z - fig.clientHeight) / 2);
+    tx = Math.min(mx, Math.max(-mx, tx)); ty = Math.min(my, Math.max(-my, ty));
+    img.style.transform = z > 1 ? `translate(${tx}px,${ty}px) scale(${z})` : "";
+    reader.classList.toggle("zoome", z > 1);
+    $("#z-moins").disabled = z <= 1; $("#z-plus").disabled = z >= ZMAX;
+  }
+  function zoomerA(nz, cx, cy) {                       // cx, cy : point fixe, mesuré depuis le centre de la planche
+    nz = Math.min(ZMAX, Math.max(1, nz));
+    if (nz === 1) { tx = 0; ty = 0; } else { tx = cx - (cx - tx) * nz / z; ty = cy - (cy - ty) * nz / z; }
+    z = nz; appliquerZoom();
+  }
+  function zoomRaz() {
+    if (z === 1 && !tx && !ty) return;
+    const img = imageCourante(); if (img) img.style.transform = "";
+    z = 1; tx = 0; ty = 0; pincement = glisse = null; reader.classList.remove("zoome");
+    $("#z-moins").disabled = true; $("#z-plus").disabled = false;
+  }
+  const depuisCentre = (x, y) => { const r = figureCourante().getBoundingClientRect(); return [x - (r.left + r.width / 2), y - (r.top + r.height / 2)]; };
+  $("#z-plus").onclick = () => { lecture(false); zoomerA(z * 1.6, 0, 0); };
+  $("#z-moins").onclick = () => { lecture(false); zoomerA(z / 1.6, 0, 0); };
+  $("#z-moins").disabled = true;
+  async function enregistrer() {
+    const img = imageCourante(); if (!img) return;
+    const nom = "nyxswap-" + (cur.id || "photo") + "-" + String(idx + 1).padStart(2, "0") + ".jpg";
+    try {
+      const blob = await (await fetch(img.src)).blob(), fichier = new File([blob], nom, { type: blob.type || "image/jpeg" });
+      if (matchMedia("(pointer: coarse)").matches && navigator.canShare && navigator.canShare({ files: [fichier] })) { await navigator.share({ files: [fichier] }); return; }   // téléphone : feuille « Enregistrer l’image »
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nom; document.body.append(a); a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    } catch (e) { if (e && e.name === "AbortError") return; const a = document.createElement("a"); a.href = img.src; a.download = nom; a.target = "_blank"; a.rel = "noopener"; document.body.append(a); a.click(); a.remove(); }
+  }
+  $("#z-save").onclick = () => { lecture(false); enregistrer(); };
+
+  // Doigts : pincement (2 doigts), déplacement (1 doigt, zoomé), double-tape
+  const dist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+  track.addEventListener("touchstart", e => {
+    if (!cur) return;
+    if (e.touches.length === 2) {
+      e.preventDefault(); lecture(false); glisse = null;
+      const [cx, cy] = depuisCentre((e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2);
+      pincement = { d: dist(e.touches), z0: z, cx, cy };
+      track.style.overflowX = "hidden";
+    } else if (e.touches.length === 1) {
+      const t = e.touches[0], maintenant = Date.now();
+      if (maintenant - dernierTape < 300 && e.target.closest("img") && !e.target.closest("a,button")) {
+        e.preventDefault(); const [cx, cy] = depuisCentre(t.clientX, t.clientY);
+        zoomerA(z > 1 ? 1 : 2.5, cx, cy); dernierTape = 0; return;
+      }
+      dernierTape = maintenant;
+      if (z > 1) { e.preventDefault(); glisse = { x: t.clientX, y: t.clientY, tx, ty }; }
+    }
+  }, { passive: false });
+  track.addEventListener("touchmove", e => {
+    if (pincement && e.touches.length === 2) {
+      e.preventDefault(); zoomerA(pincement.z0 * dist(e.touches) / pincement.d, pincement.cx, pincement.cy);
+    } else if (glisse && e.touches.length === 1 && z > 1) {
+      e.preventDefault(); const t = e.touches[0]; tx = glisse.tx + t.clientX - glisse.x; ty = glisse.ty + t.clientY - glisse.y; appliquerZoom();
+    } else if (z === 1 && e.touches.length === 1) dernierTape = 0;   // un balayage n'est pas un double-tape
+  }, { passive: false });
+  const finDoigts = e => {
+    if (e.touches.length < 2) pincement = null;
+    if (e.touches.length === 0) { glisse = null; track.style.overflowX = z > 1 ? "hidden" : ""; if (z <= 1) zoomerA(1, 0, 0); }
+    else if (e.touches.length === 1 && z > 1) { const t = e.touches[0]; glisse = { x: t.clientX, y: t.clientY, tx, ty }; }
+  };
+  track.addEventListener("touchend", finDoigts); track.addEventListener("touchcancel", finDoigts);
+  // Souris : double-clic, glisser-déposer quand zoomé, Ctrl + molette (ou pincement du pavé tactile)
+  track.addEventListener("dblclick", e => {
+    if (!e.target.closest("img")) return;
+    const [cx, cy] = depuisCentre(e.clientX, e.clientY); zoomerA(z > 1 ? 1 : 2.5, cx, cy);
+  });
+  track.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse" || z <= 1 || e.button !== 0 || !e.target.closest("img")) return;
+    glisse = { x: e.clientX, y: e.clientY, tx, ty, souris: true }; track.setPointerCapture(e.pointerId); e.preventDefault();
+  });
+  track.addEventListener("pointermove", e => {
+    if (!glisse || !glisse.souris) return;
+    tx = glisse.tx + e.clientX - glisse.x; ty = glisse.ty + e.clientY - glisse.y; appliquerZoom();
+  });
+  const finSouris = () => { if (glisse && glisse.souris) glisse = null; };
+  track.addEventListener("pointerup", finSouris); track.addEventListener("pointercancel", finSouris);
+  track.addEventListener("wheel", e => {
+    if (!cur) return;
+    if (e.ctrlKey) { e.preventDefault(); const [cx, cy] = depuisCentre(e.clientX, e.clientY); zoomerA(z * Math.exp(-e.deltaY * 0.01), cx, cy); }
+    else if (z > 1) { e.preventDefault(); tx -= e.deltaX; ty -= e.deltaY; appliquerZoom(); }
+  }, { passive: false, capture: true });
+  addEventListener("keydown", e => {
+    if (!cur || !panneau.hidden) return;
+    if (e.key === "+" || e.key === "=") zoomerA(z * 1.4, 0, 0);
+    else if (e.key === "-" || e.key === "_") zoomerA(z / 1.4, 0, 0);
+    else if (e.key === "0") zoomerA(1, 0, 0);
+  });
 
   $("#fermer").onclick = fermer;
   $("#auto").onclick = () => lecture(!timer);

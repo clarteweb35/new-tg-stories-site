@@ -11,6 +11,7 @@
     "Image générée par IA. ": "AI-generated image. ", "Photo {0} sur {1}": "Photo {0} of {1}", "La suite": "Next", "{0} sur {1}": "{0} of {1}",
     "⏸ Pause": "⏸ Pause", "▶ Lecture auto": "▶ Autoplay", "Image générée par IA": "AI-generated image",
     "Tournez le téléphone pour lire en grand": "Rotate your phone to read full size",
+    "Zoom et enregistrement": "Zoom and save", "Agrandir la photo": "Zoom in", "Réduire la photo": "Zoom out", "Enregistrer la photo": "Save the photo",
     "Lien de l’histoire copié.": "Story link copied.", "Lien de la planche {0} copié.": "Page {0} link copied."
   };
   window.tr = (fr, ...v) => (en && D[fr] || fr).replace(/\{(\d)\}/g, (m, k) => v[k]);

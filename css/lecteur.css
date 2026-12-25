@@ -84,3 +84,14 @@
   #reader .nav-btn,#reader.immersif .nav-btn{width:2.3rem;height:2.3rem;font-size:1.4rem;opacity:.45}
   #reader.immersif #prev,#prev{left:.2rem}#reader.immersif #next,#next{right:.2rem}
 }
+
+/* Zoom et enregistrement de la photo */
+#reader figure{overflow:hidden}
+#reader figure img{transform-origin:center center;will-change:transform;-webkit-touch-callout:default}
+#reader.zoome .track{overflow-x:hidden}
+#reader.zoome figure img{cursor:grab;touch-action:none}
+.outils-image{position:absolute;z-index:8;right:calc(env(safe-area-inset-right,0px) + .6rem);top:4.4rem;display:flex;flex-direction:column;gap:.45rem}
+#reader.immersif .outils-image{top:calc(env(safe-area-inset-top,0px) + 3.6rem)}
+#reader .outils-image button{width:2.6rem;height:2.6rem;padding:0;display:grid;place-items:center;font-size:1.3rem;line-height:1;background:#0b0c10cc;backdrop-filter:blur(4px)}
+#reader .outils-image button:disabled{opacity:.35;cursor:default}
+@media (orientation:landscape) and (max-height:520px){#reader .outils-image button{width:2.2rem;height:2.2rem;font-size:1.1rem}#reader.immersif .outils-image{top:calc(env(safe-area-inset-top,0px) + 3rem)}}
