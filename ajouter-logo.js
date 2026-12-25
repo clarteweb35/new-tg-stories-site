@@ -3,6 +3,7 @@
 // Utilisation : node ajouter-logo.js   (traite les images pas encore listées dans logo.json ; ne jamais en traiter une deux fois)
 // Ordre du pipeline : ajouter-filigrane.js → creer-pages.js → fusionner-planches.js → ajouter-logo.js → marquer-ia.js → creer-pages.js
 // (la fusion se fait AVANT le logo : une planche paysage reçoit son propre logo, ses photos source aussi).
+// logo.json liste aussi les cartes noires (déclarées « traitées, sans logo »).
 // Nécessite ffmpeg (sur le PATH) et la police Arial gras de Windows. Ne modifie que les copies du site.
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const liste = path.join(__dirname, "logo.json");
@@ -19,9 +20,17 @@ for (const dossier of ["romans", "bd"]) (function parcourir(d) {
     if (x.isDirectory()) parcourir(p); else if (/\.jpe?g$/i.test(x.name)) toutes.push(path.relative(__dirname, p).replace(/\\/g, "/"));
   }
 })(path.join(__dirname, dossier));
-let n = 0;
+// Les cartes noires de texte (heure, date, légende, mention IA en pied) ne portent PAS le logo : il chevaucherait leur pied de page.
+// Détection : bords haut, gauche et droit entièrement noirs (une photo n'en a presque jamais).
+function estCarte(src) {
+  const px = cp.execFileSync("ffmpeg", ["-loglevel", "error", "-i", src, "-vf", "scale=32:32:flags=area,format=gray", "-f", "rawvideo", "-"], { maxBuffer: 1 << 20 });
+  for (let i = 0; i < 32; i++) for (const [x, y] of [[i, 0], [0, i], [31, i]]) if (px[y * 32 + x] > 8) return false;
+  return true;
+}
+let n = 0, cartes = 0;
 for (const f of toutes) {
   if (faits.has(f)) continue;
+  if (estCarte(path.join(__dirname, f))) { faits.add(f); cartes++; continue; }
   const src = path.join(__dirname, f), out = src + ".tmp.jpg";
   const w = parseInt(cp.execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width", "-of", "csv=p=0", src]).toString(), 10);
   const t = Math.max(16, Math.round(w * 0.03));                 // même module que la mention IA
@@ -36,4 +45,4 @@ for (const f of toutes) {
 }
 fs.unlinkSync(tmpTxt);
 fs.writeFileSync(liste, JSON.stringify([...faits].sort(), null, 2) + "\n");
-console.log(n + " image(s) marquée(s) du logo nyxswap.fr. Relancer : node marquer-ia.js");
+console.log(n + " image(s) marquée(s) du logo nyxswap.fr, " + cartes + " carte(s) noire(s) laissée(s) sans logo. Relancer : node marquer-ia.js");

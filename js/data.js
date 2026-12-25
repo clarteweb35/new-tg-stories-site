@@ -2322,6 +2322,7 @@ window.SITE.arbre = {
     {"id":"malik","nom":"Malik","x":640,"y":720,"photo":"personnages/malik.jpg","cadre":[18,18,64],"fiche":"malik"}
   ],
   liens: [
+    {"a":"nicolas","b":"patrick","cfr":"chargé de TP à l’IUT","cen":"lab instructor at the IUT","fr":"Patrick est le chargé de TP de marketing de Nicolas à l’IUT de Bordeaux.","en":"Patrick is Nicolas’s marketing lab instructor at the IUT in Bordeaux.","pli":180},
     {"a":"emma","b":"nicolas","cfr":"Erasmus à Bordeaux","cen":"Erasmus in Bordeaux","fr":"Emma, étudiante Erasmus, rencontre Nicolas et devient le guide de Nikki.","en":"Emma, an Erasmus student, meets Nicolas and becomes Nikki’s guide."},
     {"a":"nicolas","b":"sofiane","cfr":"camarades de promotion","cen":"classmates","fr":"Nicolas et Sofiane sont dans la même promotion à l’IUT de Bordeaux.","en":"Nicolas and Sofiane are in the same class at the IUT in Bordeaux."},
     {"a":"clement","b":"andrea","cfr":"cousins","cen":"cousins","fr":"Clément (Océane) est le cousin d’Adrien (Andréa).","en":"Clément (Océane) is Adrien’s (Andréa’s) cousin."},
