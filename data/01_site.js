@@ -25,7 +25,7 @@ window.SITE = {
     // Vidéos hébergées sur le site (lecture directe) avec un lien vers YouTube : fichier = vidéo dans videos/, poster = image d'aperçu, youtube = lien « Voir sur YouTube ».
     { titre: "Lana, une nuit au Californique", fichier: "videos/lana-une-nuit-au-californique.mp4", poster: "romans/lana-et-lucas-californique/couverture.jpg", youtube: "https://www.youtube.com/watch?v=eVN2c6P1G8E", vertical: true, description: "Le roman-photo en vidéo, heure par heure, de 19 h à 13 h 47, avec une bande-son de club (format vertical), réalisé par IA. Personnages fictifs et adultes." },
     { titre: "Dylan ne travaille pas aujourd’hui : la version complète", fichier: "videos/dylan-ne-travaille-pas-version-complete.mp4", poster: "romans/dylan-ne-travaille-pas/couverture.jpg", youtube: "https://www.youtube.com/watch?v=5HFBBmYPg8Y", vertical: true, description: "La version complète du roman-photo en vidéo (format vertical), réalisée par IA. Personnages fictifs et adultes." },
-    { titre: "J’ai une proposition : la bande-annonce", fichier: "videos/j-ai-une-proposition-bande-annonce.mp4", poster: "romans/clement-j-ai-une-proposition/couverture.jpg", vertical: true, bandeAnnonce: true, description: "La bande-annonce du roman-photo (format vertical, 45 s), réalisée par IA. Personnages fictifs et adultes." },
+    { titre: "J’ai une proposition : la bande-annonce", fichier: "videos/j-ai-une-proposition-bande-annonce.mp4", poster: "romans/clement-j-ai-une-proposition/couverture.jpg", youtube: "https://www.youtube.com/shorts/v3u3HxVWdHE", vertical: true, bandeAnnonce: true, description: "La bande-annonce du roman-photo (format vertical, 45 s), réalisée par IA. Personnages fictifs et adultes." },
   ],
 
 };
