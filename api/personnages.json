@@ -968,6 +968,50 @@
       }
     },
     {
+      "id": "emma",
+      "image": "https://www.nyxswap.fr/personnages/emma-visage.jpg",
+      "fr": {
+        "nom": "Emma",
+        "age": "Étudiante Erasmus (1999)",
+        "accroche": "L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.",
+        "infos": {
+          "Origine": "Royaume-Uni",
+          "Situation (1999)": "Étudiante Erasmus à Bordeaux, aux moyens modestes",
+          "Passé": "Ancienne lauréate d’un concours de beauté transformiste dans son pays",
+          "Caractère": "Séduisante, extravertie, expérimentée",
+          "Style": "Pop britannique : haut Union Jack, grandes créoles, lunettes de soleil dans les cheveux",
+          "Entourage": "Petra, son amie ; Jenny, sa sœur"
+        },
+        "biographie": [
+          "Une Britannique à Bordeaux. Étudiante Erasmus, Emma vit en femme depuis longtemps. Dans son pays, elle a remporté un concours de beauté transformiste. Loin de chez elle et avec peu de moyens, elle profite de son séjour pour se retrouver.",
+          "Nikki. Elle tombe sur les photos de Nikki sur Internet et engage la conversation. Elle croit d’abord parler à une autre femme trans.",
+          "Nicolas. Quand elle rencontre Nicolas, venu en garçon, elle est surprise, puis sous le charme. Elle devient le guide de Nikki : coiffure, maquillage, sorties à Bordeaux avec ses amies Petra et Jenny."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/emma/",
+        "markdown": "https://www.nyxswap.fr/personnage/emma/index.md"
+      },
+      "en": {
+        "nom": "Emma",
+        "age": "Erasmus student (1999)",
+        "accroche": "The British Erasmus student who meets Nicolas, then Nikki.",
+        "infos": {
+          "Origin": "United Kingdom",
+          "Situation (1999)": "Erasmus student in Bordeaux, on a modest budget",
+          "Past": "Former winner of a transformist beauty contest in her home country",
+          "Personality": "Seductive, outgoing, experienced",
+          "Style": "British pop: Union Jack top, big hoops, sunglasses in her hair",
+          "Circle": "Petra, her friend; Jenny, her sister"
+        },
+        "biographie": [
+          "A Briton in Bordeaux. An Erasmus student, Emma has lived as a woman for a long time. Back home, she won a transformist beauty contest. Far from home and on little money, she uses her stay to find herself.",
+          "Nikki. She comes across Nikki’s photos online and starts a conversation. At first she thinks she is talking to another trans woman.",
+          "Nicolas. When she meets Nicolas, who turns up as a boy, she is surprised, then charmed. She becomes Nikki’s guide: hair, makeup, nights out in Bordeaux with her friends Petra and Jenny."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/emma/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/emma/index.md"
+      }
+    },
+    {
       "id": "clement",
       "image": "https://www.nyxswap.fr/personnages/clement.jpg",
       "fr": {
