@@ -16,6 +16,7 @@ module.exports = (racine = __dirname) => {
       ajoute("script-src", [GTM_SCRIPT]); ajoute("connect-src", GTM_CO.split(" ")); ajoute("img-src", GTM_CO.split(" "));
       return a + Object.entries(d).map(([k, v]) => [k, ...v].join(" ")).join("; ") + z;
     });
+    if (!t.includes("data-cookies") && t.includes("</footer>")) { const en = /<html lang="en"/.test(t); t = t.replace("</footer>", ` · <a href="#" data-cookies>${en ? "Cookie settings" : "Gérer les cookies"}</a></footer>`); }
     if (!t.includes("js/rgpd.js") && t.includes("</body>")) t = t.replace("</body>", `<script src="${prefixe}js/rgpd.js"></script>\n</body>`);
     if (t !== o) { fs.writeFileSync(p, t); n++; }
   });
