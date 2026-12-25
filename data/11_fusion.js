@@ -6,7 +6,7 @@ window.SITE.romans.forEach(r => { const en = (window.SITE.en.romans[r.id] || {})
 window.SITE.avantFusion = Object.fromEntries(window.SITE.romans.map(r => [r.id, r.planches.slice()]));
 window.SITE.romans.forEach(r => {
   const cartons = window.SITE.cartons[r.id];
-  if (!cartons || !cartons.length) return;
+  if (!cartons || !cartons.length || (window.SITE.sansFusion || []).includes(r.id)) return;
   const n = r.planches.length, sortie = [], restants = [];
   for (let i = 1; i <= n; i++) {
     const p = r.planches[i - 1];
