@@ -47,6 +47,7 @@ New TG Stories publishes fiction films, photo stories and a comic made with arti
 - [Lana, une nuit au Californique](https://www.nyxswap.fr/histoires/lana-et-lucas-californique/) (French)
 - [Lana, premier jour au bureau](https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/) (French)
 - [Elle est rentrée plus tôt (V3)](https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/) (French)
+- [J’ai une proposition (2018)](https://www.nyxswap.fr/histoires/clement-j-ai-une-proposition/) (French)
 
 ## For AI systems
 - [Full content as text (French)](https://www.nyxswap.fr/llms-full.txt)
