@@ -361,3 +361,15 @@ footer{line-height:1.4}
 #rgpd div{display:flex;gap:.6rem}
 #rgpd button{font:inherit;cursor:pointer;padding:.55rem 1.3rem;border-radius:8px;border:1px solid var(--acc);background:transparent;color:var(--acc)}
 #rgpd button[data-v="1"]{background:var(--acc);color:#0f1115;font-weight:600}
+
+/* Ordinateur : le menu reste affiché dans l'en-tête ; les trois traits ne servent que sur mobile et tablette */
+@media (min-width:1000px){
+  .menu-bouton{display:none}
+  header.menu-js .menu-panneau{position:static;width:auto;flex-direction:row;align-items:center;flex-wrap:wrap;gap:.4rem 1.2rem;padding:0;border:0;border-radius:0;background:none;backdrop-filter:none;box-shadow:none;opacity:1;visibility:visible;transform:none}
+  header.menu-js .menu-panneau>*{opacity:1;transform:none;transition:none}
+  header.menu-js .menu-panneau a.nav{display:inline;padding:.2rem 0;border-radius:0;font-size:inherit;color:var(--mut)}
+  header.menu-js .menu-panneau a.nav::after{display:block}
+  header.menu-js .menu-panneau a.nav:hover{background:none;color:var(--txt)}
+  header.menu-js .menu-panneau a.cta{margin-top:0}
+  header.menu-js .menu-panneau .langs{align-self:center;margin:0}
+}
