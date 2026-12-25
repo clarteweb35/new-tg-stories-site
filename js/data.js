@@ -526,7 +526,7 @@ window.SITE.personnages = [
         },
         {
           "titre": "Les retrouvailles.",
-          "texte": "En 2016, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés."
+          "texte": "En 2019, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés."
         }
       ],
       "histoires": [],
@@ -1447,7 +1447,7 @@ window.SITE.personnagesEn = {
         },
         {
           "titre": "Reunion.",
-          "texte": "In 2016, buying a Paris building for his headquarters brought him back to Laurence. They are now married."
+          "texte": "In 2019, buying a Paris building for his headquarters brought him back to Laurence. They are now married."
         }
       ],
       "autres": []
@@ -2354,7 +2354,7 @@ window.SITE.arbre = {
 [
   ["andrea",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaillent Andréa et Julie.","He founded the company where Andréa and Julie work.","Employeur d’Andréa et de Julie.","Andréa’s and Julie’s employer."]],
   ["dylan",["Fondateur de l’entreprise","Company founder","Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron.","He founded the company where Dylan works. His daughter Chloé is the boss’s secretary there.","Employeur de Dylan, père de Chloé.","Dylan’s employer, Chloé’s father."]],
-  ["laurence",["Son mari","Her husband","Son amour de jeunesse, retrouvé en 2016.","Her youthful love, found again in 2016.","Marié à Laurence.","Married to Laurence."]],
+  ["laurence",["Son mari","Her husband","Son amour de jeunesse, retrouvé en 2019.","Her youthful love, found again in 2019.","Marié à Laurence.","Married to Laurence."]],
   ["noe",["Son père","Noé’s father","Fondateur d’une entreprise à Paris, marié à Laurence.","Founder of a company in Paris, married to Laurence.","Père de Noé et de Chloé.","Father of Noé and Chloé."]],
   ["marcel",["Son arrière-petit-fils","His great-grandson","Héritier de la fortune bâtie par Marcel II, le fils de Marcel I.","Heir to the fortune built by Marcel II, Marcel I’s son.","Petit-fils de Marcel II.","Marcel II’s grandson."]]
 ].forEach(([id, [roleFr, roleEn, texteFr, texteEn, lienFr, lienEn]]) => {

@@ -20,7 +20,7 @@ alias Lady Extravaganza
 
 ## Autour de Laurence
 
-- **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2016. — Marié à Laurence.
+- **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2019. — Marié à Laurence.
 
 Page : https://www.nyxswap.fr/personnage/laurence/
 

@@ -17,7 +17,7 @@
 
 **The company.** He founded his own company, based in Paris. Andréa, Julie and Dylan work there.
 
-**Reunion.** In 2016, buying a Paris building for his headquarters brought him back to Laurence. They are now married.
+**Reunion.** In 2019, buying a Paris building for his headquarters brought him back to Laurence. They are now married.
 
 **His son.** Noé has broken off contact with him. It is Laurence who will bring them together again.
 

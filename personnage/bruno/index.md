@@ -17,7 +17,7 @@
 
 **L’entreprise.** Il fonde sa propre entreprise, installée à Paris. Andréa, Julie et Dylan y travaillent.
 
-**Les retrouvailles.** En 2016, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés.
+**Les retrouvailles.** En 2019, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés.
 
 **Son fils.** Noé est en rupture avec lui. C’est Laurence qui permettra leur nouvelle rencontre.
 

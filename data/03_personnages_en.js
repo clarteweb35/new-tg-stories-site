@@ -434,7 +434,7 @@ window.SITE.personnagesEn = {
         },
         {
           "titre": "Reunion.",
-          "texte": "In 2016, buying a Paris building for his headquarters brought him back to Laurence. They are now married."
+          "texte": "In 2019, buying a Paris building for his headquarters brought him back to Laurence. They are now married."
         }
       ],
       "autres": []

@@ -491,7 +491,7 @@ window.SITE.personnages = [
         },
         {
           "titre": "Les retrouvailles.",
-          "texte": "En 2016, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés."
+          "texte": "En 2019, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés."
         }
       ],
       "histoires": [],

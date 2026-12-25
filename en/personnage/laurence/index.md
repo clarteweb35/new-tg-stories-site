@@ -20,7 +20,7 @@ a.k.a. Lady Extravaganza
 
 ## Around Laurence
 
-- **Bruno** (Her husband) : Her youthful love, found again in 2016. — Married to Laurence.
+- **Bruno** (Her husband) : Her youthful love, found again in 2019. — Married to Laurence.
 
 Page : https://www.nyxswap.fr/en/personnage/laurence/
 
