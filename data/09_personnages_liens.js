@@ -236,8 +236,11 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   S.personnages.push({
     id: "sophie-mitchell", nom: "Sophie Mitchell", age: "46 ans",
     accroche: "La maquilleuse britannique qui transforme les cousins.",
-    vignette: "personnages/sophie-mitchell.jpg",
-    photos: [{ src: "personnages/sophie-mitchell.jpg", alt: "Portrait de Sophie Mitchell, cheveux roux relevés, haut bordeaux, ceinture de maquilleuse", legende: "Sophie Mitchell" }],
+    vignette: "personnages/sophie-visage.jpg",
+    photos: [
+      { src: "personnages/sophie-debout.jpg", alt: "Sophie Mitchell debout sur fond gris, cheveux roux relevés, haut léopard, minijupe en cuir, résille et bottes à plateforme", legende: "Sophie Mitchell, en pied" },
+      { src: "personnages/sophie-visage.jpg", alt: "Portrait de face de Sophie Mitchell, cheveux roux relevés, grand sourire, ras-de-cou noir", legende: "Sophie Mitchell" }
+    ],
     infos: [["Âge", "46 ans (38 ans en 2018)"], ["Origine", "Royaume-Uni"], ["Métier", "Maquilleuse"], ["Cheveux", "Roux, relevés en chignon désordonné"], ["Signe distinctif", "Sa ceinture de maquilleuse, pinceaux et rouges à lèvres"], ["Compagnon (2018)", "Théo, photographe"]],
     bio: [
       { titre: "Un métier, une passion.", texte: "Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme." },
@@ -259,7 +262,10 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   };
   S.personnagesEn["sophie-mitchell"] = {
     accroche: "The British makeup artist who transforms the cousins.", age: "46 years old",
-    photos: [{ alt: "Portrait of Sophie Mitchell, red hair pinned up, burgundy top, makeup belt", legende: "Sophie Mitchell" }],
+    photos: [
+      { alt: "Sophie Mitchell standing against a grey background, red hair pinned up, leopard-print top, leather miniskirt, fishnets and platform boots", legende: "Sophie Mitchell, full length" },
+      { alt: "Front-facing portrait of Sophie Mitchell, red hair pinned up, big smile, black choker", legende: "Sophie Mitchell" }
+    ],
     infos: [["Age", "46 (38 in 2018)"], ["Origin", "United Kingdom"], ["Job", "Makeup artist"], ["Hair", "Red, in a messy updo"], ["Trademark", "Her makeup belt, with brushes and lipsticks"], ["Partner (2018)", "Théo, photographer"]],
     bio: [
       { titre: "A trade, a passion.", texte: "A British makeup artist, at ease among drag queens and cross-dressers, she welcomes every transformation with the same enthusiasm." },
