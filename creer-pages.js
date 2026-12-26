@@ -6,6 +6,7 @@
 //   - une vraie page par histoire : histoires/<id>/index.html (texte, légendes, liens, données structurées)
 //   - robots.txt, sitemap.xml et llms.txt
 const fs = require("fs"), path = require("path");
+const partageHtml = require("./partage-html.js");
 // Le contenu s'écrit dans data/*.js (un fichier par domaine, ordre alphabétique) ; js/data.js en est la concaténation, générée ici (le navigateur charge un seul fichier).
 const dossierData = path.join(__dirname, "data");
 if (fs.existsSync(dossierData)) {
@@ -176,15 +177,18 @@ ${entete("../../")}
 <nav class="fil" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../../romans.html">Romans-photos</a> › ${e(r.titre)}</nav>
 <h1>${e(r.titre)}</h1>
 <p>${e(r.description)}</p>
+${partageHtml(base + "histoires/" + r.id + "/", r.titre, false)}
 <p class="notice-ia">🤖 Images générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Personnages fictifs et adultes.</p>
 <p><img class="couv" width="480" alt="Couverture de « ${e(r.titre)} » (image générée par IA)" src="../../${e(r.couverture)}"></p>
 ${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
 <p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a>${S.mym ? ` <a class="cta big" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</p>
 <h2>À propos de cette histoire</h2>
 <p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
+${partageHtml(base + "histoires/" + r.id + "/", r.titre, false)}
 ${autres ? `<h2>Autres histoires</h2>\n<ul>${autres}</ul>` : ""}
 </main>
 ${pied("../../")}
+<script src="../../js/partage.js"></script>
 </body></html>
 `;
   const dossier = path.join(__dirname, "histoires", r.id);
@@ -391,7 +395,7 @@ ${p.alias ? `<p class="alias">${e(T.alias(p.alias))}</p>` : ""}
 <p class="acc">${e(p.accroche)}</p>
 <div class="perso-haut">
 ${p.photos.length ? `<div class="perso-photos">
-${p.photos.map(f => `<figure><img loading="lazy" width="360" height="480" alt="${e(f.alt)}" src="${preF}${e(f.src)}"><span class="ia-tag">${T.tag}</span><figcaption>${e(f.legende)}</figcaption></figure>`).join("\n")}
+${p.photos.map(f => `<figure${p.trans ? ' class="trans"' : ""}>${p.trans ? `<span class="drapeau-trans" role="img" aria-label="${l === "fr" ? "Drapeau trans" : "Trans pride flag"}"></span>` : ""}<img loading="lazy" width="360" height="480" alt="${e(f.alt)}" src="${preF}${e(f.src)}"><span class="ia-tag">${T.tag}</span><figcaption>${e(f.legende)}</figcaption></figure>`).join("\n")}
 </div>` : ""}
 <div class="perso-bio">
 ${(vus => p.bio.map(t => typeof t === "string" ? `<p>${mailler(t, p.id, vus)}</p>` : `<p><strong>${e(t.titre)}</strong> ${mailler(t.texte, p.id, vus)}</p>`).join("\n"))(new Set())}

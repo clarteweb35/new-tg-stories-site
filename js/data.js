@@ -2487,7 +2487,7 @@ window.SITE.grille = ["andrea", "patrick", "dylan", "laurence", "noe", "sofiane"
 
 // Ploy (Ploynaphat) Wattana, rencontrée par Théo au cabaret de Pattaya
 window.SITE.personnages.push({
-  id: "ploy", nom: "Ploy Wattana", age: "27 ans", accroche: "Costumière le jour, danseuse les soirs de spectacle.", vignette: "personnages/ploy.jpg",
+  id: "ploy", trans: true, nom: "Ploy Wattana", age: "27 ans", accroche: "Costumière le jour, danseuse les soirs de spectacle.", vignette: "personnages/ploy.jpg",
   photos: [{ src: "personnages/ploy.jpg", alt: "Ploy, longs cheveux noirs, chapeau de paille et robe d’été blanche", legende: "Ploy" }],
   infos: [["Âge", "27 ans"], ["Nom complet", "Ploynaphat WATTANA (Ploy)"], ["Vit à", "Pattaya, Thaïlande"], ["Métier", "Costumière et danseuse dans un cabaret"]],
   bio: [
@@ -2570,7 +2570,7 @@ window.SITE.personnagesEn.nicolas = {
 
 // Emma, l'étudiante britannique de la BD de Nicolas (référence : casting général/Emma, version « rétro pop britannique »)
 window.SITE.personnages.push({
-  id: "emma", nom: "Emma", age: "Étudiante Erasmus (1999)", accroche: "L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.", vignette: "personnages/emma-visage.jpg",
+  id: "emma", trans: true, nom: "Emma", age: "Étudiante Erasmus (1999)", accroche: "L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.", vignette: "personnages/emma-visage.jpg",
   photos: [
     { src: "personnages/emma-en-pied.jpg", alt: "Emma en pied sur fond gris : cheveux blonds en chignon, lunettes de soleil sur la tête, haut Union Jack, mini-jupe en jean, ceinture cloutée et bottes noires à plateforme", legende: "Emma, en pied" },
     { src: "personnages/emma-visage.jpg", alt: "Portrait d’Emma, blonde aux yeux verts, lunettes de soleil sur la tête, grandes créoles, la main sous le menton, pendentif Union Jack", legende: "Emma" }
