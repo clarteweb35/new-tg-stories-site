@@ -154,7 +154,7 @@ ${S.films.map(f => `- [${f.titre}](${lienFilm(f)}): ${resume(f.description)}`).j
 ## Optional
 - [Personnages (liste)](${base}personnages.html) · [Blog](${base}blog.html) · [Bêtisier](${base}betisier.html) : les ratés de l’IA pendant la création · [À propos](${base}a-propos.html) : qui, quoi, comment, questions fréquentes · [Mentions légales](${base}mentions-legales.html)
 - [Flux Atom](${base}feed.xml) · [Plan du site](${base}sitemap.xml)
-- [Chaîne YouTube](${youtube}) · [Fanvue](${fanvue})${S.mym ? ` · [MYM](${S.mym})` : ""}${S.bientot && S.bientot.items.length ? `
+- [Chaîne YouTube](${youtube})${S.instagram ? ` · [Instagram](${S.instagram})` : ""} · [Fanvue](${fanvue})${S.mym ? ` · [MYM](${S.mym})` : ""}${S.bientot && S.bientot.items.length ? `
 - À venir sur Fanvue et MYM : ${S.bientot.items.map(x => x.fr).join(" ; ")}` : ""}
 `);
   ecrire("en/llms.txt", `# ${NOM}
@@ -185,7 +185,7 @@ ${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/) (French)`).join("\n
 - [Français](${base}llms.txt)
 
 ## Optional
-- [Blog](${base}en/blog.html) · [About](${base}en/a-propos.html) · [Atom feed](${base}feed.xml) · [Sitemap](${base}sitemap.xml) · [YouTube](${youtube})
+- [Blog](${base}en/blog.html) · [About](${base}en/a-propos.html) · [Atom feed](${base}feed.xml) · [Sitemap](${base}sitemap.xml) · [YouTube](${youtube})${S.instagram ? ` · [Instagram](${S.instagram})` : ""}
 `);
   const ordre = [...Object.keys(md).filter(k => !k.startsWith("en/")).sort((a, b) => (a.startsWith("personnage") ? 1 : 0) - (b.startsWith("personnage") ? 1 : 0) || a.localeCompare(b))];
   ecrire("llms-full.txt", `# ${NOM} : contenu complet\n\n> ${DESC_SITE}\nVersion à jour au ${aujourdhui}. ${NOTE.fr}\nVersion anglaise des fiches, de la BD et du blog : ajouter /en/ devant le chemin.\n\n` +

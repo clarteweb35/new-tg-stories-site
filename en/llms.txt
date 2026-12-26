@@ -58,4 +58,4 @@ New TG Stories publishes fiction films, photo stories and a comic made with arti
 - [Français](https://www.nyxswap.fr/llms.txt)
 
 ## Optional
-- [Blog](https://www.nyxswap.fr/en/blog.html) · [About](https://www.nyxswap.fr/en/a-propos.html) · [Atom feed](https://www.nyxswap.fr/feed.xml) · [Sitemap](https://www.nyxswap.fr/sitemap.xml) · [YouTube](https://www.youtube.com/@newTGstories)
+- [Blog](https://www.nyxswap.fr/en/blog.html) · [About](https://www.nyxswap.fr/en/a-propos.html) · [Atom feed](https://www.nyxswap.fr/feed.xml) · [Sitemap](https://www.nyxswap.fr/sitemap.xml) · [YouTube](https://www.youtube.com/@newTGstories) · [Instagram](https://www.instagram.com/nyxswap.ai/)

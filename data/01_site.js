@@ -15,6 +15,8 @@ window.SITE = {
   // MYM : page de la créatrice (le bouton MYM n’apparaît que si cette adresse est renseignée).
   mym: "https://mym.fans/Nyxswap",
   youtube: "https://www.youtube.com/@newTGstories",
+  // Instagram : compte @nyxswap.ai (lien ajouté au pied de toutes les pages par ajouter-rgpd.js)
+  instagram: "https://www.instagram.com/nyxswap.ai/",
 
   // Films : colle l'identifiant de la vidéo YouTube (la fin de l'adresse après v=)
   films: [

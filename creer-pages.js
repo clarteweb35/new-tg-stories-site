@@ -52,7 +52,7 @@ const uneHtml = une ? `\n<h2>À la une</h2>\n<article class="featured"><a class=
 const accueilJsonLd = `<script type="application/ld+json">${json({
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": base + "#org", name: NOM, url: base, description: DESC_SITE, sameAs: [S.youtube, fanvue, S.mym].filter(Boolean) },
+    { "@type": "Organization", "@id": base + "#org", name: NOM, url: base, description: DESC_SITE, sameAs: [S.youtube, S.instagram, fanvue, S.mym].filter(Boolean) },
     { "@type": "WebSite", "@id": base + "#site", url: base, name: NOM, description: DESC_SITE, inLanguage: "fr-FR", publisher: { "@id": base + "#org" } },
     {
       "@type": "CollectionPage", "@id": base + "#page", url: base, name: NOM + " — films et romans-photos de fiction réalisés par IA",

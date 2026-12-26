@@ -2,6 +2,7 @@
 // Appelé en fin de creer-pages.js ; utilisable seul : node ajouter-rgpd.js
 const fs = require("fs"), path = require("path");
 module.exports = (racine = __dirname) => {
+  global.window = global.window || {}; require(path.join(racine, "js", "data.js")); const S = window.SITE;
   const GTM_SCRIPT = "https://www.googletagmanager.com", GTM_CO = "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com";
   let n = 0;
   const parcourir = d => fs.readdirSync(d, { withFileTypes: true }).forEach(x => {
@@ -16,6 +17,7 @@ module.exports = (racine = __dirname) => {
       ajoute("script-src", [GTM_SCRIPT]); ajoute("connect-src", GTM_CO.split(" ")); ajoute("img-src", GTM_CO.split(" "));
       return a + Object.entries(d).map(([k, v]) => [k, ...v].join(" ")).join("; ") + z;
     });
+    if (S.instagram && !t.includes(S.instagram) && t.includes("</footer>")) t = t.replace(/(<\/footer>)/, ` · <a href="${S.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a>$1`);
     if (!t.includes("data-cookies") && t.includes("</footer>")) { const en = /<html lang="en"/.test(t); t = t.replace("</footer>", ` · <a href="#" data-cookies>${en ? "Cookie settings" : "Gérer les cookies"}</a></footer>`); }
     if (!t.includes("js/rgpd.js") && t.includes("</body>")) t = t.replace("</body>", `<script src="${prefixe}js/rgpd.js"></script>\n</body>`);
     if (t !== o) { fs.writeFileSync(p, t); n++; }
