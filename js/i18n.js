@@ -8,7 +8,7 @@
     "Les romans-photos arrivent bientôt.": "Photo stories are coming soon.", "Couverture de « {0} »": "Cover of “{0}”", "{0} planches": "{0} pages",
     "Généré par IA": "AI-generated", "📖 Lire l’histoire": "📖 Read the story", "Lire l’histoire": "Read the story", "Roman-photo · {0} planches": "Photo story · {0} pages",
     "Au hasard": "At random", "Lire l’histoire à partir de cette photo": "Read the story from this photo", "🎲 Une autre photo": "🎲 Another photo",
-    "Image générée par IA. ": "AI-generated image. ", "Photo {0} sur {1}": "Photo {0} of {1}", "La suite": "Next", "{0} sur {1}": "{0} of {1}",
+    "Image générée par IA. ": "AI-generated image. ", "Photo {0} sur {1}": "Photo {0} of {1}", "La suite": "Next", "Titre": "Title", "Partager l’histoire": "Share the story", "Copier le lien": "Copy link", "Partager…": "Share…", "Lire l’histoire ›": "Read the story ›", "{0} sur {1}": "{0} of {1}",
     "⏸ Pause": "⏸ Pause", "▶ Lecture auto": "▶ Autoplay", "Image générée par IA": "AI-generated image",
     "Tournez le téléphone pour lire en grand": "Rotate your phone to read full size",
     "Zoom et enregistrement": "Zoom and save", "Agrandir la photo": "Zoom in", "Réduire la photo": "Zoom out", "Enregistrer la photo": "Save the photo",

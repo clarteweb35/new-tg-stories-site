@@ -113,7 +113,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 function depuisAdresse() {
   const m = /^#([a-z0-9-]+)(?:\/(\d+))?$/.exec(location.hash);
   const r = m && S.romans.find(x => x.id === m[1]);
-  if (r) window.Lecteur.ouvrir(r, boutons[r.id], (+m[2] || 1) - 1);
+  if (r) window.Lecteur.ouvrir(r, boutons[r.id], m[2] ? +m[2] - 1 : undefined);
 }
 addEventListener("hashchange", depuisAdresse);
 depuisAdresse();
