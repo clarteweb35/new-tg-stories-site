@@ -2,7 +2,7 @@
 
 > Adult fiction site: photo stories, films and a comic made with AI, 26 fictional adult characters, transformation, drag, cabaret and office-life stories. Non-explicit images. Anonymous publisher.
 
-New TG Stories publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (https://www.fanvue.com/nyxswap.fr) and MYM (https://mym.fans/Nyxswap). The site is in French and English (character pages, comic, blog). Photo story texts are in French; English texts are being added.
+New TG Stories publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (https://www.fanvue.com/nyxswap.fr) and MYM (https://mym.fans/Nyxswap). The site is in French and English (character pages, comic, blog). Photo stories, characters, the comic and the blog are all available in English.
 
 ## Key facts
 - Work of fiction: no character is real; any resemblance to real people is unintended.
@@ -43,17 +43,17 @@ New TG Stories publishes fiction films, photo stories and a comic made with arti
 ## Comic and photo stories
 - [Nikki, the comic](https://www.nyxswap.fr/en/bd.html): hand-drawn comic for adults, Bordeaux 1999, panel by panel
 - [Home](https://www.nyxswap.fr/en/): films and photo stories
-- [La Fiole interdite (V2)](https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/) (French)
-- [Makeover Patrick](https://www.nyxswap.fr/histoires/makeover-patrick/) (French)
-- [Dylan ne travaille pas aujourd’hui](https://www.nyxswap.fr/histoires/dylan-ne-travaille-pas/) (French)
-- [Lana, une nuit en club](https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/) (French)
-- [Lana, une nuit au Californique](https://www.nyxswap.fr/histoires/lana-et-lucas-californique/) (French)
-- [Lana, premier jour au bureau](https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/) (French)
-- [Elle est rentrée plus tôt (V3)](https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/) (French)
-- [J’ai une proposition (2018)](https://www.nyxswap.fr/histoires/clement-j-ai-une-proposition/) (French)
+- [The Forbidden Vial (V2)](https://www.nyxswap.fr/en/histoires/la-fiole-interdite-v2/): Élias finds a vial in a secret room. One sip is enough to change his life. Photo story in 27 images.
+- [Patrick’s Makeover](https://www.nyxswap.fr/en/histoires/makeover-patrick/): From the first portrait to the burgundy dress, Patrick’s makeover in 12 images.
+- [Dylan isn’t working today](https://www.nyxswap.fr/en/histoires/dylan-ne-travaille-pas/): From the grey T-shirt of the morning to nights out in town: a transformation in 35 images, hour by hour. Fictional adult character.
+- [Lana, a night at the club](https://www.nyxswap.fr/en/histoires/lana-une-nuit-en-club/): Lana’s first time out in public: a late wake-up, a face taking shape, the queue outside a club, a first drink and a meeting. Photo story in 13 images. Fictional adult characters.
+- [Lana, a night at the Californique](https://www.nyxswap.fr/en/histoires/lana-et-lucas-californique/): From 7 pm to 1:47 pm, hour by hour: Dylan gets ready, becomes Lana, meets her brother Théo at the club, meets Lucas, dances awkwardly next to him, then the slow dance, the 4:37 am selfie, the 5:02 am kiss and the wake-up at the studio. Photo story in 45 images. Fictional adult characters.
+- [Lana, first day at the office](https://www.nyxswap.fr/en/histoires/lana-premier-jour-au-bureau/): From waking up in pyjamas to the open space: Lana’s preparation hour by hour, then her first day at a new company. Hour-by-hour photo story, from waking up to lunch with Camille, then the evening return. Fictional adult characters.
+- [She came home early (V3)](https://www.nyxswap.fr/en/histoires/elle-est-rentree-plus-tot-v3/): An empty house, a phone propped on the dresser, and someone coming home earlier than planned. Photo story in 35 pages, version 3, made with AI. Fictional adult characters.
+- [I Have a Proposal (2018)](https://www.nyxswap.fr/en/histoires/clement-j-ai-une-proposition/): September 2018, a wedding among the vines near Lyon. Between two courses, Clément whispers to his cousin Adrien: “I have a proposal.” A makeover and a photo shoot with a British makeup artist and an American photographer, in a real TV studio. One day in 18 scenes, made for reading on a phone, with a sequel on the way: The Return to Lyon. Fictional adult characters.
 
 ## For AI systems
-- [Full content as text (French)](https://www.nyxswap.fr/llms-full.txt)
+- [Full content as text (mostly French)](https://www.nyxswap.fr/llms-full.txt)
 - [JSON API](https://www.nyxswap.fr/api/index.json) (FR and EN)
 - [Français](https://www.nyxswap.fr/llms.txt)
 

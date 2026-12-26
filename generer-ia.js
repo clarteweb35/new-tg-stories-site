@@ -161,7 +161,7 @@ ${S.films.map(f => `- [${f.titre}](${lienFilm(f)}): ${resume(f.description)}`).j
 
 > Adult fiction site: photo stories, films and a comic made with AI, ${compte} fictional adult characters, transformation, drag, cabaret and office-life stories. Non-explicit images. Anonymous publisher.
 
-${NOM} publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (${fanvue})${mymEn}. The site is in French and English (character pages, comic, blog). Photo story texts are in French; English texts are being added.
+${NOM} publishes fiction films, photo stories and a comic made with artificial intelligence. All characters are fictional adults. Every story can be read in full for free; extra content is offered on Fanvue (${fanvue})${mymEn}. The site is in French and English (character pages, comic, blog). Photo stories, characters, the comic and the blog are all available in English.
 
 ## Key facts
 - Work of fiction: no character is real; any resemblance to real people is unintended.
@@ -177,10 +177,10 @@ ${persos.map(p => `- [${(persosEn[p.id] || {}).nom || p.nom}](${base}en/personna
 ## Comic and photo stories
 - [Nikki, the comic](${base}en/bd.html): hand-drawn comic for adults, Bordeaux 1999, panel by panel
 - [Home](${base}en/): films and photo stories
-${romans.map(r => `- [${r.titre}](${base}histoires/${r.id}/) (French)`).join("\n")}
+${romans.map(r => { const x = ((S.en || {}).romans || {})[r.id] || {}; return `- [${x.titre || r.titre}](${base}en/histoires/${r.id}/)${x.description ? ": " + x.description : ""}`; }).join("\n")}
 
 ## For AI systems
-- [Full content as text (French)](${base}llms-full.txt)
+- [Full content as text (mostly French)](${base}llms-full.txt)
 - [JSON API](${base}api/index.json) (FR and EN)
 - [Français](${base}llms.txt)
 
