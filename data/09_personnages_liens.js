@@ -358,3 +358,12 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   br.bio.push({ titre: "Nantes, 1974.", texte: "Originaire du même village que Laurent, il le harcèle depuis le jour de sa naissance, à la fac comme à la supérette. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit." });
   brEn.bio = (brEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark." });
 })();
+
+// Laurence dans « J'ai une proposition (2018) » : propriétaire du studio de télé
+(() => {
+  const ID = "clement-j-ai-une-proposition";
+  const la = window.SITE.personnages.find(x => x.id === "laurence"), laEn = window.SITE.personnagesEn.laurence;
+  la.histoires = (la.histoires || []).concat(ID);
+  la.bio.push({ titre: "2018 : le studio.", texte: "Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019." });
+  laEn.bio = (laEn.bio || []).concat({ titre: "2018: the studio.", texte: "Owner of the building housing the MEGArama studios and of several cabarets, she comes specially to meet Clément and Adrien on the day of their photo shoot. She will sell the building to Bruno in 2019." });
+})();

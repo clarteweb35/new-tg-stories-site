@@ -21,6 +21,7 @@
 //   liens: "etendu" = boutons Fanvue, MYM, page du roman, YouTube, Instagram ; fiches = un bouton par fiche personnage ; fin: true = pas d'écran de fin générique.
 (() => {
   const marques = [
+    { id: "clement-j-ai-une-proposition", planches: { 49: { liens: "etendu" }, 50: { fiches: ["clement", "andrea", "sophie-mitchell", "theo", "laurence"], fin: true } } },
     { id: "laurence-sous-les-plumes", planches: { 41: { fiches: ["laurence", "bruno"] }, 42: { liens: "etendu", fin: true } } }
   ];
   marques.forEach(({ id, planches }) => {

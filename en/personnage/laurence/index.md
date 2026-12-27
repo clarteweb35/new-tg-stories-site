@@ -20,6 +20,8 @@ a.k.a. Lady Extravaganza
 
 **Nantes, 1974.** A student by day, Laurent endures university and the family farm. Several nights a week he becomes Lady Extravaganza, the star of the Perroquet Rose, a drag cabaret. Bruno, the boy from the village who has bullied him all his life, will end up finding out.
 
+**2018: the studio.** Owner of the building housing the MEGArama studios and of several cabarets, she comes specially to meet Clément and Adrien on the day of their photo shoot. She will sell the building to Bruno in 2019.
+
 ## Around Laurence
 
 - **Bruno** (Her husband) : Her youthful love, found again in 2019. — Married to Laurence.
