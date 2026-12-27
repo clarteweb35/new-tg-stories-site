@@ -16,6 +16,8 @@
 
 **Sportive.** Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène.
 
+**Le trio.** Avec Camille et Chloé, elle sort quand Camille mixe en région parisienne, et elles partent souvent ensemble à Ibiza et en Serbie pour des festivals.
+
 ## Autour de Julie Roussel
 
 - **Camille** (Son ancienne colocataire) : Elles ont partagé un appartement à Portland. — Aujourd’hui collègues à Paris.

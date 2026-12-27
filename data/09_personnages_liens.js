@@ -412,3 +412,13 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   ju.bio.push({ titre: "Sportive.", texte: "Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène." });
   en.bio = (en.bio || []).concat({ titre: "Athletic.", texte: "Julie does pole dancing, and she was a cheerleader for a year in the United States. It shows in the way she carries herself: strength, flexibility and no fear of the stage." });
 })();
+
+// Le trio Camille, Julie et Chloé : sorties et festivals
+(() => {
+  const S = window.SITE;
+  const fiche = id => [S.personnages.find(x => x.id === id), S.personnagesEn[id]];
+  const ajout = (id, texte, texteEn) => { const [p, en] = fiche(id); p.bio.push({ titre: "Le trio.", texte }); en.bio = (en.bio || []).concat({ titre: "The trio.", texte: texteEn }); };
+  ajout("camille", "Julie et Chloé viennent à ses sets en région parisienne : les trois sortent ensemble. Elles partent aussi souvent à Ibiza et en Serbie pour des festivals.", "Julie and Chloé come to her sets around Paris: the three of them go out together. They also often head off to Ibiza and Serbia for festivals.");
+  ajout("julie", "Avec Camille et Chloé, elle sort quand Camille mixe en région parisienne, et elles partent souvent ensemble à Ibiza et en Serbie pour des festivals.", "With Camille and Chloé, she goes out whenever Camille is playing a set around Paris, and the three often travel together to Ibiza and Serbia for festivals.");
+  ajout("chloe", "Elle sort avec Camille et Julie quand Camille mixe en région parisienne. Les trois amies partent souvent à Ibiza et en Serbie pour des festivals.", "She goes out with Camille and Julie whenever Camille is playing a set around Paris. The three friends often go to Ibiza and Serbia for festivals.");
+})();

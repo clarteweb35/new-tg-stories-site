@@ -21,6 +21,8 @@
 
 **Lana.** Bisexuelle, elle tombe sous le charme de Lana. Ils sortent ensemble, et c’est elle qui fait de Lana une drag DJ, assortie à sa propre tenue de scène.
 
+**Le trio.** Julie et Chloé viennent à ses sets en région parisienne : les trois sortent ensemble. Elles partent aussi souvent à Ibiza et en Serbie pour des festivals.
+
 ## Autour de Camille
 
 - **Julie** (Son ancienne colocataire) : Elles ont partagé un appartement à Portland. — Aujourd’hui collègues à Paris.

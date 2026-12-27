@@ -16,6 +16,8 @@
 
 **Athletic.** Julie does pole dancing, and she was a cheerleader for a year in the United States. It shows in the way she carries herself: strength, flexibility and no fear of the stage.
 
+**The trio.** With Camille and Chloé, she goes out whenever Camille is playing a set around Paris, and the three often travel together to Ibiza and Serbia for festivals.
+
 ## Around Julie Roussel
 
 - **Camille** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.

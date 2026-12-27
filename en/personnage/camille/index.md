@@ -21,6 +21,8 @@
 
 **Lana.** Bisexual, she falls for Lana. They start dating, and she turns Lana into a drag DJ, dressed to match her own stage outfit.
 
+**The trio.** Julie and Chloé come to her sets around Paris: the three of them go out together. They also often head off to Ibiza and Serbia for festivals.
+
 ## Around Camille
 
 - **Julie** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
