@@ -15,3 +15,16 @@
     );
   });
 })();
+
+// Romans dont les cartes de fin font partie de la séquence d'origine (images déjà numérotées) :
+// on pose seulement les marques du lecteur sur les planches voulues (n° de planche, à partir de 1).
+//   liens: "etendu" = boutons Fanvue, MYM, page du roman, YouTube, Instagram ; fiches = un bouton par fiche personnage ; fin: true = pas d'écran de fin générique.
+(() => {
+  const marques = [
+    { id: "laurence-sous-les-plumes", planches: { 41: { fiches: ["laurence", "bruno"] }, 42: { liens: "etendu", fin: true } } }
+  ];
+  marques.forEach(({ id, planches }) => {
+    const r = window.SITE.romans.find(x => x.id === id); if (!r) return;
+    Object.keys(planches).forEach(n => Object.assign(r.planches[n - 1], planches[n]));
+  });
+})();

@@ -18,6 +18,8 @@ alias Lady Extravaganza
 
 **Aujourd’hui.** Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade.
 
+**Nantes, 1974.** Étudiant le jour, Laurent subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
+
 ## Autour de Laurence
 
 - **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2019. — Marié à Laurence.

@@ -21,6 +21,8 @@
 
 **His son.** Noé has broken off contact with him. It is Laurence who will bring them together again.
 
+**Nantes, 1974.** From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark.
+
 ## Around Bruno Le Goff
 
 - **Marcel Le Goff (I)** (His great-grandfather) : A soldier in 1914, then a cabaret artist in Paris under the name Madeleine. — Father of Marcel II, Bruno’s grandfather.

@@ -346,3 +346,15 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   autour("theo", "clement", "Son interprète (2018)", "His interpreter (2018)", "Il traduit pour Théo pendant le shooting, sous les traits d’Océane.", "He interprets for Théo during the shoot, as Océane.", "Cousin d’Adrien.", "Adrien’s cousin.");
   S.grille.push("clement");
 })();
+
+// ===== Roman-photo « Sous les plumes (1974) » : Laurence (Laurent, Lady Extravaganza) et Bruno =====
+(() => {
+  const S = window.SITE, ID = "laurence-sous-les-plumes";
+  const la = S.personnages.find(x => x.id === "laurence"), laEn = S.personnagesEn.laurence;
+  const br = S.personnages.find(x => x.id === "bruno"), brEn = S.personnagesEn.bruno;
+  la.histoires = (la.histoires || []).concat(ID); br.histoires = (br.histoires || []).concat(ID);
+  la.bio.push({ titre: "Nantes, 1974.", texte: "Étudiant le jour, Laurent subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir." });
+  laEn.bio = (laEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "A student by day, Laurent endures university and the family farm. Several nights a week he becomes Lady Extravaganza, the star of the Perroquet Rose, a drag cabaret. Bruno, the boy from the village who has bullied him all his life, will end up finding out." });
+  br.bio.push({ titre: "Nantes, 1974.", texte: "Originaire du même village que Laurent, il le harcèle depuis le jour de sa naissance, à la fac comme à la supérette. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit." });
+  brEn.bio = (brEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark." });
+})();
