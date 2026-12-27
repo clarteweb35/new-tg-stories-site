@@ -31,7 +31,7 @@
 (() => {
   const marques = [
     { id: "clement-j-ai-une-proposition", planches: { 49: { liens: "etendu", bas: true }, 50: { fiches: ["clement", "andrea", "sophie-mitchell", "theo", "laurence"], bas: true, fin: true } } },
-    { id: "laurence-sous-les-plumes", planches: { 41: { fiches: ["laurence", "bruno"], bas: true }, 42: { liens: "etendu", bas: true, fin: true } } }
+    { id: "laurence-sous-les-plumes", planches: { 42: { fiches: ["laurence", "bruno"], bas: true }, 43: { liens: "etendu", bas: true, fin: true } } }
   ];
   marques.forEach(({ id, planches }) => {
     const r = window.SITE.romans.find(x => x.id === id); if (!r) return;
