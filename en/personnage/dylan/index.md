@@ -27,6 +27,8 @@ a.k.a. Lana
 
 **Routine and HQ.** Sleeping in when there is no rush, walks along the quays, record shops in the 11th, late dinners at the counter and night-time editing sessions when Paris quietens down.
 
+**Camille.** Her colleague Camille, a recruitment officer, welcomes her on the first day. Behind the jeans and trainers, she is a DJ at night. She and Lana start dating, and Camille turns Lana into a drag DJ.
+
 ## Around Dylan Jones
 
 - **Théo** (His brother) : Floor manager at a restaurant in the 11th arrondissement, in Paris since 2018, at first as a photographer. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him. — Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé.

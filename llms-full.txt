@@ -611,6 +611,8 @@ Source : https://www.nyxswap.fr/personnage/camille/
 - Âge : 32 ans
 - Vit à : Paris
 - Travail : Chargée de recrutement (RH), dans la même entreprise que Lana
+- Orientation : Bisexuelle
+- La nuit : DJ
 
 ## Biographie
 
@@ -619,6 +621,10 @@ Source : https://www.nyxswap.fr/personnage/camille/
 **Portland.** Elle a vécu à Portland, où Julie était sa colocataire. Quand elle apprend que Dylan vient de la même ville, elle s’intéresse tout de suite à lui.
 
 **Pattaya.** En vacances à Pattaya, elle rencontre sur la plage un homme calme, sans perruque ni maquillage : Gabriel. C’est au cabaret qu’elle découvre la reine de scène. Leur histoire d’amour commence là.
+
+**Sage le jour, DJ la nuit.** Au bureau, Camille est la chargée de recrutement discrète : jean, baskets, sourire facile. La nuit, elle est DJ et fait danser des salles entières, maquillage extravagant, paillettes et plateformes vertigineuses. Personne au travail ne s’en doute.
+
+**Lana.** Bisexuelle, elle tombe sous le charme de Lana. Ils sortent ensemble, et c’est elle qui fait de Lana une drag DJ, assortie à sa propre tenue de scène.
 
 ## Autour de Camille
 
@@ -747,6 +753,8 @@ alias Lana
 **Double facette.** En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre.
 
 **Routine et QG.** Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme.
+
+**Camille.** Sa collègue Camille, chargée de recrutement, l’accueille le premier jour. Derrière le jean et les baskets, elle est DJ la nuit. Elle et Lana sortent ensemble, et Camille fait de Lana une drag DJ.
 
 ## Autour de Dylan Jones
 

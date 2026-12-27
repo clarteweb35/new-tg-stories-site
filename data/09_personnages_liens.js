@@ -367,3 +367,19 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   la.bio.push({ titre: "2018 : le studio.", texte: "Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019." });
   laEn.bio = (laEn.bio || []).concat({ titre: "2018: the studio.", texte: "Owner of the building housing the MEGArama studios and of several cabarets, she comes specially to meet Clément and Adrien on the day of their photo shoot. She will sell the building to Bruno in 2019." });
 })();
+
+// ===== Camille et Lana : double vie de DJ, couple et drag DJ =====
+(() => {
+  const S = window.SITE;
+  const ca = S.personnages.find(x => x.id === "camille"), caEn = S.personnagesEn.camille;
+  const dy = S.personnages.find(x => x.id === "dylan"), dyEn = S.personnagesEn.dylan;
+  ca.infos.push(["Orientation", "Bisexuelle"], ["La nuit", "DJ"]);
+  caEn.infos = (caEn.infos || []).concat([["Orientation", "Bisexual"], ["At night", "DJ"]]);
+  ca.bio.push({ titre: "Sage le jour, DJ la nuit.", texte: "Au bureau, Camille est la chargée de recrutement discrète : jean, baskets, sourire facile. La nuit, elle est DJ et fait danser des salles entières, maquillage extravagant, paillettes et plateformes vertigineuses. Personne au travail ne s’en doute." });
+  ca.bio.push({ titre: "Lana.", texte: "Bisexuelle, elle tombe sous le charme de Lana. Ils sortent ensemble, et c’est elle qui fait de Lana une drag DJ, assortie à sa propre tenue de scène." });
+  caEn.bio = (caEn.bio || []).concat(
+    { titre: "Mild by day, DJ by night.", texte: "At the office Camille is the quiet recruitment officer: jeans, trainers, an easy smile. At night she is a DJ who gets whole rooms dancing, in extravagant makeup, glitter and dizzying platforms. Nobody at work suspects a thing." },
+    { titre: "Lana.", texte: "Bisexual, she falls for Lana. They start dating, and she turns Lana into a drag DJ, dressed to match her own stage outfit." });
+  dy.bio.push({ titre: "Camille.", texte: "Sa collègue Camille, chargée de recrutement, l’accueille le premier jour. Derrière le jean et les baskets, elle est DJ la nuit. Elle et Lana sortent ensemble, et Camille fait de Lana une drag DJ." });
+  dyEn.bio = (dyEn.bio || []).concat({ titre: "Camille.", texte: "Her colleague Camille, a recruitment officer, welcomes her on the first day. Behind the jeans and trainers, she is a DJ at night. She and Lana start dating, and Camille turns Lana into a drag DJ." });
+})();
