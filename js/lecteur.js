@@ -71,9 +71,14 @@ window.Lecteur = (() => {
     return `<figure class="fin" role="group" aria-roledescription="diapositive" aria-label="La fin est ailleurs"><div class="fin-carte"><h3>La fin est ailleurs</h3><p class="fin-en" lang="en">The ending is elsewhere</p><p>Retrouvez la suite de l’histoire ici :<br><span lang="en">Find the rest of the story here:</span></p><p class="fin-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>${blocPartage()}<div class="fin-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><button id="relire" class="fin-relire" type="button">↺ Relire depuis le début · Read again</button><p class="fin-ia">Personnages fictifs et adultes · Images générées par IA<br><span lang="en">Fictional adult characters · AI-generated images</span></p></div></figure>`;
   }
   // Dernière planche cliquable : boutons Fanvue et MYM sous l'image
-  function pageLiens() {
+  function pageLiens(p) {
     const S = window.SITE;
     const liens = [["Fanvue", S.fanvue], ["MYM", S.mym]].filter(([, u]) => u);
+    // Mode « etendu » (liens: "etendu") : en plus de Fanvue et MYM, page du roman, YouTube et Instagram
+    if (p && p.liens === "etendu") {
+      const extra = [[window.LANG_EN ? "Novel page" : "Page du roman", lienHistoire()], ["YouTube", S.youtube], ["Instagram", S.instagram]].filter(([, u]) => u);
+      return blocPartage() + `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div><div class="plan-liens plan-liens2">${extra.map(([nom, u]) => `<a class="cta" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>`;
+    }
     if (window.LANG_EN) return blocPartage() + `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${S.youtube ? `<p class="plan-yt">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>` : ""}`;
     const yt = S.youtube ? `<p class="plan-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>` : "";
     return blocPartage() + `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${yt}`;
@@ -114,7 +119,7 @@ window.Lecteur = (() => {
     idx = planche === undefined ? 0 : Math.min(Math.max(planche | 0, 0), n - 1) + 1;   // sans numéro : page de titre
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = pageTitre(roman) + roman.planches.map((p, i) =>
-      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens() : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens(p) : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
     if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(1 - idx); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
