@@ -83,6 +83,14 @@ window.Lecteur = (() => {
     const yt = S.youtube ? `<p class="plan-yt">Des vidéos sont aussi sur <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.<br><span lang="en">Videos are also on <a href="${esc(S.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>.</span></p>` : "";
     return blocPartage() + `<div class="plan-liens">${liens.map(([nom, u]) => `<a class="cta big" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${nom}</a>`).join("")}</div>${yt}`;
   }
+  // Page « Les personnages de ce roman » : une planche portant `fiches: [id, …]` affiche un bouton par fiche personnage
+  function pageFiches(p) {
+    const tous = (window.SITE && window.SITE.personnages) || [];
+    const dossier = (window.LANG_EN ? "en/" : "") + "personnage/";
+    const boutons = p.fiches.map(id => tous.find(x => x.id === id)).filter(Boolean)
+      .map(x => `<a class="cta" href="${esc(base() + dossier + x.id + "/")}">${esc(x.nom)}${x.alias ? " · " + esc(x.alias) : ""}</a>`);
+    return boutons.length ? `<div class="plan-liens plan-liens2">${boutons.join("")}</div>` : "";
+  }
   // Planches paysage (heure + photo) : on tente de verrouiller l'écran en paysage (Android, plein écran) et on invite à tourner le téléphone (iPhone)
   const conseil = document.createElement("div");
   conseil.className = "pivot"; conseil.hidden = true; conseil.setAttribute("role", "status");
@@ -119,7 +127,7 @@ window.Lecteur = (() => {
     idx = planche === undefined ? 0 : Math.min(Math.max(planche | 0, 0), n - 1) + 1;   // sans numéro : page de titre
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = pageTitre(roman) + roman.planches.map((p, i) =>
-      `<figure${(p.liens || p.paysage) ? ` class="${[p.liens && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens(p) : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+      `<figure${(p.liens || p.fiches || p.paysage) ? ` class="${[(p.liens || p.fiches) && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens(p) : ""}${p.fiches ? pageFiches(p) : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
     if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(1 - idx); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
