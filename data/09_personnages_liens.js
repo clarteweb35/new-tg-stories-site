@@ -496,3 +496,12 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20, loose bun, long gold earrings, looking over her shoulder", legende: "Kristina at a gala, 1998" },
                                       { alt: "Kristina at 20 coming down a marble staircase in a long open-back emerald silk gown", legende: "Kristina, evening gown, 1998" });
 })();
+
+// Kristina, book de studio (1998)
+(() => {
+  const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
+  c.photos.push({ src: "personnages/kristina-book.jpg", alt: "Portrait de Kristina à 20 ans pour son book, cheveux blonds lâchés, grands anneaux argentés, taches de rousseur", legende: "Kristina, book, 1998" },
+                { src: "personnages/kristina-book-pied.jpg", alt: "Kristina à 20 ans en pied pour son book, body noir et escarpins, fond gris", legende: "Kristina, book, en pied" });
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 for her modelling book, loose blonde hair, large silver hoops, freckles", legende: "Kristina, modelling book, 1998" },
+                                      { alt: "Kristina at 20 full length for her book, black bodysuit and heels, grey backdrop", legende: "Kristina, book, full length" });
+})();
