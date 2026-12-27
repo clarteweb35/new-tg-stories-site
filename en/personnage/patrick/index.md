@@ -1,4 +1,4 @@
-# Patrick
+# Patrick Serpault
 
 > Craftsman by day, burgundy at the weekend.
 
@@ -34,7 +34,7 @@
 
 **Atmosphere at home.** Practical and kind. He plays his 80s playlists in the living room while the teenagers roll their eyes behind their headphones, and he always finds a technical excuse to check the level of the hallway shelf right next to the beach painting.
 
-## Around Patrick
+## Around Patrick Serpault
 
 - **Christiane** (Patrick’s wife) : Married to Patrick for twenty years; they met when he still worked on industrial sites. She has been in on his secret for years and fully respects it. — Patrick’s wife, mother of their teenagers and of Chloé.
 

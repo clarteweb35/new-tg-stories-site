@@ -29,7 +29,7 @@ a.k.a. Océane
 
 - **Andréa** (His cousin) : Adrien agrees to go with him to the shoot. He becomes Andréa. — Clément’s cousin.
 - **Sophie Mitchell** (The makeup artist) : She offers him a makeover and a photo shoot. — Théo’s partner.
-- **Théo** (The photographer) : American, he doesn’t speak French: Clément interprets for him. — Sophie’s partner, Dylan’s brother.
+- **Théo Jones** (The photographer) : American, he doesn’t speak French: Clément interprets for him. — Sophie’s partner, Dylan’s brother.
 
 Page : https://www.nyxswap.fr/en/personnage/clement/
 

@@ -1,4 +1,4 @@
-# Laurence
+# Laurence Moreau
 
 > Femme d’affaires le jour, Lady Extravaganza sur scène.
 
@@ -18,11 +18,11 @@ alias Lady Extravaganza
 
 **Aujourd’hui.** Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade.
 
-**Nantes, 1974.** Étudiant le jour, Laurent subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
+**Nantes, 1974.** Étudiant le jour, Laurent Planchais subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
 
 **2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019.
 
-## Autour de Laurence
+## Autour de Laurence Moreau
 
 - **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2019. — Marié à Laurence.
 

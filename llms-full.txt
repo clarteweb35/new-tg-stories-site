@@ -705,7 +705,7 @@ alias Océane
 
 - **Andréa** (Son cousin) : Adrien accepte de l’accompagner au shooting. Il devient Andréa. — Cousin de Clément.
 - **Sophie Mitchell** (La maquilleuse) : Elle lui propose un makeover et un shooting. — Compagne de Théo.
-- **Théo** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
+- **Théo Jones** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
 
 Page : https://www.nyxswap.fr/personnage/clement/
 
@@ -785,7 +785,7 @@ Page : https://www.nyxswap.fr/personnage/elias/
 ---
 Source : https://www.nyxswap.fr/personnage/emma/
 
-# Emma
+# Emma Gawne
 
 > L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.
 
@@ -806,11 +806,11 @@ Source : https://www.nyxswap.fr/personnage/emma/
 
 **Nicolas.** Quand elle rencontre Nicolas, venu en garçon, elle est surprise, puis sous le charme. Elle devient le guide de Nikki : coiffure, maquillage, sorties à Bordeaux avec ses amies Petra et Jenny.
 
-## Autour de Emma
+## Autour de Emma Gawne
 
 - **Nicolas** (Nicolas, alias Nikki) : Étudiant nantais à l’IUT de Bordeaux. Elle l’aide à trouver sa féminité. — Elle est attirée par lui.
 - **Petra** (Son amie) : Britannique, trans, amie proche d’Emma. — Guide Nikki dans ses premières sorties.
-- **Jenny** (Sa sœur) : Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.
+- **Jenny Gawne** (Sa sœur) : Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.
 
 Page : https://www.nyxswap.fr/personnage/emma/
 
@@ -820,7 +820,7 @@ Page : https://www.nyxswap.fr/personnage/emma/
 ---
 Source : https://www.nyxswap.fr/personnage/gabriel/
 
-# Gabriel
+# Gabriel Guyot
 
 > Ancien maçon, drag queen professionnelle.
 
@@ -840,7 +840,7 @@ Source : https://www.nyxswap.fr/personnage/gabriel/
 
 **Pattaya.** Engagé pour un show à Pattaya, il rencontre Camille sur la plage, hors drag. Elle tombe amoureuse de l’homme avant de découvrir l’artiste.
 
-## Autour de Gabriel
+## Autour de Gabriel Guyot
 
 - **Camille** (Son histoire d’amour) : Rencontrée sur la plage à Pattaya. — Elle a aimé l’homme avant de connaître l’artiste.
 - **Théo** (À Pattaya aussi) : Présent lors des mêmes vacances. — Frère de Dylan.
@@ -902,7 +902,7 @@ Page : https://www.nyxswap.fr/personnage/julie/
 ---
 Source : https://www.nyxswap.fr/personnage/laurence/
 
-# Laurence
+# Laurence Moreau
 
 > Femme d’affaires le jour, Lady Extravaganza sur scène.
 
@@ -922,11 +922,11 @@ alias Lady Extravaganza
 
 **Aujourd’hui.** Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade.
 
-**Nantes, 1974.** Étudiant le jour, Laurent subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
+**Nantes, 1974.** Étudiant le jour, Laurent Planchais subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
 
 **2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019.
 
-## Autour de Laurence
+## Autour de Laurence Moreau
 
 - **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2019. — Marié à Laurence.
 
@@ -1061,7 +1061,7 @@ Page : https://www.nyxswap.fr/personnage/marcel/
 ---
 Source : https://www.nyxswap.fr/personnage/nicolas/
 
-# Nicolas
+# Nicolas Frangeul
 
 > Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.
 
@@ -1087,13 +1087,13 @@ Source : https://www.nyxswap.fr/personnage/nicolas/
 
 **Emma.** Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas.
 
-## Autour de Nicolas
+## Autour de Nicolas Frangeul
 
 - **Patrick** (Chargé de TP de marketing) : 27 ans en 1999, nantais comme Nicolas. Une parenthèse avant son retour à la maintenance industrielle. — Enseigne à Nicolas à l’IUT.
 - **Sofiane** (Camarade de promotion) : Du même âge que Nicolas, étudiant à l’IUT de Bordeaux. — Ami de Nicolas, sans rien savoir de Nikki.
 - **Emma** (Étudiante Erasmus) : Jeune Britannique, ancienne lauréate d’un concours de transformistes. — Attirée par Nicolas.
 - **Petra** (L’amie d’Emma) : Britannique, trans, amie proche d’Emma. — Guide Nikki dans ses premières sorties.
-- **Jenny** (La sœur d’Emma) : Sœur cisgenre d’Emma.
+- **Jenny Gawne** (La sœur d’Emma) : Sœur cisgenre d’Emma.
 
 Page : https://www.nyxswap.fr/personnage/nicolas/
 
@@ -1139,7 +1139,7 @@ Page : https://www.nyxswap.fr/personnage/noe/
 ---
 Source : https://www.nyxswap.fr/personnage/patrick/
 
-# Patrick
+# Patrick Serpault
 
 > Artisan le jour, bordeaux le week-end.
 
@@ -1175,7 +1175,7 @@ Source : https://www.nyxswap.fr/personnage/patrick/
 
 **Ambiance à la maison.** Pragmatique et bienveillante. Il écoute ses playlists des années 80 dans le salon pendant que les ados lèvent les yeux au ciel avec leurs casques sur les oreilles, et il trouve toujours une excuse technique pour vérifier le niveau de l’étagère du couloir juste à côté du tableau de la plage.
 
-## Autour de Patrick
+## Autour de Patrick Serpault
 
 - **Christiane** (La femme de Patrick) : Mariée à Patrick depuis vingt ans, rencontrée à l’époque où il travaillait sur les chantiers industriels. Dans la confidence depuis des années, elle respecte totalement son jardin secret. — Épouse de Patrick, mère de leurs adolescents et de Chloé.
 
@@ -1270,7 +1270,7 @@ Source : https://www.nyxswap.fr/personnage/sophie-mitchell/
 
 - **Clément** (Son guide et interprète) : Stagiaire dans un club transformiste, il traduit tout et devient Océane. — Cousin d’Adrien.
 - **Andréa** (Son modèle) : Elle fait d’Adrien Andréa, aux cheveux châtain ondulés. — Cousin de Clément.
-- **Théo** (Son compagnon) : Photographe américain, il dirige le shooting. — Douze ans de moins qu’elle.
+- **Théo Jones** (Son compagnon) : Photographe américain, il dirige le shooting. — Douze ans de moins qu’elle.
 
 Page : https://www.nyxswap.fr/personnage/sophie-mitchell/
 
@@ -1280,12 +1280,13 @@ Page : https://www.nyxswap.fr/personnage/sophie-mitchell/
 ---
 Source : https://www.nyxswap.fr/personnage/theo/
 
-# Théo
+# Théo Jones
 
 > Le frère de Dylan, son premier soutien.
 
 - Âge : 34 ans
 - Âge : 34 ans
+- Prénom officiel : Théodore ; « Teddy » pour les anglophones
 - Origine : Portland, Oregon
 - Vit à : Paris, depuis 2018
 - Métier : Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris
@@ -1301,7 +1302,7 @@ Source : https://www.nyxswap.fr/personnage/theo/
 
 **Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.
 
-## Autour de Théo
+## Autour de Théo Jones
 
 - **Camille** (Rencontrée à Pattaya) : Collègue de son frère Dylan. — A rencontré Gabriel pendant ces vacances.
 - **Gabriel** (À Pattaya aussi) : Présent lors des mêmes vacances. — A rencontré Camille là-bas.

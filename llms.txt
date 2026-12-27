@@ -25,19 +25,19 @@ New TG Stories publie des films, des romans-photos et une bande dessinée de fic
 
 ## Personnages
 - [Andréa](https://www.nyxswap.fr/personnage/andrea/): Adrien, seul à la maison, devient Andréa.
-- [Patrick](https://www.nyxswap.fr/personnage/patrick/): Artisan le jour, bordeaux le week-end.
+- [Patrick Serpault](https://www.nyxswap.fr/personnage/patrick/): Artisan le jour, bordeaux le week-end.
 - [Dylan Jones](https://www.nyxswap.fr/personnage/dylan/): Monteur vidéo le jour, Lana quand la nuit tombe.
-- [Laurence](https://www.nyxswap.fr/personnage/laurence/): Femme d’affaires le jour, Lady Extravaganza sur scène.
+- [Laurence Moreau](https://www.nyxswap.fr/personnage/laurence/): Femme d’affaires le jour, Lady Extravaganza sur scène.
 - [Noé Le Goff](https://www.nyxswap.fr/personnage/noe/): Informaticien réservé, Noé découvre Jade.
 - [Sofiane](https://www.nyxswap.fr/personnage/sofiane/): Barbier à Marseille, il rêve de devenir drag queen.
-- [Gabriel](https://www.nyxswap.fr/personnage/gabriel/): Ancien maçon, drag queen professionnelle.
+- [Gabriel Guyot](https://www.nyxswap.fr/personnage/gabriel/): Ancien maçon, drag queen professionnelle.
 - [Marcel Le Goff (I)](https://www.nyxswap.fr/personnage/marcel/): Soldat de 1914, puis artiste de cabaret sous le nom de Madeleine.
 - [Bruno Le Goff](https://www.nyxswap.fr/personnage/bruno/): Héritier, chef d’entreprise, et mari de Laurence.
 - [Julie](https://www.nyxswap.fr/personnage/julie/): La compagne d’Andréa.
 - [Malik](https://www.nyxswap.fr/personnage/malik/): Collègue de Julie, musicien venu de Marseille.
 - [Christiane](https://www.nyxswap.fr/personnage/christiane/): La mère de Chloé et la femme de Patrick.
 - [Chloé Le Goff](https://www.nyxswap.fr/personnage/chloe/): Secrétaire le jour, fille de Bruno.
-- [Théo](https://www.nyxswap.fr/personnage/theo/): Le frère de Dylan, son premier soutien.
+- [Théo Jones](https://www.nyxswap.fr/personnage/theo/): Le frère de Dylan, son premier soutien.
 - [Lucas](https://www.nyxswap.fr/personnage/lucas/): Architecte d’intérieur et musicien.
 - [Marcel Le Goff (II)](https://www.nyxswap.fr/personnage/marcel-2/): Parti de rien, il a fondé la fortune familiale.
 - [Marcel Le Goff (III)](https://www.nyxswap.fr/personnage/marcel-3/): Le père de Bruno.
@@ -46,8 +46,8 @@ New TG Stories publie des films, des romans-photos et une bande dessinée de fic
 - [M. Vidal](https://www.nyxswap.fr/personnage/vidal/): Le manager au ton posé.
 - [Élias](https://www.nyxswap.fr/personnage/elias/): Une gorgée, et Élias devient Élia.
 - [Ploy Wattana](https://www.nyxswap.fr/personnage/ploy/): Costumière le jour, danseuse les soirs de spectacle.
-- [Nicolas](https://www.nyxswap.fr/personnage/nicolas/): Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.
-- [Emma](https://www.nyxswap.fr/personnage/emma/): L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.
+- [Nicolas Frangeul](https://www.nyxswap.fr/personnage/nicolas/): Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.
+- [Emma Gawne](https://www.nyxswap.fr/personnage/emma/): L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.
 - [Clément](https://www.nyxswap.fr/personnage/clement/): Le cousin bilingue d’Adrien, et son alter ego Océane.
 - [Sophie Mitchell](https://www.nyxswap.fr/personnage/sophie-mitchell/): La maquilleuse britannique qui transforme les cousins.
 

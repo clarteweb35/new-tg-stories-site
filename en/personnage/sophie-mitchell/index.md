@@ -21,7 +21,7 @@
 
 - **Clément** (Her guide and interpreter) : An intern at a drag club, he translates everything and becomes Océane. — Adrien’s cousin.
 - **Andréa** (Her model) : She turns Adrien into Andréa, with wavy chestnut hair. — Clément’s cousin.
-- **Théo** (Her partner) : An American photographer, he directs the shoot. — Twelve years younger than her.
+- **Théo Jones** (Her partner) : An American photographer, he directs the shoot. — Twelve years younger than her.
 
 Page : https://www.nyxswap.fr/en/personnage/sophie-mitchell/
 

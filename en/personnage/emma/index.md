@@ -1,4 +1,4 @@
-# Emma
+# Emma Gawne
 
 > The British Erasmus student who meets Nicolas, then Nikki.
 
@@ -19,11 +19,11 @@
 
 **Nicolas.** When she meets Nicolas, who turns up as a boy, she is surprised, then charmed. She becomes Nikki’s guide: hair, makeup, nights out in Bordeaux with her friends Petra and Jenny.
 
-## Around Emma
+## Around Emma Gawne
 
 - **Nicolas** (Nicolas, a.k.a. Nikki) : A student from Nantes at the IUT in Bordeaux. She helps him find his femininity. — She is drawn to him.
 - **Petra** (Her friend) : British, trans, a close friend of Emma. — Guides Nikki on her first nights out.
-- **Jenny** (Her sister) : Emma’s cisgender sister, visiting her in Bordeaux.
+- **Jenny Gawne** (Her sister) : Emma’s cisgender sister, visiting her in Bordeaux.
 
 Page : https://www.nyxswap.fr/en/personnage/emma/
 

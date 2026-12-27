@@ -21,7 +21,7 @@
 
 - **Clément** (Son guide et interprète) : Stagiaire dans un club transformiste, il traduit tout et devient Océane. — Cousin d’Adrien.
 - **Andréa** (Son modèle) : Elle fait d’Adrien Andréa, aux cheveux châtain ondulés. — Cousin de Clément.
-- **Théo** (Son compagnon) : Photographe américain, il dirige le shooting. — Douze ans de moins qu’elle.
+- **Théo Jones** (Son compagnon) : Photographe américain, il dirige le shooting. — Douze ans de moins qu’elle.
 
 Page : https://www.nyxswap.fr/personnage/sophie-mitchell/
 

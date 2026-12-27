@@ -92,7 +92,7 @@ window.SITE.personnages = [
       ]
     },
     {
-      id: "patrick", nom: "Patrick", age: "54 ans",
+      id: "patrick", nom: "Patrick Serpault", age: "54 ans",
       accroche: "Artisan le jour, bordeaux le week-end.",
       vignette: "personnages/patrick-veste.jpg",
       photos: [
@@ -199,7 +199,7 @@ window.SITE.personnages = [
     },
     {
       "id": "laurence",
-      "nom": "Laurence",
+      "nom": "Laurence Moreau",
       "alias": "Lady Extravaganza",
       "age": "72 ans",
       "accroche": "Femme d’affaires le jour, Lady Extravaganza sur scène.",
@@ -368,7 +368,7 @@ window.SITE.personnages = [
     },
     {
       "id": "gabriel",
-      "nom": "Gabriel",
+      "nom": "Gabriel Guyot",
       "age": "32 ans",
       "accroche": "Ancien maçon, drag queen professionnelle.",
       "vignette": "personnages/gabriel.jpg",
@@ -713,7 +713,7 @@ window.SITE.personnages = [
     },
     {
       "id": "theo",
-      "nom": "Théo",
+      "nom": "Théo Jones",
       "age": "34 ans",
       "accroche": "Le frère de Dylan, son premier soutien.",
       "vignette": "personnages/theo.jpg",
@@ -2538,7 +2538,7 @@ window.SITE.personnagesEn.ploy = {
 
 // Nicolas (Nikki), héros de la BD bordelaise de 1999
 window.SITE.personnages.push({
-  id: "nicolas", nom: "Nicolas", age: "20 ans (en 1999)", accroche: "Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.", vignette: "personnages/nicolas.jpg",
+  id: "nicolas", nom: "Nicolas Frangeul", age: "20 ans (en 1999)", accroche: "Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.", vignette: "personnages/nicolas.jpg",
   photos: [
     { src: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", legende: "Nicolas, automne 1999" },
     { src: "personnages/nikki.jpg", alt: "Nikki, cheveux roux bouclés, top gris, mini-jupe et bottes noires", legende: "Nikki" }
@@ -2558,7 +2558,7 @@ window.SITE.personnages.push({
     { nom: "Sofiane", role: "Camarade de promotion", texte: "Du même âge que Nicolas, étudiant à l’IUT de Bordeaux.", liens: "Ami de Nicolas, sans rien savoir de Nikki." },
     { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
     { nom: "Petra", role: "L’amie d’Emma", texte: "Britannique, trans, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
+    { nom: "Jenny Gawne", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.nicolas = {
@@ -2584,7 +2584,7 @@ window.SITE.personnagesEn.nicolas = {
 
 // Emma, l'étudiante britannique de la BD de Nicolas (référence : casting général/Emma, version « rétro pop britannique »)
 window.SITE.personnages.push({
-  id: "emma", trans: true, nom: "Emma", age: "Étudiante Erasmus (1999)", accroche: "L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.", vignette: "personnages/emma-visage.jpg",
+  id: "emma", trans: true, nom: "Emma Gawne", age: "Étudiante Erasmus (1999)", accroche: "L’étudiante britannique en Erasmus qui rencontre Nicolas, puis Nikki.", vignette: "personnages/emma-visage.jpg",
   photos: [
     { src: "personnages/emma-en-pied.jpg", alt: "Emma en pied sur fond gris : cheveux blonds en chignon, lunettes de soleil sur la tête, haut Union Jack, mini-jupe en jean, ceinture cloutée et bottes noires à plateforme", legende: "Emma, en pied" },
     { src: "personnages/emma-visage.jpg", alt: "Portrait d’Emma, blonde aux yeux verts, lunettes de soleil sur la tête, grandes créoles, la main sous le menton, pendentif Union Jack", legende: "Emma" }
@@ -2599,7 +2599,7 @@ window.SITE.personnages.push({
   autres: [
     { nom: "Nicolas", age: "20 ans (en 1999)", role: "Nicolas, alias Nikki", photo: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", texte: "Étudiant nantais à l’IUT de Bordeaux. Elle l’aide à trouver sa féminité.", liens: "Elle est attirée par lui.", fiche: "nicolas" },
     { nom: "Petra", role: "Son amie", texte: "Britannique, trans, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny", role: "Sa sœur", texte: "Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.", liens: "" }
+    { nom: "Jenny Gawne", role: "Sa sœur", texte: "Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.emma = {
@@ -2628,11 +2628,11 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   // Théo : 34 ans en 2026, photographe américain à Paris en 2018, puis restaurateur
   const th = S.personnages.find(x => x.id === "theo"), thEn = S.personnagesEn.theo;
   th.age = "34 ans";
-  th.infos = [["Âge", "34 ans"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"], ["Compagne (2018)", "Sophie Mitchell, maquilleuse"]];
+  th.infos = [["Âge", "34 ans"], ["Prénom officiel", "Théodore ; « Teddy » pour les anglophones"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"], ["Compagne (2018)", "Sophie Mitchell, maquilleuse"]];
   th.bio.push({ titre: "Photographe, 2018.", texte: "Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier." });
   th.histoires = (th.histoires || []).concat(ID);
   thEn.age = "34 years old";
-  thEn.infos = [["Age", "34"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris"], ["Partner (2018)", "Sophie Mitchell, makeup artist"]];
+  thEn.infos = [["Age", "34"], ["Full name", "Theodore; “Teddy” to English speakers"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris"], ["Partner (2018)", "Sophie Mitchell, makeup artist"]];
   thEn.bio = (thEn.bio || []).concat({ titre: "Photographer, 2018.", texte: "He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the photo shoot he directs at the MEGArama studios. He then settles in Paris and changes careers." });
   const dy = S.personnages.find(x => x.id === "dylan"), dyAutre = (dy.autres || []).find(a => a.nom === "Théo");
   if (dyAutre) { dyAutre.age = "34 ans"; dyAutre.texte = dyAutre.texte.replace("installé à Paris depuis trois ans", "installé à Paris depuis 2018, d’abord comme photographe"); }
@@ -2744,8 +2744,8 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   const la = S.personnages.find(x => x.id === "laurence"), laEn = S.personnagesEn.laurence;
   const br = S.personnages.find(x => x.id === "bruno"), brEn = S.personnagesEn.bruno;
   la.histoires = (la.histoires || []).concat(ID); br.histoires = (br.histoires || []).concat(ID);
-  la.bio.push({ titre: "Nantes, 1974.", texte: "Étudiant le jour, Laurent subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir." });
-  laEn.bio = (laEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "A student by day, Laurent endures university and the family farm. Several nights a week he becomes Lady Extravaganza, the star of the Perroquet Rose, a drag cabaret. Bruno, the boy from the village who has bullied him all his life, will end up finding out." });
+  la.bio.push({ titre: "Nantes, 1974.", texte: "Étudiant le jour, Laurent Planchais subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir." });
+  laEn.bio = (laEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "A student by day, Laurent Planchais endures university and the family farm. Several nights a week he becomes Lady Extravaganza, the star of the Perroquet Rose, a drag cabaret. Bruno, the boy from the village who has bullied him all his life, will end up finding out." });
   br.bio.push({ titre: "Nantes, 1974.", texte: "Originaire du même village que Laurent, il le harcèle depuis le jour de sa naissance, à la fac comme à la supérette. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit." });
   brEn.bio = (brEn.bio || []).concat({ titre: "Nantes, 1974.", texte: "From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark." });
 })();

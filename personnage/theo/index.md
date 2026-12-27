@@ -1,9 +1,10 @@
-# Théo
+# Théo Jones
 
 > Le frère de Dylan, son premier soutien.
 
 - Âge : 34 ans
 - Âge : 34 ans
+- Prénom officiel : Théodore ; « Teddy » pour les anglophones
 - Origine : Portland, Oregon
 - Vit à : Paris, depuis 2018
 - Métier : Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris
@@ -19,7 +20,7 @@
 
 **Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.
 
-## Autour de Théo
+## Autour de Théo Jones
 
 - **Camille** (Rencontrée à Pattaya) : Collègue de son frère Dylan. — A rencontré Gabriel pendant ces vacances.
 - **Gabriel** (À Pattaya aussi) : Présent lors des mêmes vacances. — A rencontré Camille là-bas.

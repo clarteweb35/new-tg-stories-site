@@ -54,7 +54,7 @@ window.SITE.personnages = [
       ]
     },
     {
-      id: "patrick", nom: "Patrick", age: "54 ans",
+      id: "patrick", nom: "Patrick Serpault", age: "54 ans",
       accroche: "Artisan le jour, bordeaux le week-end.",
       vignette: "personnages/patrick-veste.jpg",
       photos: [
@@ -161,7 +161,7 @@ window.SITE.personnages = [
     },
     {
       "id": "laurence",
-      "nom": "Laurence",
+      "nom": "Laurence Moreau",
       "alias": "Lady Extravaganza",
       "age": "72 ans",
       "accroche": "Femme d’affaires le jour, Lady Extravaganza sur scène.",
@@ -330,7 +330,7 @@ window.SITE.personnages = [
     },
     {
       "id": "gabriel",
-      "nom": "Gabriel",
+      "nom": "Gabriel Guyot",
       "age": "32 ans",
       "accroche": "Ancien maçon, drag queen professionnelle.",
       "vignette": "personnages/gabriel.jpg",
@@ -675,7 +675,7 @@ window.SITE.personnages = [
     },
     {
       "id": "theo",
-      "nom": "Théo",
+      "nom": "Théo Jones",
       "age": "34 ans",
       "accroche": "Le frère de Dylan, son premier soutien.",
       "vignette": "personnages/theo.jpg",

@@ -1,4 +1,4 @@
-# Nicolas
+# Nicolas Frangeul
 
 > Étudiant nantais à Bordeaux, il découvre Nikki, son autre lui.
 
@@ -24,13 +24,13 @@
 
 **Emma.** Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas.
 
-## Autour de Nicolas
+## Autour de Nicolas Frangeul
 
 - **Patrick** (Chargé de TP de marketing) : 27 ans en 1999, nantais comme Nicolas. Une parenthèse avant son retour à la maintenance industrielle. — Enseigne à Nicolas à l’IUT.
 - **Sofiane** (Camarade de promotion) : Du même âge que Nicolas, étudiant à l’IUT de Bordeaux. — Ami de Nicolas, sans rien savoir de Nikki.
 - **Emma** (Étudiante Erasmus) : Jeune Britannique, ancienne lauréate d’un concours de transformistes. — Attirée par Nicolas.
 - **Petra** (L’amie d’Emma) : Britannique, trans, amie proche d’Emma. — Guide Nikki dans ses premières sorties.
-- **Jenny** (La sœur d’Emma) : Sœur cisgenre d’Emma.
+- **Jenny Gawne** (La sœur d’Emma) : Sœur cisgenre d’Emma.
 
 Page : https://www.nyxswap.fr/personnage/nicolas/
 

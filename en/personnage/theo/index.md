@@ -1,9 +1,10 @@
-# Théo
+# Théo Jones
 
 > Dylan’s brother and first supporter.
 
 - Age : 34 years old
 - Age : 34
+- Full name : Theodore; “Teddy” to English speakers
 - Origin : Portland, Oregon
 - Lives in : Paris, since 2018
 - Job : Floor manager at a restaurant in the 11th arrondissement; a photographer when he first came to Paris
@@ -19,7 +20,7 @@
 
 **Photographer, 2018.** He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the photo shoot he directs at the MEGArama studios. He then settles in Paris and changes careers.
 
-## Around Théo
+## Around Théo Jones
 
 - **Camille** (Met in Pattaya) : His brother Dylan’s colleague. — Met Gabriel on that holiday.
 - **Gabriel** (Also in Pattaya) : There on the same holiday. — Met Camille there.

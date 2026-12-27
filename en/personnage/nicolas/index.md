@@ -1,4 +1,4 @@
-# Nicolas
+# Nicolas Frangeul
 
 > A student from Nantes in Bordeaux, discovering Nikki, his other self.
 
@@ -24,13 +24,13 @@
 
 **Emma.** A British Erasmus student enters his life. She is the first to see Nikki, and perhaps the first to see Nicolas.
 
-## Around Nicolas
+## Around Nicolas Frangeul
 
 - **Patrick** (Marketing lab instructor) : 27 in 1999, from Nantes like Nicolas. A parenthesis before going back to industrial maintenance. — Teaches Nicolas at the IUT.
 - **Sofiane** (Classmate) : The same age as Nicolas, a student at the IUT de Bordeaux. — Nicolas’s friend, unaware of Nikki.
 - **Emma** (Erasmus student) : Young Briton, former winner of a transformist beauty contest. — Attracted to Nicolas.
 - **Petra** (Emma’s friend) : British, trans, a close friend of Emma. — Guides Nikki on her first nights out.
-- **Jenny** (Emma’s sister) : Emma’s cisgender sister.
+- **Jenny Gawne** (Emma’s sister) : Emma’s cisgender sister.
 
 Page : https://www.nyxswap.fr/en/personnage/nicolas/
 

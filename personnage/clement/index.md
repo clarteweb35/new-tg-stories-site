@@ -29,7 +29,7 @@ alias Océane
 
 - **Andréa** (Son cousin) : Adrien accepte de l’accompagner au shooting. Il devient Andréa. — Cousin de Clément.
 - **Sophie Mitchell** (La maquilleuse) : Elle lui propose un makeover et un shooting. — Compagne de Théo.
-- **Théo** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
+- **Théo Jones** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
 
 Page : https://www.nyxswap.fr/personnage/clement/
 

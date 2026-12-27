@@ -1,4 +1,4 @@
-# Gabriel
+# Gabriel Guyot
 
 > A former bricklayer, now a professional drag queen.
 
@@ -18,7 +18,7 @@
 
 **Pattaya.** Booked for a show in Pattaya, he met Camille on the beach, out of drag. She fell for the man before discovering the artist.
 
-## Around Gabriel
+## Around Gabriel Guyot
 
 - **Camille** (His love story) : Met on the beach in Pattaya. — She loved the man before knowing the artist.
 - **Théo** (Also in Pattaya) : There on the same holiday. — Dylan’s brother.

@@ -1,4 +1,4 @@
-# Gabriel
+# Gabriel Guyot
 
 > Ancien maçon, drag queen professionnelle.
 
@@ -18,7 +18,7 @@
 
 **Pattaya.** Engagé pour un show à Pattaya, il rencontre Camille sur la plage, hors drag. Elle tombe amoureuse de l’homme avant de découvrir l’artiste.
 
-## Autour de Gabriel
+## Autour de Gabriel Guyot
 
 - **Camille** (Son histoire d’amour) : Rencontrée sur la plage à Pattaya. — Elle a aimé l’homme avant de connaître l’artiste.
 - **Théo** (À Pattaya aussi) : Présent lors des mêmes vacances. — Frère de Dylan.
