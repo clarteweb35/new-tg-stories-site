@@ -15,7 +15,8 @@ window.SITE.personnages = [
       infos: [
         ["Âge", "28 ans"], ["Prénom d’usage", "Andréa"],
         ["Origine", "Lyon"],
-        ["Vit à", "Paris, dans un appartement lumineux avec sa compagne Julie"],
+        ["Vit à", "Paris, dans un grand appartement d’un quartier populaire, avec sa compagne Julie"],
+        ["Santé", "Maladie de Crohn, diagnostiquée en 2020 (pendant le Covid)"],
         ["Métier", "Informaticien dans l’entreprise fondée par Bruno, en télétravail"],
         ["Situation", "En couple avec Julie"],
         ["Cheveux", "Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)"],
@@ -25,9 +26,10 @@ window.SITE.personnages = [
       ],
       bio: [
         { titre: "Origines.", texte: "Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher." },
-        { titre: "Parcours et installation.", texte: "Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé." },
-        { titre: "Ce qu’il fait.", texte: "Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide." },
-        { titre: "Double facette.", texte: "Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
+        { titre: "Parcours et installation.", texte: "Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un grand appartement d’un quartier populaire. Sa chambre lui sert aussi de petit studio pour se filmer." },
+        { titre: "Le Crohn.", texte: "En 2020, en plein Covid, après des mois de douleurs que personne ne prenait au sérieux, on lui diagnostique la maladie de Crohn : une maladie inflammatoire chronique de l’intestin, qui évolue par poussées imprévisibles entre des périodes de rémission. Douleurs, urgences, fatigue qui écrase tout, traitements lourds : en poussée, le bureau et les transports sont hors de portée. Le confinement avait rendu le télétravail naturel, il l’est resté. De l’extérieur, rien ne se voit, et c’est bien là le problème : « Tu n’as pas l’air malade » est la phrase qu’il entend le plus. Il aimerait qu’on sache que ce n’est ni du stress ni un simple mal de ventre. L’AFA Crohn RCH France informe et soutient les malades et leurs proches." },
+        { titre: "Ce qu’il fait.", texte: "Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce que sa maladie rend nécessaire, et cela lui laisse parfois des après-midi entiers de silence, la maison vide." },
+        { titre: "Double facette.", texte: "Adrien, c’est le look décontracté : T-shirt, jogging, casquette, une fine barbichette. Andréa, c’est le visage rasé, la perruque blonde, le maquillage et des tenues plus féminines et soignées. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
         { titre: "Routine et QG.", texte: "Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout." },
         { titre: "Petits travers.", texte: "Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait." },
         { titre: "Vie à deux.", texte: "Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance." }

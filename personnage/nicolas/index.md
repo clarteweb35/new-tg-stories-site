@@ -30,7 +30,7 @@
 - **Sofiane** (Camarade de promotion) : Du même âge que Nicolas, étudiant à l’IUT de Bordeaux. — Ami de Nicolas, sans rien savoir de Nikki.
 - **Emma** (Étudiante Erasmus) : Jeune Britannique, ancienne lauréate d’un concours de transformistes. — Attirée par Nicolas.
 - **Petra** (L’amie d’Emma) : Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma. — Guide Nikki dans ses premières sorties.
-- **Jenny Gawne** (La sœur d’Emma) : Sœur cisgenre d’Emma.
+- **Jenny Gawne** (La sœur d’Emma) : Sœur cisgenre d’Emma, petite et malicieuse, brune aux boucles serrées.
 
 Page : https://www.nyxswap.fr/personnage/nicolas/
 

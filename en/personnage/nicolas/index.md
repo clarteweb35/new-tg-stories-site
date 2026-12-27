@@ -30,7 +30,7 @@
 - **Sofiane** (Classmate) : The same age as Nicolas, a student at the IUT de Bordeaux. — Nicolas’s friend, unaware of Nikki.
 - **Emma** (Erasmus student) : Young Briton, former winner of a transformist beauty contest. — Attracted to Nicolas.
 - **Petra** (Emma’s friend) : British of Caribbean descent, trans, very tall and very slim, a close friend of Emma. — Guides Nikki on her first nights out.
-- **Jenny Gawne** (Emma’s sister) : Emma’s cisgender sister.
+- **Jenny Gawne** (Emma’s sister) : Emma’s cisgender sister, petite and mischievous, a brunette with tight curls.
 
 Page : https://www.nyxswap.fr/en/personnage/nicolas/
 

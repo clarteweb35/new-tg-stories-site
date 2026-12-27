@@ -167,7 +167,7 @@ window.SITE.personnages.push({
     { nom: "Sofiane", role: "Camarade de promotion", texte: "Du même âge que Nicolas, étudiant à l’IUT de Bordeaux.", liens: "Ami de Nicolas, sans rien savoir de Nikki." },
     { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
     { nom: "Petra", role: "L’amie d’Emma", photo: "personnages/petra.jpg", alt: "Portrait de Petra, tresses fines relevées, grandes créoles dorées, grand sourire", texte: "Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny Gawne", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
+    { nom: "Jenny Gawne", role: "La sœur d’Emma", photo: "personnages/jenny.jpg", alt: "Portrait de Jenny, cheveux bruns bouclés, grand sourire", texte: "Sœur cisgenre d’Emma, petite et malicieuse, brune aux boucles serrées.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.nicolas = {
@@ -187,7 +187,7 @@ window.SITE.personnagesEn.nicolas = {
     { role: "Classmate", texte: "The same age as Nicolas, a student at the IUT de Bordeaux.", liens: "Nicolas’s friend, unaware of Nikki." },
     { role: "Erasmus student", texte: "Young Briton, former winner of a transformist beauty contest.", liens: "Attracted to Nicolas." },
     { role: "Emma’s friend", texte: "British of Caribbean descent, trans, very tall and very slim, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
-    { role: "Emma’s sister", texte: "Emma’s cisgender sister.", liens: "" }
+    { role: "Emma’s sister", texte: "Emma’s cisgender sister, petite and mischievous, a brunette with tight curls.", liens: "" }
   ]
 };
 
@@ -208,7 +208,7 @@ window.SITE.personnages.push({
   autres: [
     { nom: "Nicolas", age: "20 ans (en 1999)", role: "Nicolas, alias Nikki", photo: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", texte: "Étudiant nantais à l’IUT de Bordeaux. Elle l’aide à trouver sa féminité.", liens: "Elle est attirée par lui.", fiche: "nicolas" },
     { nom: "Petra", role: "Son amie", photo: "personnages/petra.jpg", alt: "Portrait de Petra, tresses fines relevées, grandes créoles dorées, grand sourire", texte: "Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny Gawne", role: "Sa sœur", texte: "Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.", liens: "" }
+    { nom: "Jenny Gawne", role: "Sa sœur", photo: "personnages/jenny.jpg", alt: "Portrait de Jenny, cheveux bruns bouclés, grand sourire", texte: "Sœur cisgenre d’Emma, petite et malicieuse, brune aux boucles serrées, venue lui rendre visite à Bordeaux.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.emma = {
@@ -223,7 +223,7 @@ window.SITE.personnagesEn.emma = {
   autres: [
     { role: "Nicolas, a.k.a. Nikki", texte: "A student from Nantes at the IUT in Bordeaux. She helps him find his femininity.", liens: "She is drawn to him." },
     { role: "Her friend", texte: "British of Caribbean descent, trans, very tall and very slim, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
-    { role: "Her sister", texte: "Emma’s cisgender sister, visiting her in Bordeaux.", liens: "" }
+    { role: "Her sister", texte: "Emma’s cisgender sister, petite and mischievous, a brunette with tight curls, visiting her in Bordeaux.", liens: "" }
   ]
 };
 window.SITE.grille.push("emma");

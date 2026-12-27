@@ -53,7 +53,8 @@ window.SITE.personnages = [
       infos: [
         ["Âge", "28 ans"], ["Prénom d’usage", "Andréa"],
         ["Origine", "Lyon"],
-        ["Vit à", "Paris, dans un appartement lumineux avec sa compagne Julie"],
+        ["Vit à", "Paris, dans un grand appartement d’un quartier populaire, avec sa compagne Julie"],
+        ["Santé", "Maladie de Crohn, diagnostiquée en 2020 (pendant le Covid)"],
         ["Métier", "Informaticien dans l’entreprise fondée par Bruno, en télétravail"],
         ["Situation", "En couple avec Julie"],
         ["Cheveux", "Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)"],
@@ -63,9 +64,10 @@ window.SITE.personnages = [
       ],
       bio: [
         { titre: "Origines.", texte: "Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher." },
-        { titre: "Parcours et installation.", texte: "Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un appartement lumineux. La chambre, avec son parquet clair, sa grande fenêtre et son miroir dans le coin, sert aussi de studio de tournage improvisé." },
-        { titre: "Ce qu’il fait.", texte: "Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce qui lui laisse parfois des après-midi entiers de silence, la maison vide." },
-        { titre: "Double facette.", texte: "Adrien, c’est le T-shirt noir, le jogging gris, la casquette portée à l’envers, la silhouette fine, la fine moustache et la petite barbichette. Andréa, c’est le visage rasé de près, la perruque blonde mi-longue et ondulée, le maquillage appuyé, le chemisier écru, la jupe bleu ardoise, les ballerines noires, les boucles d’oreilles en boules argentées et le bracelet fin. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
+        { titre: "Parcours et installation.", texte: "Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un grand appartement d’un quartier populaire. Sa chambre lui sert aussi de petit studio pour se filmer." },
+        { titre: "Le Crohn.", texte: "En 2020, en plein Covid, après des mois de douleurs que personne ne prenait au sérieux, on lui diagnostique la maladie de Crohn : une maladie inflammatoire chronique de l’intestin, qui évolue par poussées imprévisibles entre des périodes de rémission. Douleurs, urgences, fatigue qui écrase tout, traitements lourds : en poussée, le bureau et les transports sont hors de portée. Le confinement avait rendu le télétravail naturel, il l’est resté. De l’extérieur, rien ne se voit, et c’est bien là le problème : « Tu n’as pas l’air malade » est la phrase qu’il entend le plus. Il aimerait qu’on sache que ce n’est ni du stress ni un simple mal de ventre. L’AFA Crohn RCH France informe et soutient les malades et leurs proches." },
+        { titre: "Ce qu’il fait.", texte: "Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce que sa maladie rend nécessaire, et cela lui laisse parfois des après-midi entiers de silence, la maison vide." },
+        { titre: "Double facette.", texte: "Adrien, c’est le look décontracté : T-shirt, jogging, casquette, une fine barbichette. Andréa, c’est le visage rasé, la perruque blonde, le maquillage et des tenues plus féminines et soignées. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres." },
         { titre: "Routine et QG.", texte: "Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout." },
         { titre: "Petits travers.", texte: "Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait." },
         { titre: "Vie à deux.", texte: "Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance." }
@@ -1709,7 +1711,8 @@ window.SITE.personnagesEn = {
       ],
       infos: [
         ["Age", "28"], ["Name used", "Andréa"], ["Origin", "Lyon"],
-        ["Lives in", "Paris, in a bright apartment with his partner Julie"],
+        ["Lives in", "Paris, in a large apartment in a working-class neighbourhood, with his partner Julie"],
+        ["Health", "Crohn’s disease, diagnosed in 2020 (during Covid)"],
         ["Job", "IT developer at the company founded by Bruno, working from home"],
         ["Relationship", "With Julie"],
         ["Hair", "Dark brown, short at the sides, longer and wavy on top (shoulder-length wavy blond wig for Andréa)"],
@@ -1718,9 +1721,10 @@ window.SITE.personnagesEn = {
       ],
       bio: [
         { titre: "Origins.", texte: "Lyon, between a railway-worker father and a seamstress mother: she taught him to recognise a fabric by touch." },
-        { titre: "Background and home.", texte: "He moved to Paris after studying computer science and has lived for two years with his partner Julie in a bright apartment. The bedroom, with its light parquet floor, big window and mirror in the corner, doubles as an improvised film set." },
-        { titre: "What he does.", texte: "IT developer at the company founded by Bruno: he builds and fixes websites and applications. He works from home, which sometimes leaves him whole afternoons of silence in an empty house." },
-        { titre: "Two sides.", texte: "Adrien is the black T-shirt, the grey joggers, the cap worn backwards, the slim build, the thin moustache and the little goatee. Andréa is the clean-shaven face, the shoulder-length wavy blond wig, the bold makeup, the cream blouse, the slate-blue skirt, the black ballet flats, the silver ball earrings and the thin bracelet. He films himself to see himself from the outside, before one day showing himself to others." },
+        { titre: "Background and home.", texte: "He moved to Paris after studying computer science and has lived for two years with his partner Julie in a large apartment in a working-class neighbourhood. His bedroom doubles as a small studio for filming himself." },
+        { titre: "Crohn’s.", texte: "In 2020, in the middle of Covid, after months of pain nobody took seriously, he is diagnosed with Crohn’s disease: a chronic inflammatory bowel disease that comes in unpredictable flares between periods of remission. Pain, urgency, crushing fatigue, heavy treatments: in a flare, the office and public transport are out of reach. The lockdown had made working from home natural, and it stayed that way. From the outside nothing shows, and that is the problem: “You don’t look ill” is the sentence he hears most. He would like people to know it is neither stress nor a simple stomach ache. AFA Crohn RCH France informs and supports patients and their families." },
+        { titre: "What he does.", texte: "IT developer at the company founded by Bruno: he builds and fixes websites and applications. He works from home, which his illness makes necessary, and it sometimes leaves him whole afternoons of silence in an empty house." },
+        { titre: "Two sides.", texte: "Adrien is the relaxed look: T-shirt, joggers, cap, a thin goatee. Andréa is the clean-shaven face, the blond wig, the makeup and more feminine, polished outfits. He films himself to see himself from the outside, before one day showing himself to others." },
         { titre: "Routine and HQ.", texte: "Saturday market, thrift shops, a long coffee in front of the screen and calm playlists while he works. His HQ: the bedroom dresser, from which his phone sees everything." },
         { titre: "Little quirks.", texte: "Folds his clothes into perfect squares, always puts the same cap back in the same place, and redoes every take until the framing is perfect." },
         { titre: "Life together.", texte: "Julie is his partner. She knows nothing about Andréa until the afternoon she comes home earlier than planned, with her colleague Malik. The discovery is awkward, then the conversation opens up with curiosity and kindness." }
@@ -2558,7 +2562,7 @@ window.SITE.personnages.push({
     { nom: "Sofiane", role: "Camarade de promotion", texte: "Du même âge que Nicolas, étudiant à l’IUT de Bordeaux.", liens: "Ami de Nicolas, sans rien savoir de Nikki." },
     { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
     { nom: "Petra", role: "L’amie d’Emma", photo: "personnages/petra.jpg", alt: "Portrait de Petra, tresses fines relevées, grandes créoles dorées, grand sourire", texte: "Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny Gawne", role: "La sœur d’Emma", texte: "Sœur cisgenre d’Emma.", liens: "" }
+    { nom: "Jenny Gawne", role: "La sœur d’Emma", photo: "personnages/jenny.jpg", alt: "Portrait de Jenny, cheveux bruns bouclés, grand sourire", texte: "Sœur cisgenre d’Emma, petite et malicieuse, brune aux boucles serrées.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.nicolas = {
@@ -2578,7 +2582,7 @@ window.SITE.personnagesEn.nicolas = {
     { role: "Classmate", texte: "The same age as Nicolas, a student at the IUT de Bordeaux.", liens: "Nicolas’s friend, unaware of Nikki." },
     { role: "Erasmus student", texte: "Young Briton, former winner of a transformist beauty contest.", liens: "Attracted to Nicolas." },
     { role: "Emma’s friend", texte: "British of Caribbean descent, trans, very tall and very slim, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
-    { role: "Emma’s sister", texte: "Emma’s cisgender sister.", liens: "" }
+    { role: "Emma’s sister", texte: "Emma’s cisgender sister, petite and mischievous, a brunette with tight curls.", liens: "" }
   ]
 };
 
@@ -2599,7 +2603,7 @@ window.SITE.personnages.push({
   autres: [
     { nom: "Nicolas", age: "20 ans (en 1999)", role: "Nicolas, alias Nikki", photo: "personnages/nicolas.jpg", alt: "Nicolas, cheveux longs ondulés, veste kaki, pull marine, sac à dos et jean", texte: "Étudiant nantais à l’IUT de Bordeaux. Elle l’aide à trouver sa féminité.", liens: "Elle est attirée par lui.", fiche: "nicolas" },
     { nom: "Petra", role: "Son amie", photo: "personnages/petra.jpg", alt: "Portrait de Petra, tresses fines relevées, grandes créoles dorées, grand sourire", texte: "Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
-    { nom: "Jenny Gawne", role: "Sa sœur", texte: "Sœur cisgenre d’Emma, venue lui rendre visite à Bordeaux.", liens: "" }
+    { nom: "Jenny Gawne", role: "Sa sœur", photo: "personnages/jenny.jpg", alt: "Portrait de Jenny, cheveux bruns bouclés, grand sourire", texte: "Sœur cisgenre d’Emma, petite et malicieuse, brune aux boucles serrées, venue lui rendre visite à Bordeaux.", liens: "" }
   ]
 });
 window.SITE.personnagesEn.emma = {
@@ -2614,7 +2618,7 @@ window.SITE.personnagesEn.emma = {
   autres: [
     { role: "Nicolas, a.k.a. Nikki", texte: "A student from Nantes at the IUT in Bordeaux. She helps him find his femininity.", liens: "She is drawn to him." },
     { role: "Her friend", texte: "British of Caribbean descent, trans, very tall and very slim, a close friend of Emma.", liens: "Guides Nikki on her first nights out." },
-    { role: "Her sister", texte: "Emma’s cisgender sister, visiting her in Bordeaux.", liens: "" }
+    { role: "Her sister", texte: "Emma’s cisgender sister, petite and mischievous, a brunette with tight curls, visiting her in Bordeaux.", liens: "" }
   ]
 };
 window.SITE.grille.push("emma");
