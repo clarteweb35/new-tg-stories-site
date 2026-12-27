@@ -115,3 +115,7 @@
 #reader figure .plan-bas .plan-liens{margin-top:0}
 #reader figure .plan-bas .partage-bloc{margin:0 auto;max-width:24rem}
 #reader figure .plan-bas .partage-bloc{display:none}
+/* « Les personnages de ce roman » : boutons centrés au milieu de la carte (un par ligne), sous le titre resté en haut */
+#reader figure .plan-bas.plan-centre{top:0;bottom:0;justify-content:center;pointer-events:none}
+#reader figure .plan-bas.plan-centre a{pointer-events:auto}
+#reader figure .plan-bas.plan-centre .plan-liens{flex-direction:column;align-items:center;width:100%}
