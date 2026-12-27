@@ -447,8 +447,8 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   const [c, cEn] = get("christiane"), [h, hEn] = get("chloe");
   c.infos.push(["Origines", "Serbe, née Kristina Kovačević ; ancienne mannequin"]);
   cEn.infos = (cEn.infos || []).concat([["Background", "Serbian, born Kristina Kovačević; former model"]]);
-  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe, elle défilait à Paris à la fin des années 1990. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
-  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
+  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe, elle défilait à Paris à la fin des années 1990. Sa grossesse, très jeune, a mis un terme à sa carrière. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
+  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her pregnancy, very young, put an end to her career. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
   h.infos.push(["Origines", "Franco-serbe"]);
   hEn.infos = (hEn.infos || []).concat([["Background", "French-Serbian"]]);
   h.bio.push({ titre: "Franco-serbe.", texte: "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes." });

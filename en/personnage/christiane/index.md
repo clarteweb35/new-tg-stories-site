@@ -12,7 +12,7 @@
 
 **Trust.** She has known about Patrick’s secret garden for years and fully respects it.
 
-**Kristina.** A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane.
+**Kristina.** A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her pregnancy, very young, put an end to her career. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane.
 
 Page : https://www.nyxswap.fr/en/personnage/christiane/
 
