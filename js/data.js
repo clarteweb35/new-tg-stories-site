@@ -2779,6 +2779,17 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   dyEn.bio = (dyEn.bio || []).concat({ titre: "Camille.", texte: "Her colleague Camille, a recruitment officer, welcomes her on the first day. Behind the jeans and trainers, she is a DJ at night. She and Lana start dating, and Camille turns Lana into a drag DJ." });
 })();
 
+// Camille en DJ : photos ajoutées à sa fiche
+(() => {
+  const S = window.SITE, ca = S.personnages.find(x => x.id === "camille"), caEn = S.personnagesEn.camille;
+  ca.photos.push(
+    { src: "personnages/camille-dj.jpg", alt: "Portrait de Camille en DJ, cheveux bouclés pailletés, maquillage extravagant, casque doré autour du cou, grandes créoles", legende: "Camille, DJ la nuit" },
+    { src: "personnages/camille-dj-pied.jpg", alt: "Camille en pied en DJ, mini-robe à sequins argentés, résille et cuissardes à plateformes vertigineuses", legende: "Camille, DJ, en pied" });
+  caEn.photos = (caEn.photos || []).concat(
+    { alt: "Portrait of Camille as a DJ, curly glittery hair, extravagant makeup, gold headphones around her neck, big hoop earrings", legende: "Camille, DJ by night" },
+    { alt: "Camille full length as a DJ, silver sequin mini-dress, fishnets and dizzying platform boots", legende: "Camille, DJ, full length" });
+})();
+
 // ----- data/10_cartons.js -----
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
