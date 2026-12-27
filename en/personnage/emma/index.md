@@ -22,7 +22,7 @@
 ## Around Emma Gawne
 
 - **Nicolas** (Nicolas, a.k.a. Nikki) : A student from Nantes at the IUT in Bordeaux. She helps him find his femininity. — She is drawn to him.
-- **Petra** (Her friend) : British, trans, a close friend of Emma. — Guides Nikki on her first nights out.
+- **Petra** (Her friend) : British of Caribbean descent, trans, very tall and very slim, a close friend of Emma. — Guides Nikki on her first nights out.
 - **Jenny Gawne** (Her sister) : Emma’s cisgender sister, visiting her in Bordeaux.
 
 Page : https://www.nyxswap.fr/en/personnage/emma/

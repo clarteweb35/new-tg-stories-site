@@ -29,7 +29,7 @@
 - **Patrick** (Marketing lab instructor) : 27 in 1999, from Nantes like Nicolas. A parenthesis before going back to industrial maintenance. — Teaches Nicolas at the IUT.
 - **Sofiane** (Classmate) : The same age as Nicolas, a student at the IUT de Bordeaux. — Nicolas’s friend, unaware of Nikki.
 - **Emma** (Erasmus student) : Young Briton, former winner of a transformist beauty contest. — Attracted to Nicolas.
-- **Petra** (Emma’s friend) : British, trans, a close friend of Emma. — Guides Nikki on her first nights out.
+- **Petra** (Emma’s friend) : British of Caribbean descent, trans, very tall and very slim, a close friend of Emma. — Guides Nikki on her first nights out.
 - **Jenny Gawne** (Emma’s sister) : Emma’s cisgender sister.
 
 Page : https://www.nyxswap.fr/en/personnage/nicolas/
