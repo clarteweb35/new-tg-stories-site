@@ -2,7 +2,7 @@
 
 > Élias découvre une fiole dans une pièce secrète. Une gorgée suffit à changer sa vie. Roman-photo en 27 images.
 
-27 planches. https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/
+30 planches. https://www.nyxswap.fr/histoires/la-fiole-interdite-v2/
 
 ## Légendes des planches
 
@@ -33,5 +33,8 @@
 25. Élia rouvre les yeux.
 26. Elle franchit le seuil.
 27. Elle court sur le sentier.
+28. Carte noire : plus d’histoires, de vidéos et de coulisses.
+29. Carte noire : les personnages de ce roman.
+30. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

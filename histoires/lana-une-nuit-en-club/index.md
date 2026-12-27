@@ -2,7 +2,7 @@
 
 > Première sortie en public pour Lana : un réveil tardif, un visage qui se prépare, la file d’attente d’un club, un premier verre et une rencontre. Roman-photo en 13 images. Personnages fictifs et adultes.
 
-13 planches. https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/
+16 planches. https://www.nyxswap.fr/histoires/lana-une-nuit-en-club/
 
 ## Légendes des planches
 
@@ -19,5 +19,8 @@
 11. « Tu es superbe. »
 12. Lana, je te présente Lucas.
 13. Déjà complices.
+14. Carte noire : plus d’histoires, de vidéos et de coulisses.
+15. Carte noire : les personnages de ce roman.
+16. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

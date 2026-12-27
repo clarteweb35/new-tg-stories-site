@@ -2,7 +2,7 @@
 
 > Du T-shirt gris du matin aux nuits en ville : une transformation en 35 images, heure par heure. Personnage fictif et adulte.
 
-19 planches. https://www.nyxswap.fr/histoires/dylan-ne-travaille-pas/
+22 planches. https://www.nyxswap.fr/histoires/dylan-ne-travaille-pas/
 
 ## Légendes des planches
 
@@ -25,5 +25,8 @@
 17. 3 h 35 : Il est tard. La rue est déserte. De nuit, un billet à la main.
 18. 3 h 42 : Une rue vide. Elle se photographie. Un selfie dans la rue vide.
 19. Dernière page : plus de contenus sur nyxswap.fr, liens Fanvue et MYM.
+20. Carte noire : plus d’histoires, de vidéos et de coulisses.
+21. Carte noire : les personnages de ce roman.
+22. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

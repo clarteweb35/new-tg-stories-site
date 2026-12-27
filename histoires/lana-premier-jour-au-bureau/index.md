@@ -2,7 +2,7 @@
 
 > Du réveil en pyjama à l’open space : la préparation de Lana heure par heure, puis son premier jour dans une nouvelle entreprise. Roman-photo heure par heure, du réveil au déjeuner avec Camille, puis le retour le soir. Personnages fictifs et adultes.
 
-25 planches. https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/
+28 planches. https://www.nyxswap.fr/histoires/lana-premier-jour-au-bureau/
 
 ## Légendes des planches
 
@@ -31,5 +31,8 @@
 23. 18 h 10 : Demain aussi. Elle quitte le bureau.
 24. 19 h 30 : La perruque sur les genoux. Le sourire reste. De retour au studio, sans la perruque.
 25. Dernière page : plus sur nyxswap.fr, liens Fanvue et MYM.
+26. Carte noire : plus d’histoires, de vidéos et de coulisses.
+27. Carte noire : les personnages de ce roman.
+28. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

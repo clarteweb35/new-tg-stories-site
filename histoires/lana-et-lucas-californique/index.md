@@ -2,7 +2,7 @@
 
 > De 19 h à 13 h 47, heure par heure : Dylan se prépare, devient Lana, retrouve son frère Théo au club, rencontre Lucas, danse maladroitement à côté de lui, puis le slow, le selfie de 4 h 37, le baiser de 5 h 02 et le réveil au studio. Roman-photo en 45 images. Personnages fictifs et adultes.
 
-25 planches. https://www.nyxswap.fr/histoires/lana-et-lucas-californique/
+28 planches. https://www.nyxswap.fr/histoires/lana-et-lucas-californique/
 
 ## Légendes des planches
 
@@ -31,5 +31,8 @@
 23. 11 h 00 : Le studio, vide, attend. Le studio vide, sous la guirlande.
 24. 13 h 47 : Elle se voit. Elle rit. Il la regarde. Le lendemain, au lit, le téléphone à la main.
 25. Le selfie du réveil.
+26. Carte noire : plus d’histoires, de vidéos et de coulisses.
+27. Carte noire : les personnages de ce roman.
+28. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

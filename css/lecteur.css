@@ -107,3 +107,11 @@
 #reader .partage-etat{min-height:1.2em;margin:.5rem 0 0;color:var(--acc);font-size:.88rem}
 #reader figure.titre .fin-carte{overflow-y:auto;max-height:100%}
 #reader figure.a-liens .partage-bloc{max-width:26rem;margin:0 auto .8rem}
+
+/* Cartes de liens « en bas » (bas: true) : le texte reste en haut de la carte noire, les boutons se posent en bas, par-dessus l'image */
+#reader figure.a-bas{position:relative}
+#reader figure.a-liens.a-bas img{max-height:100%}
+#reader figure .plan-bas{position:absolute;left:0;right:0;bottom:6.4rem;display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:0 .8rem;z-index:2}
+#reader figure .plan-bas .plan-liens{margin-top:0}
+#reader figure .plan-bas .partage-bloc{margin:0 auto;max-width:24rem}
+#reader figure .plan-bas .partage-bloc{display:none}
