@@ -447,8 +447,8 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   const [c, cEn] = get("christiane"), [h, hEn] = get("chloe");
   c.infos.push(["Origines", "Serbe, née Kristina Kovačević ; ancienne mannequin"]);
   cEn.infos = (cEn.infos || []).concat([["Background", "Serbian, born Kristina Kovačević; former model"]]);
-  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
-  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
+  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe, elle défilait à Paris à la fin des années 1990. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
+  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
   h.infos.push(["Origines", "Franco-serbe"]);
   hEn.infos = (hEn.infos || []).concat([["Background", "French-Serbian"]]);
   h.bio.push({ titre: "Franco-serbe.", texte: "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes." });
@@ -477,4 +477,13 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
     en.photos = (en.photos || []).concat({ alt: "Camille, Julie and Chloé arm in arm in a techno club, green laser and a DJ behind them", legende: "Camille, Julie and Chloé at the club" },
                                          { alt: "Selfie of Camille, Julie and Chloé in broad daylight at a free party, messy hair, smudged makeup", legende: "The morning after a night of dancing" });
   });
+})();
+
+// Kristina jeune, mannequin de défilé (1998)
+(() => {
+  const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
+  c.photos.push({ src: "personnages/kristina-defile.jpg", alt: "Portrait de Kristina à 20 ans en mannequin de défilé, chignon lisse, grands anneaux argentés", legende: "Kristina, mannequin, 1998" },
+                { src: "personnages/kristina-defile-pied.jpg", alt: "Kristina à 20 ans sur un podium, longue robe noire en satin à fente", legende: "Kristina sur le podium, 1998" });
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 as a runway model, sleek bun, large silver hoops", legende: "Kristina, model, 1998" },
+                                      { alt: "Kristina at 20 on the runway, long black satin gown with a slit", legende: "Kristina on the runway, 1998" });
 })();
