@@ -4,12 +4,15 @@
 
 - Famille : Mère de Chloé et d’autres enfants
 - Situation : Mariée à Patrick
+- Origines : Serbe, née Kristina Kovačević ; ancienne mannequin
 
 ## Biographie
 
 **Sa famille.** Elle a eu Chloé très jeune, puis d’autres enfants avec Patrick.
 
 **La confidence.** Elle connaît depuis des années le jardin secret de Patrick et le respecte totalement.
+
+**Kristina.** Ancienne mannequin, d’origine serbe. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane.
 
 Page : https://www.nyxswap.fr/personnage/christiane/
 

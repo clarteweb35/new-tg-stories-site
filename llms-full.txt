@@ -650,6 +650,7 @@ Source : https://www.nyxswap.fr/personnage/chloe/
 - Âge : 26 ans
 - Métier : Secrétaire du patron dans l’entreprise fondée par Bruno
 - Famille : Fille de Bruno et de Christiane, demi-sœur de Noé
+- Origines : Franco-serbe
 
 ## Biographie
 
@@ -658,6 +659,8 @@ Source : https://www.nyxswap.fr/personnage/chloe/
 **Au club.** Un soir, elle rencontre Théo et finit la nuit à rire avec lui, Dylan et Lucas.
 
 **Le trio.** Elle sort avec Camille et Julie quand Camille mixe en région parisienne. Les trois amies partent souvent à Ibiza et en Serbie pour des festivals.
+
+**Franco-serbe.** Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes.
 
 Page : https://www.nyxswap.fr/personnage/chloe/
 
@@ -673,12 +676,15 @@ Source : https://www.nyxswap.fr/personnage/christiane/
 
 - Famille : Mère de Chloé et d’autres enfants
 - Situation : Mariée à Patrick
+- Origines : Serbe, née Kristina Kovačević ; ancienne mannequin
 
 ## Biographie
 
 **Sa famille.** Elle a eu Chloé très jeune, puis d’autres enfants avec Patrick.
 
 **La confidence.** Elle connaît depuis des années le jardin secret de Patrick et le respecte totalement.
+
+**Kristina.** Ancienne mannequin, d’origine serbe. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane.
 
 Page : https://www.nyxswap.fr/personnage/christiane/
 

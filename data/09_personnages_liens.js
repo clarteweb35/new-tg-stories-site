@@ -422,3 +422,35 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   ajout("julie", "Avec Camille et Chloé, elle sort quand Camille mixe en région parisienne, et elles partent souvent ensemble à Ibiza et en Serbie pour des festivals.", "With Camille and Chloé, she goes out whenever Camille is playing a set around Paris, and the three often travel together to Ibiza and Serbia for festivals.");
   ajout("chloe", "Elle sort avec Camille et Julie quand Camille mixe en région parisienne. Les trois amies partent souvent à Ibiza et en Serbie pour des festivals.", "She goes out with Camille and Julie whenever Camille is playing a set around Paris. The three friends often go to Ibiza and Serbia for festivals.");
 })();
+
+// Nouvelles planches : Julie (pole dance, cheerleader à 20 ans) et Chloé (gymnaste rose bonbon)
+(() => {
+  const S = window.SITE, ju = S.personnages.find(x => x.id === "julie"), jEn = S.personnagesEn.julie, ch = S.personnages.find(x => x.id === "chloe"), cEn = S.personnagesEn.chloe;
+  const add = (p, en, liste) => { liste.forEach(([src, alt, leg, altEn, legEn]) => { p.photos.push({ src, alt, legende: leg }); en.photos = (en.photos || []).concat({ alt: altEn, legende: legEn }); }); };
+  add(ju, jEn, [
+    ["personnages/julie-techno.jpg", "Portrait de Julie au poteau de pole dance, cheveux ondulés, résille noire, collier chaîne", "Julie, pole dance (techno)", "Portrait of Julie at the pole, wavy hair, black fishnet, chain choker", "Julie, pole dance (techno)"],
+    ["personnages/julie-techno-pied.jpg", "Julie en pied au poteau, haut-harnais noir, micro-short vinyle, résille et bottines à plateformes", "Julie, pole dance, en pied", "Julie full length at the pole, black harness top, vinyl micro-shorts, fishnet and platform ankle boots", "Julie, pole dance, full length"],
+    ["personnages/julie-pole.jpg", "Portrait de Julie au poteau, queue de cheval, sourire", "Julie, au poteau", "Portrait of Julie at the pole, ponytail, smiling", "Julie, at the pole"],
+    ["personnages/julie-pole-pied.jpg", "Julie en pied au poteau, brassière et short noirs, chaussures de pole dance transparentes", "Julie, entraînement au poteau", "Julie full length at the pole, black sports bra and shorts, clear pole-dance heels", "Julie, pole training"],
+    ["personnages/julie-cheer.jpg", "Julie à 20 ans en cheerleader, clin d’œil, ruban vert et blanc dans les cheveux", "Julie à 20 ans, cheerleader", "Julie at 20 as a cheerleader, winking, green and white hair bow", "Julie at 20, cheerleader"],
+    ["personnages/julie-cheer-pied.jpg", "Julie à 20 ans en pied en cheerleader, uniforme vert et blanc, pompons levés", "Julie à 20 ans, en pied", "Julie at 20 full length as a cheerleader, green and white uniform, pom-poms raised", "Julie at 20, full length"]
+  ]);
+  add(ch, cEn, [
+    ["personnages/chloe-gym.jpg", "Portrait de Chloé en gymnaste, queue de cheval tressée, ruban rose, paillettes roses", "Chloé, gymnaste rose bonbon", "Portrait of Chloé as a gymnast, braided ponytail, pink bow, pink glitter", "Chloé, bubblegum-pink gymnast"],
+    ["personnages/chloe-gym-pied.jpg", "Chloé en pied en gymnaste, justaucorps rose bonbon à strass, ruban de gymnastique rythmique", "Chloé, gymnaste, en pied", "Chloé full length as a gymnast, bubblegum-pink rhinestone leotard, rhythmic gymnastics ribbon", "Chloé, gymnast, full length"]
+  ]);
+})();
+
+// Origines serbes : Christiane (ancienne mannequin, née Kristina) et Chloé
+(() => {
+  const S = window.SITE, get = id => [S.personnages.find(x => x.id === id), S.personnagesEn[id]];
+  const [c, cEn] = get("christiane"), [h, hEn] = get("chloe");
+  c.infos.push(["Origines", "Serbe, née Kristina Kovačević ; ancienne mannequin"]);
+  cEn.infos = (cEn.infos || []).concat([["Background", "Serbian, born Kristina Kovačević; former model"]]);
+  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
+  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
+  h.infos.push(["Origines", "Franco-serbe"]);
+  hEn.infos = (hEn.infos || []).concat([["Background", "French-Serbian"]]);
+  h.bio.push({ titre: "Franco-serbe.", texte: "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes." });
+  hEn.bio = (hEn.bio || []).concat({ titre: "French-Serbian.", texte: "Her mother is Serbian. When her friends go partying in Serbia, she is the one who shows them around and opens doors." });
+})();

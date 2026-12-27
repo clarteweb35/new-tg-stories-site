@@ -4,12 +4,15 @@
 
 - Family : Mother of Chloé and other children
 - Relationship : Married to Patrick
+- Background : Serbian, born Kristina Kovačević; former model
 
 ## Biography
 
 **Family.** She had Chloé very young, then other children with Patrick.
 
 **Trust.** She has known about Patrick’s secret garden for years and fully respects it.
+
+**Kristina.** A former model of Serbian origin. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane.
 
 Page : https://www.nyxswap.fr/en/personnage/christiane/
 
