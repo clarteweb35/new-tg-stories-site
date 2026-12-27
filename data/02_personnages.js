@@ -870,7 +870,7 @@ window.SITE.personnages = [
         ],
         [
           "Travail",
-          "Dans la même entreprise que Lana"
+          "Chargée de recrutement (RH), dans la même entreprise que Lana"
         ]
       ],
       "bio": [

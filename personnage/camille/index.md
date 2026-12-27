@@ -5,7 +5,7 @@
 - Âge : 32 ans
 - Âge : 32 ans
 - Vit à : Paris
-- Travail : Dans la même entreprise que Lana
+- Travail : Chargée de recrutement (RH), dans la même entreprise que Lana
 
 ## Biographie
 

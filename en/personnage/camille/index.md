@@ -5,7 +5,7 @@
 - Age : 32 years old
 - Age : 32
 - Lives in : Paris
-- Work : At the same company as Lana
+- Work : Recruitment officer (HR), at the same company as Lana
 
 ## Biography
 

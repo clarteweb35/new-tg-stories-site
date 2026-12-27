@@ -908,7 +908,7 @@ window.SITE.personnages = [
         ],
         [
           "Travail",
-          "Dans la même entreprise que Lana"
+          "Chargée de recrutement (RH), dans la même entreprise que Lana"
         ]
       ],
       "bio": [
@@ -1325,7 +1325,7 @@ window.SITE.personnagesEn = {
         ],
         [
           "Work",
-          "At the same company as Lana"
+          "Recruitment officer (HR), at the same company as Lana"
         ]
       ],
       "bio": [

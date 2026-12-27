@@ -307,7 +307,7 @@ window.SITE.personnagesEn = {
         ],
         [
           "Work",
-          "At the same company as Lana"
+          "Recruitment officer (HR), at the same company as Lana"
         ]
       ],
       "bio": [
