@@ -148,6 +148,16 @@ window.SITE.personnages = [
         { src: "personnages/lana-selfie-7.jpg", fr: "Sur la piste avec Lucas", en: "On the dance floor with Lucas" },
         { src: "personnages/lana-selfie-6.jpg", fr: "Au vestiaire avec Théo, Chloé et Lucas", en: "At the cloakroom with Théo, Chloé and Lucas" }
       ] },
+      galerie2: { titre: "Les tenues de Lana", titreEn: "Lana’s outfits", photos: [
+        { src: "personnages/dylan-tenue-1.jpg", fr: "Petite robe noire, boléro blanc et cuissardes vernies", en: "Little black dress, white bolero and patent thigh-high boots" },
+        { src: "personnages/dylan-tenue-2.jpg", fr: "Satin bordeaux et plateformes", en: "Burgundy satin and platforms" },
+        { src: "personnages/dylan-tenue-3.jpg", fr: "Robe violette, fourrure et résille", en: "Purple dress, faux fur and fishnets" },
+        { src: "personnages/dylan-tenue-4.jpg", fr: "Robe rouge, escarpins noirs", en: "Red dress, black pumps" },
+        { src: "personnages/dylan-tenue-5.jpg", fr: "Jean et pull, au naturel", en: "Jeans and jumper, low-key" },
+        { src: "personnages/dylan-tenue-6.jpg", fr: "Robe d’été fleurie", en: "Floral summer dress" },
+        { src: "personnages/dylan-tenue-7.jpg", fr: "Cardigan, robe verte et bottes", en: "Cardigan, green dress and boots" },
+        { src: "personnages/dylan-tenue-8.jpg", fr: "Chemisier satiné et pantalon noir", en: "Satin blouse and black trousers" }
+      ] },
       documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
       autres: [
         { nom: "Théo", age: "34 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",

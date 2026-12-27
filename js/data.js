@@ -186,6 +186,16 @@ window.SITE.personnages = [
         { src: "personnages/lana-selfie-7.jpg", fr: "Sur la piste avec Lucas", en: "On the dance floor with Lucas" },
         { src: "personnages/lana-selfie-6.jpg", fr: "Au vestiaire avec Théo, Chloé et Lucas", en: "At the cloakroom with Théo, Chloé and Lucas" }
       ] },
+      galerie2: { titre: "Les tenues de Lana", titreEn: "Lana’s outfits", photos: [
+        { src: "personnages/dylan-tenue-1.jpg", fr: "Petite robe noire, boléro blanc et cuissardes vernies", en: "Little black dress, white bolero and patent thigh-high boots" },
+        { src: "personnages/dylan-tenue-2.jpg", fr: "Satin bordeaux et plateformes", en: "Burgundy satin and platforms" },
+        { src: "personnages/dylan-tenue-3.jpg", fr: "Robe violette, fourrure et résille", en: "Purple dress, faux fur and fishnets" },
+        { src: "personnages/dylan-tenue-4.jpg", fr: "Robe rouge, escarpins noirs", en: "Red dress, black pumps" },
+        { src: "personnages/dylan-tenue-5.jpg", fr: "Jean et pull, au naturel", en: "Jeans and jumper, low-key" },
+        { src: "personnages/dylan-tenue-6.jpg", fr: "Robe d’été fleurie", en: "Floral summer dress" },
+        { src: "personnages/dylan-tenue-7.jpg", fr: "Cardigan, robe verte et bottes", en: "Cardigan, green dress and boots" },
+        { src: "personnages/dylan-tenue-8.jpg", fr: "Chemisier satiné et pantalon noir", en: "Satin blouse and black trousers" }
+      ] },
       documents: [{ src: "personnages/dylan-carte-fictive.jpg", alt: "Carte d’identité américaine fictive de Dylan Jones, numéro et code-barres masqués, filigrane « généré par IA »", legende: "Carte d’identité fictive de Dylan Jones. Document imaginaire, non valide, généré par IA ; numéro et code-barres masqués." }],
       autres: [
         { nom: "Théo", age: "34 ans", role: "Son frère", photo: "personnages/theo.jpg", alt: "Portrait de Théo, cheveux bruns ondulés, chemise gris-bleu ouverte sur un T-shirt blanc",
@@ -2788,6 +2798,17 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   caEn.photos = (caEn.photos || []).concat(
     { alt: "Portrait of Camille as a DJ, curly glittery hair, extravagant makeup, gold headphones around her neck, big hoop earrings", legende: "Camille, DJ by night" },
     { alt: "Camille full length as a DJ, silver sequin mini-dress, fishnets and dizzying platform boots", legende: "Camille, DJ, full length" });
+})();
+
+// Lana en drag DJ : photos ajoutées à la fiche de Dylan
+(() => {
+  const S = window.SITE, dy = S.personnages.find(x => x.id === "dylan"), dyEn = S.personnagesEn.dylan;
+  dy.photos.push(
+    { src: "personnages/lana-dj.jpg", alt: "Portrait de Lana en drag DJ, longue perruque ondulée brune à reflets blonds, maquillage extravagant, casque doré autour du cou, créoles", legende: "Lana, drag DJ" },
+    { src: "personnages/lana-dj-pied.jpg", alt: "Lana en pied en drag DJ, mini-robe à sequins noirs et dorés, corset, résille et cuissardes vernies", legende: "Lana, drag DJ, en pied" });
+  dyEn.photos = (dyEn.photos || []).concat(
+    { alt: "Portrait of Lana as a drag DJ, long wavy brown wig with blond highlights, extravagant makeup, gold headphones around her neck, hoop earrings", legende: "Lana, drag DJ" },
+    { alt: "Lana full length as a drag DJ, black and gold sequin mini-dress, corset, fishnets and patent thigh-high boots", legende: "Lana, drag DJ, full length" });
 })();
 
 // ----- data/10_cartons.js -----

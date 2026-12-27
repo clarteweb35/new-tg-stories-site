@@ -394,3 +394,14 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
     { alt: "Portrait of Camille as a DJ, curly glittery hair, extravagant makeup, gold headphones around her neck, big hoop earrings", legende: "Camille, DJ by night" },
     { alt: "Camille full length as a DJ, silver sequin mini-dress, fishnets and dizzying platform boots", legende: "Camille, DJ, full length" });
 })();
+
+// Lana en drag DJ : photos ajoutées à la fiche de Dylan
+(() => {
+  const S = window.SITE, dy = S.personnages.find(x => x.id === "dylan"), dyEn = S.personnagesEn.dylan;
+  dy.photos.push(
+    { src: "personnages/lana-dj.jpg", alt: "Portrait de Lana en drag DJ, longue perruque ondulée brune à reflets blonds, maquillage extravagant, casque doré autour du cou, créoles", legende: "Lana, drag DJ" },
+    { src: "personnages/lana-dj-pied.jpg", alt: "Lana en pied en drag DJ, mini-robe à sequins noirs et dorés, corset, résille et cuissardes vernies", legende: "Lana, drag DJ, en pied" });
+  dyEn.photos = (dyEn.photos || []).concat(
+    { alt: "Portrait of Lana as a drag DJ, long wavy brown wig with blond highlights, extravagant makeup, gold headphones around her neck, hoop earrings", legende: "Lana, drag DJ" },
+    { alt: "Lana full length as a drag DJ, black and gold sequin mini-dress, corset, fishnets and patent thigh-high boots", legende: "Lana, drag DJ, full length" });
+})();
