@@ -512,7 +512,7 @@ window.SITE.personnages = [
     },
     {
       "id": "julie",
-      "nom": "Julie",
+      "nom": "Julie Roussel",
       "age": "29 ans",
       "accroche": "La compagne d’Andréa.",
       "vignette": "personnages/julie.jpg",

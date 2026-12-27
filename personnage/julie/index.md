@@ -1,4 +1,4 @@
-# Julie
+# Julie Roussel
 
 > La compagne d’Andréa.
 
@@ -14,7 +14,9 @@
 
 **Portland.** Avant Paris, elle a vécu à Portland, en colocation avec Camille. Les deux amies travaillent aujourd’hui dans la même entreprise.
 
-## Autour de Julie
+**Sportive.** Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène.
+
+## Autour de Julie Roussel
 
 - **Camille** (Son ancienne colocataire) : Elles ont partagé un appartement à Portland. — Aujourd’hui collègues à Paris.
 - **Sofiane** (Son ex) : Barbier à Marseille, ancien comédien. — Ancien compagnon de Julie.

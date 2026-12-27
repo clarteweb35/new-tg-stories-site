@@ -1,4 +1,4 @@
-# Julie
+# Julie Roussel
 
 > Andréa’s partner.
 
@@ -14,7 +14,9 @@
 
 **Portland.** Before Paris, she lived in Portland and shared a flat with Camille. The two friends now work at the same company.
 
-## Around Julie
+**Athletic.** Julie does pole dancing, and she was a cheerleader for a year in the United States. It shows in the way she carries herself: strength, flexibility and no fear of the stage.
+
+## Around Julie Roussel
 
 - **Camille** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
 - **Sofiane** (Her ex) : A barber in Marseille and former actor. — Julie’s former partner.

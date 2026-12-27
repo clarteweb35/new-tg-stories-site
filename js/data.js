@@ -550,7 +550,7 @@ window.SITE.personnages = [
     },
     {
       "id": "julie",
-      "nom": "Julie",
+      "nom": "Julie Roussel",
       "age": "29 ans",
       "accroche": "La compagne d’Andréa.",
       "vignette": "personnages/julie.jpg",
@@ -2809,6 +2809,13 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   dyEn.photos = (dyEn.photos || []).concat(
     { alt: "Portrait of Lana as a drag DJ, long wavy brown wig with blond highlights, extravagant makeup, gold headphones around her neck, hoop earrings", legende: "Lana, drag DJ" },
     { alt: "Lana full length as a drag DJ, black and gold sequin mini-dress, corset, fishnets and patent thigh-high boots", legende: "Lana, drag DJ, full length" });
+})();
+
+// Julie : pole dance et année de cheerleading aux États-Unis
+(() => {
+  const S = window.SITE, ju = S.personnages.find(x => x.id === "julie"), en = S.personnagesEn.julie;
+  ju.bio.push({ titre: "Sportive.", texte: "Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène." });
+  en.bio = (en.bio || []).concat({ titre: "Athletic.", texte: "Julie does pole dancing, and she was a cheerleader for a year in the United States. It shows in the way she carries herself: strength, flexibility and no fear of the stage." });
 })();
 
 // ----- data/10_cartons.js -----

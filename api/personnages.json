@@ -455,7 +455,7 @@
       "id": "julie",
       "image": "https://www.nyxswap.fr/personnages/julie.jpg",
       "fr": {
-        "nom": "Julie",
+        "nom": "Julie Roussel",
         "age": "29 ans",
         "accroche": "La compagne d’Andréa.",
         "infos": {
@@ -466,13 +466,14 @@
         },
         "biographie": [
           "La découverte. Un après-midi, elle rentre plus tôt que prévu avec son collègue Malik et découvre Andréa. Après la surprise, elle demande son prénom et s’assoit pour parler.",
-          "Portland. Avant Paris, elle a vécu à Portland, en colocation avec Camille. Les deux amies travaillent aujourd’hui dans la même entreprise."
+          "Portland. Avant Paris, elle a vécu à Portland, en colocation avec Camille. Les deux amies travaillent aujourd’hui dans la même entreprise.",
+          "Sportive. Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène."
         ],
         "url": "https://www.nyxswap.fr/personnage/julie/",
         "markdown": "https://www.nyxswap.fr/personnage/julie/index.md"
       },
       "en": {
-        "nom": "Julie",
+        "nom": "Julie Roussel",
         "age": "29 years old",
         "accroche": "Andréa’s partner.",
         "infos": {
@@ -483,7 +484,8 @@
         },
         "biographie": [
           "The discovery. One afternoon she comes home early with her colleague Malik and discovers Andréa. After the surprise, she asks her name and sits down to talk.",
-          "Portland. Before Paris, she lived in Portland and shared a flat with Camille. The two friends now work at the same company."
+          "Portland. Before Paris, she lived in Portland and shared a flat with Camille. The two friends now work at the same company.",
+          "Athletic. Julie does pole dancing, and she was a cheerleader for a year in the United States. It shows in the way she carries herself: strength, flexibility and no fear of the stage."
         ],
         "url": "https://www.nyxswap.fr/en/personnage/julie/",
         "markdown": "https://www.nyxswap.fr/en/personnage/julie/index.md"
