@@ -18,6 +18,8 @@
 
 **The trio.** With Camille and Chloé, she goes out whenever Camille is playing a set around Paris, and the three often travel together to Ibiza and Serbia for festivals.
 
+**Her double life.** Julie has a secret garden of her own. For techno nights out with her girlfriends she goes in harness, fishnet and platforms. Andréa has no idea what she wears on those nights.
+
 ## Around Julie Roussel
 
 - **Camille** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.

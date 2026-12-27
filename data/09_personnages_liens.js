@@ -454,3 +454,15 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   h.bio.push({ titre: "Franco-serbe.", texte: "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes." });
   hEn.bio = (hEn.bio || []).concat({ titre: "French-Serbian.", texte: "Her mother is Serbian. When her friends go partying in Serbia, she is the one who shows them around and opens doors." });
 })();
+
+// Chloé teufeuse berlinoise ; Julie, sa double vie
+(() => {
+  const S = window.SITE, get = id => [S.personnages.find(x => x.id === id), S.personnagesEn[id]];
+  const [h, hEn] = get("chloe"), [j, jEn] = get("julie");
+  h.photos.push({ src: "personnages/chloe-teuf.jpg", alt: "Portrait de Chloé en teufeuse, rire franc, brillants sur les pommettes", legende: "Chloé, teufeuse berlinoise" },
+                { src: "personnages/chloe-teuf-pied.jpg", alt: "Chloé en pied en tenue de teufeuse berlinoise : résille, harnais, pantalon cargo et bottes à plateformes", legende: "Chloé, teufeuse, en pied" });
+  hEn.photos = (hEn.photos || []).concat({ alt: "Portrait of Chloé as a raver, laughing, glitter on her cheekbones", legende: "Chloé, Berlin raver" },
+                                        { alt: "Chloé full length in Berlin raver gear: fishnet, harness, cargo trousers and platform boots", legende: "Chloé, raver, full length" });
+  j.bio.push({ titre: "Sa double vie.", texte: "Julie a aussi son jardin secret. Les soirées techno entre copines, elle y va en harnais, résille et plateformes. Andréa ne sait pas comment elle s’habille ces nuits-là." });
+  jEn.bio = (jEn.bio || []).concat({ titre: "Her double life.", texte: "Julie has a secret garden of her own. For techno nights out with her girlfriends she goes in harness, fishnet and platforms. Andréa has no idea what she wears on those nights." });
+})();
