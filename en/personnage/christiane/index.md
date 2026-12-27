@@ -1,4 +1,4 @@
-# Christiane Kovačević
+# Christiane Serpault (née Kristina Kovačević)
 
 > Chloé’s mother and Patrick’s wife.
 
