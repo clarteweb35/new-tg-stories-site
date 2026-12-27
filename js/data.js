@@ -2734,7 +2734,7 @@ window.SITE.sansFusion = ["clement-j-ai-une-proposition"];
 window.SITE.cartons = {
   "dylan-ne-travaille-pas": [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 30, 31, 33, 35],
   "lana-premier-jour-au-bureau": [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48],
-  "elle-est-rentree-plus-tot-v3": [35],
+  "elle-est-rentree-plus-tot-v3": [35, 36, 37, 38],
   "clement-j-ai-une-proposition": [1,2,4,6,8,10,12,14,15,17,19,21,23,25,27,29,31,37,39],
   "lana-et-lucas-californique": [1, 2, 4, 6, 8, 11, 14, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]
 };
@@ -2843,3 +2843,22 @@ window.SITE.bientot = {
     { fr: "Des versions étendues et des coulisses de fabrication.", en: "Extended versions and behind-the-scenes." }
   ]
 };
+
+// ----- data/14_fins.js -----
+// Cartes noires de fin de roman (créées par creer-cartes-fin.js) :
+//   1. liens (Fanvue, MYM, page du roman, YouTube, Instagram)  2. personnages du roman  3. page noire au logo nyxswap
+// `fin: true` : dernière carte, le lecteur n'ajoute pas l'écran de fin générique.
+(() => {
+  const fins = [
+    { id: "elle-est-rentree-plus-tot-v3", debut: 36, fiches: ["andrea", "julie", "malik"] }
+  ];
+  fins.forEach(({ id, debut, fiches }) => {
+    const r = window.SITE.romans.find(x => x.id === id); if (!r) return;
+    const img = k => "romans/" + id + "/" + String(debut + k).padStart(3, "0") + ".jpg";
+    r.planches.push(
+      { image: img(0), alt: "Carte noire : plus d’histoires, de vidéos et de coulisses.", altEn: "Black card: more stories, videos and behind the scenes.", liens: "etendu" },
+      { image: img(1), alt: "Carte noire : les personnages de ce roman.", altEn: "Black card: the characters of this novel.", fiches },
+      { image: img(2), alt: "Carte noire avec le logo Nyxswap.", altEn: "Black card with the Nyxswap logo.", fin: true }
+    );
+  });
+})();

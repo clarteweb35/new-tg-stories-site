@@ -2,7 +2,7 @@
 
 > Une maison vide, un téléphone posé sur la commode, et quelqu’un qui rentre plus tôt que prévu. Roman-photo en 35 planches, version 3, réalisé par IA. Personnages fictifs et adultes.
 
-35 planches. https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/
+38 planches. https://www.nyxswap.fr/histoires/elle-est-rentree-plus-tot-v3/
 
 ## Légendes des planches
 
@@ -41,5 +41,8 @@
 33. Un baiser sur le bord du lit.
 34. Malik fait signe de garder le secret.
 35. Fin.
+36. Carte noire : plus d’histoires, de vidéos et de coulisses.
+37. Carte noire : les personnages de ce roman.
+38. Carte noire avec le logo Nyxswap.
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

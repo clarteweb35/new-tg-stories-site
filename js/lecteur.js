@@ -63,6 +63,8 @@ window.Lecteur = (() => {
     const n = cur.planches.length;
     [idx - 2, idx].forEach(j => { if (j >= 0 && j < n) new Image().src = cur.planches[j].image; });
   }
+  // Pas d'écran de fin générique quand la dernière planche porte déjà les liens (liens) ou est une carte finale (fin)
+  const sansEcranFin = p => !!(p && (p.liens || p.fin));
   // Écran de fin : renvoi vers Fanvue, MYM et YouTube (un bouton n'apparaît que si son adresse est renseignée dans data.js)
   function ecranFin() {
     const S = window.SITE;
@@ -112,7 +114,7 @@ window.Lecteur = (() => {
   }
   function aller(d) {
     if (!cur) return;
-    const total = 1 + cur.planches.length + (cur.planches[cur.planches.length - 1].liens ? 0 : 1), suivant = Math.min(Math.max(idx + d, 0), total - 1), saut = Math.abs(suivant - idx) > 1;
+    const total = 1 + cur.planches.length + (sansEcranFin(cur.planches[cur.planches.length - 1]) ? 0 : 1), suivant = Math.min(Math.max(idx + d, 0), total - 1), saut = Math.abs(suivant - idx) > 1;
     idx = suivant; majCompteur();
     track.scrollTo({ left: idx * largeur(), behavior: saut || reduit ? "auto" : "smooth" });
   }
@@ -121,13 +123,13 @@ window.Lecteur = (() => {
     const b = $("#auto"); b.textContent = on ? tr("⏸ Pause") : tr("▶ Lecture auto"); b.setAttribute("aria-pressed", String(on));
     if (on) timer = setInterval(() => { aller(1); if (idx > cur.planches.length) lecture(false); }, 4000);
   }
-  function ouvrir(roman, bouton, planche = 0) {
+  function ouvrir(roman, bouton, planche) {
     cur = roman; declencheur = bouton || null;
     const n = roman.planches.length;
     idx = planche === undefined ? 0 : Math.min(Math.max(planche | 0, 0), n - 1) + 1;   // sans numéro : page de titre
     $("#lecteur-titre").textContent = roman.titre;
     track.innerHTML = pageTitre(roman) + roman.planches.map((p, i) =>
-      `<figure${(p.liens || p.fiches || p.paysage) ? ` class="${[(p.liens || p.fiches) && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens(p) : ""}${p.fiches ? pageFiches(p) : ""}</figure>`).join("") + (roman.planches[n - 1].liens ? "" : ecranFin());
+      `<figure${(p.liens || p.fiches || p.paysage) ? ` class="${[(p.liens || p.fiches) && "a-liens", p.paysage && "paysage"].filter(Boolean).join(" ")}"` : ""} role="group" aria-roledescription="diapositive" aria-label="${tr("{0} sur {1}", i + 1, n)}"><img ${Math.abs(i + 1 - idx) > 1 ? 'loading="lazy" ' : ""}src="${esc(p.image)}" alt="${esc(tr("Image générée par IA. "))}${esc(p.alt || p.legende)}"><span class="ia-tag-lecteur">${tr("Image générée par IA")}</span>${p.legende ? `<figcaption>${esc(p.legende)}</figcaption>` : ""}${p.liens ? pageLiens(p) : ""}${p.fiches ? pageFiches(p) : ""}</figure>`).join("") + (sansEcranFin(roman.planches[n - 1]) ? "" : ecranFin());
     if ($("#relire")) $("#relire").onclick = () => { lecture(false); aller(1 - idx); };
     fond().forEach(e => { e.inert = true; });
     reader.classList.add("open"); document.body.style.overflow = "hidden";
