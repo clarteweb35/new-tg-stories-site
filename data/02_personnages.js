@@ -602,7 +602,7 @@ window.SITE.personnages = [
     },
     {
       "id": "christiane",
-      "nom": "Christiane",
+      "nom": "Christiane Kovačević",
       "age": "",
       "accroche": "La mère de Chloé et la femme de Patrick.",
       "vignette": "personnages/christine.jpg",

@@ -1,4 +1,4 @@
-# Christiane
+# Christiane Kovačević
 
 > La mère de Chloé et la femme de Patrick.
 

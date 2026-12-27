@@ -640,7 +640,7 @@ window.SITE.personnages = [
     },
     {
       "id": "christiane",
-      "nom": "Christiane",
+      "nom": "Christiane Kovačević",
       "age": "",
       "accroche": "La mère de Chloé et la femme de Patrick.",
       "vignette": "personnages/christine.jpg",
@@ -2891,6 +2891,15 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
                 { src: "personnages/kristina-defile-pied.jpg", alt: "Kristina à 20 ans sur un podium, longue robe noire en satin à fente", legende: "Kristina sur le podium, 1998" });
   en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 as a runway model, sleek bun, large silver hoops", legende: "Kristina, model, 1998" },
                                       { alt: "Kristina at 20 on the runway, long black satin gown with a slit", legende: "Kristina on the runway, 1998" });
+})();
+
+// Kristina en robe de soirée (1998)
+(() => {
+  const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
+  c.photos.push({ src: "personnages/kristina-soiree.jpg", alt: "Portrait de Kristina à 20 ans, chignon souple, longues boucles d’oreilles dorées, regard par-dessus l’épaule", legende: "Kristina en soirée, 1998" },
+                { src: "personnages/kristina-soiree-pied.jpg", alt: "Kristina à 20 ans descendant un escalier de marbre, longue robe de soie vert émeraude dos nu", legende: "Kristina, robe de soirée, 1998" });
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20, loose bun, long gold earrings, looking over her shoulder", legende: "Kristina at a gala, 1998" },
+                                      { alt: "Kristina at 20 coming down a marble staircase in a long open-back emerald silk gown", legende: "Kristina, evening gown, 1998" });
 })();
 
 // ----- data/10_cartons.js -----

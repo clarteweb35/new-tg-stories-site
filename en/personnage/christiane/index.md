@@ -1,4 +1,4 @@
-# Christiane
+# Christiane Kovačević
 
 > Chloé’s mother and Patrick’s wife.
 
