@@ -65,7 +65,7 @@ window.SITE.arbre = {
     {"a":"julie","b":"andrea","cfr":"en couple","cen":"couple","fr":"Julie et Andréa sont en couple.","en":"Julie and Andréa are a couple."},
     {"a":"camille","b":"julie","cfr":"ex-colocataires","cen":"former flatmates","fr":"Camille et Julie ont été colocataires à Portland.","en":"Camille and Julie were flatmates in Portland."},
     {"a":"julie","b":"sofiane","cfr":"ex","cen":"exes","fr":"Sofiane est un ex de Julie.","en":"Sofiane is Julie’s ex."},
-    {"a":"camille","b":"gabriel","cfr":"amour","cen":"love","fr":"Camille et Gabriel s’aiment depuis leur rencontre sur la plage de Pattaya.","en":"Camille and Gabriel have been in love since they met on the beach in Pattaya."},
+    {"a":"camille","b":"gabriel","cfr":"dix jours d’amour","cen":"ten days of love","fr":"Camille et Gabriel vivent dix jours d’amour à Pattaya, puis restent en contact musicalement et artistiquement.","en":"Camille and Gabriel share ten days of love in Pattaya, then stay in touch musically and artistically."},
     {"a":"camille","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Camille et Théo étaient à Pattaya.","en":"Camille and Théo were in Pattaya."},
     {"a":"gabriel","b":"theo","cfr":"Pattaya","cen":"Pattaya","fr":"Gabriel et Théo étaient à Pattaya.","en":"Gabriel and Théo were in Pattaya."},
     {"a":"theo","b":"ploy","cfr":"rencontre","cen":"meeting","fr":"Théo rencontre Ploy à Pattaya.","en":"Théo meets Ploy in Pattaya."},

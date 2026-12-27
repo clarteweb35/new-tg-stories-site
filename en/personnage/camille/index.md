@@ -15,7 +15,7 @@
 
 **Portland.** She lived in Portland, where Julie was her flatmate. When she learns that Dylan comes from the same city, she takes an interest in him straight away.
 
-**Pattaya.** On holiday in Pattaya, she met a quiet man on the beach, with no wig and no make-up: Gabriel. Only at the cabaret did she discover the stage queen. Their love story began there.
+**Pattaya.** On holiday in Pattaya, between sunbathing and flings, she meets a quiet man on the beach, with no wig and no make-up: Gabriel. Only at the cabaret does she discover the stage queen. When she realises he is both, she falls head over heels in love, for ten days. Afterwards they stay in touch, musically and artistically.
 
 **Mild by day, DJ by night.** At the office Camille is the quiet recruitment officer: jeans, trainers, an easy smile. At night she is a DJ who gets whole rooms dancing, in extravagant makeup, glitter and dizzying platforms. Nobody at work suspects a thing.
 
@@ -24,7 +24,7 @@
 ## Around Camille
 
 - **Julie** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
-- **Gabriel** (Her love story) : Met on the beach in Pattaya, out of drag. — She discovered the stage queen later.
+- **Gabriel** (Ten days of love) : Met on the beach in Pattaya, out of drag. — She discovered the stage queen later. They stay in touch artistically.
 - **Théo** (Also in Pattaya) : He was there on that holiday. — Dylan’s brother.
 
 Page : https://www.nyxswap.fr/en/personnage/camille/

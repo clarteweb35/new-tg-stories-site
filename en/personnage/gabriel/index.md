@@ -16,11 +16,11 @@
 
 **Friendships.** With Malik and Lucas, friends from Marseille, he shares a music project.
 
-**Pattaya.** Booked for a show in Pattaya, he met Camille on the beach, out of drag. She fell for the man before discovering the artist.
+**Pattaya.** Booked for a show in Pattaya, he met Camille on the beach, out of drag. She fell for the man before discovering the artist: ten days of love, then they stayed in touch, musically and artistically.
 
 ## Around Gabriel Guyot
 
-- **Camille** (His love story) : Met on the beach in Pattaya. — She loved the man before knowing the artist.
+- **Camille** (Ten days of love) : Met on the beach in Pattaya. — She loved the man before knowing the artist. They stay in touch artistically.
 - **Théo** (Also in Pattaya) : There on the same holiday. — Dylan’s brother.
 
 Page : https://www.nyxswap.fr/en/personnage/gabriel/
