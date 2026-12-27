@@ -505,3 +505,12 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 for her modelling book, loose blonde hair, large silver hoops, freckles", legende: "Kristina, modelling book, 1998" },
                                       { alt: "Kristina at 20 full length for her book, black bodysuit and heels, grey backdrop", legende: "Kristina, book, full length" });
 })();
+
+// Sophie Mitchell : tenues de travail
+(() => {
+  const S = window.SITE, p = S.personnages.find(x => x.id === "sophie-mitchell"), en = S.personnagesEn["sophie-mitchell"];
+  p.photos.push({ src: "personnages/sophie-travail-pied.jpg", alt: "Sophie Mitchell en pied, chemisier bordeaux croisé en satin et pantalon noir, mains sur les hanches", legende: "Sophie Mitchell, tenue de travail" },
+                { src: "personnages/sophie-maquilleuse.jpg", alt: "Sophie Mitchell sous quatre angles, ceinture de pinceaux de maquillage à la taille", legende: "Sophie, maquilleuse, ceinture de pinceaux" });
+  en.photos = (en.photos || []).concat({ alt: "Sophie Mitchell full length, burgundy satin wrap blouse and black trousers, hands on hips", legende: "Sophie Mitchell, work outfit" },
+                                      { alt: "Sophie Mitchell from four angles, makeup brush belt around her waist", legende: "Sophie, makeup artist, brush belt" });
+})();
