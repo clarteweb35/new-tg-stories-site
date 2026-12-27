@@ -2872,6 +2872,18 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   jEn.bio = (jEn.bio || []).concat({ titre: "Her double life.", texte: "Julie has a secret garden of her own. For techno nights out with her girlfriends she goes in harness, fishnet and platforms. Andréa has no idea what she wears on those nights." });
 })();
 
+// Le trio Camille, Julie, Chloé : photos de sortie
+(() => {
+  const S = window.SITE;
+  ["camille", "julie", "chloe"].forEach(id => {
+    const p = S.personnages.find(x => x.id === id), en = S.personnagesEn[id];
+    p.photos.push({ src: "personnages/trio-clubbing.jpg", alt: "Camille, Julie et Chloé enlacées dans un club techno, laser vert et DJ à l’arrière-plan", legende: "Camille, Julie et Chloé en club" },
+                  { src: "personnages/trio-selfie-teuf.jpg", alt: "Selfie de Camille, Julie et Chloé en plein jour dans une free party, cheveux ébouriffés, maquillage qui a coulé", legende: "Au petit matin, après une nuit de fête" });
+    en.photos = (en.photos || []).concat({ alt: "Camille, Julie and Chloé arm in arm in a techno club, green laser and a DJ behind them", legende: "Camille, Julie and Chloé at the club" },
+                                         { alt: "Selfie of Camille, Julie and Chloé in broad daylight at a free party, messy hair, smudged makeup", legende: "The morning after a night of dancing" });
+  });
+})();
+
 // ----- data/10_cartons.js -----
 // Planches sans photo (cartons de texte, écran noir) : jamais proposées par « Au hasard ».
 // À compléter quand on ajoute un roman-photo.
