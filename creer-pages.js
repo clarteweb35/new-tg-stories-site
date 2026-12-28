@@ -212,6 +212,7 @@ ${blocImages}
 <h2>À propos de cette histoire</h2>
 <p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
 ${partageHtml(base + "histoires/" + r.id + "/", r.titre, false)}
+${actionsHtml}
 ${autres ? `<h2>Autres histoires</h2>\n<ul>${autres}</ul>` : ""}
 </main>
 ${pied("../../")}

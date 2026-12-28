@@ -140,6 +140,7 @@ ${actionsHtml}
 ${blocImages}
 <h2>About this story</h2>
 <p>“${e(r.titre)}” is a fictional photo story made with artificial intelligence. The characters are fictional adults. Every page can be read in full. More content on ${lienExt(fanvue, "Fanvue")}.</p>
+${actionsHtml}
 ${autres ? `<h2>Other stories</h2>\n<ul>${autres}</ul>` : ""}
 ${partageHtml(url, r.titre, true)}
 </main>
