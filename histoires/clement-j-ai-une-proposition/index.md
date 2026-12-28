@@ -1,6 +1,6 @@
 # J’ai une proposition (2018)
 
-> Septembre 2018, un mariage dans les vignes près de Lyon. Entre deux plats, Clément glisse à son cousin Adrien : « J’ai une proposition. » Un makeover et un shooting avec une maquilleuse anglaise et un photographe américain, dans un vrai studio de télé. Une journée en 18 scènes, à lire sur téléphone, et une suite à venir : Le retour à Lyon. Personnages fictifs et adultes.
+> Septembre 2018, un mariage dans les vignes près de Lyon. Entre deux plats, Clément glisse à son cousin Adrien : « J’ai une proposition. » Un makeover et un shooting avec une maquilleuse anglaise et son petit ami, photographe américain, dans un vrai studio de télé. Une journée en 18 scènes, à lire sur téléphone, et une suite à venir : Le retour à Lyon. Personnages fictifs et adultes.
 
 50 planches. https://www.nyxswap.fr/histoires/clement-j-ai-une-proposition/
 
@@ -19,7 +19,7 @@
 11. Clément et Adrien marchent au bord des vignes, un verre à la main.
 12. « J’ai une proposition », annonce Clément. Adrien déteste ces mots dans sa bouche.
 13. Clément fait sa proposition à Adrien, au milieu des vignes.
-14. Un stage dans un club, une maquilleuse anglaise, un photographe américain, et Clément en interprète. Adrien cherche le piège. Le piège, c’est lui : il a dit oui. Le vin blanc est coupable.
+14. Un stage dans un club, une maquilleuse anglaise et son petit ami, photographe américain, et Clément en interprète. Adrien cherche le piège. Le piège, c’est lui : il a dit oui. Le vin blanc est coupable.
 15. Clément explique son plan à Adrien, qui lève un sourcil.
 16. Quelques jours plus tard.
 17. Jeudi 4 octobre, 9 h 47. Devant le studio de télé où Clément fait son stage, Adrien a déjà envie de rentrer.

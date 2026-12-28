@@ -105,16 +105,16 @@
       bio: [b("At work.", "Secretary to the head of a Paris company."), b("At the club.", "One night she meets Théo and ends the evening laughing with him, Dylan and Lucas."), b("French-Serbian.", "Her mother is Serbian. When her friends go partying in Serbia, she is the one who guides them and opens doors.")] }
   };
   F.theo = {
-    fr: { infos: [["Âge", "34 ans"], ["Prénom officiel", "Théodore ; « Teddy » pour les anglophones"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"]],
+    fr: { infos: [["Âge", "34 ans"], ["Prénom officiel", "Théodore ; « Teddy » pour les anglophones"], ["Origine", "Portland, Oregon"], ["Vit à", "Paris, depuis 2018"], ["Métier", "Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris"], ["Compagne (2018)", "Sophie Mitchell, maquilleuse"]],
       bio: [
         b("Le grand frère.", "Il a aidé Dylan à s’installer à Paris et le soutient sans réserve : le soir du Californique, il la reconnaît au bar et la serre dans ses bras."),
         b("L’entremetteur.", "C’est lui qui présente Lucas à Lana, sans prévenir ni l’un ni l’autre."),
-        b("Photographe, 2018.", "Il arrive à Paris en 2018 comme photographe. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.")] },
-    en: { infos: [["Age", "34"], ["Official first name", "Théodore; “Teddy” for English speakers"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager in a restaurant in the 11th; a photographer when he first arrived in Paris"]],
+        b("Photographe, 2018.", "Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.")] },
+    en: { infos: [["Age", "34"], ["Official first name", "Théodore; “Teddy” for English speakers"], ["Origin", "Portland, Oregon"], ["Lives in", "Paris, since 2018"], ["Job", "Floor manager in a restaurant in the 11th; a photographer when he first arrived in Paris"], ["Partner (2018)", "Sophie Mitchell, make-up artist"]],
       bio: [
         b("The big brother.", "He helped Dylan settle in Paris and supports him without reservation: the night at the Californique, he recognises her at the bar and hugs her."),
         b("The matchmaker.", "He is the one who introduces Lucas to Lana, without warning either of them."),
-        b("Photographer, 2018.", "He arrives in Paris in 2018 as a photographer. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the shoot he directs at the MEGArama studios. He then settles in Paris and changes careers.")] }
+        b("Photographer, 2018.", "He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the shoot he directs at the MEGArama studios. He then settles in Paris and changes careers.")] }
   };
   F.lucas = {
     fr: { infos: [["Âge", "32 ans"], ["Origine", "Marseille"], ["Métier", "Architecte d’intérieur indépendant"]],
@@ -147,9 +147,9 @@
         b("Bordeaux-Lac.", "At night, Nikki ventures to the big car park of the Bordeaux-Lac exhibition centre, where headlights circle her Saab. Looked at, perhaps desired, she sometimes feels reduced to a silhouette.")] }
   };
   F["sophie-mitchell"] = {
-    fr: { infos: [["Âge", "46 ans (38 ans en 2018)"], ["Origine", "Royaume-Uni"], ["Métier", "Maquilleuse"], ["Cheveux", "Roux, relevés en chignon désordonné"], ["Signe distinctif", "Sa ceinture de maquilleuse, pinceaux et rouges à lèvres"], ["Lieu du shooting (2018)", "Studios MEGArama Productions, Paris"]],
-      bio: [b("Un métier, une passion.", "Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme."), b("Paris, 2018.", "Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane. Le shooting a lieu aux studios MEGArama Productions, à Paris.")] },
-    en: { infos: [["Age", "46 (38 in 2018)"], ["Origin", "United Kingdom"], ["Job", "Make-up artist"], ["Hair", "Red, in a messy bun"], ["Distinguishing feature", "Her make-up belt, brushes and lipsticks"], ["Shoot location (2018)", "MEGArama Productions studios, Paris"]],
-      bio: [b("A job, a passion.", "A British make-up artist, at ease among drag queens and cross-dressers, she greets every transformation with the same enthusiasm."), b("Paris, 2018.", "Clément, an intern at a club, serves as her guide and interpreter; she offers him a makeover and a shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios in Paris.")] }
+    fr: { infos: [["Âge", "46 ans (38 ans en 2018)"], ["Origine", "Royaume-Uni"], ["Métier", "Maquilleuse"], ["Cheveux", "Roux, relevés en chignon désordonné"], ["Signe distinctif", "Sa ceinture de maquilleuse, pinceaux et rouges à lèvres"], ["Compagnon (2018)", "Théo, photographe"], ["Lieu du shooting (2018)", "Studios MEGArama Productions, Paris"]],
+      bio: [b("Un métier, une passion.", "Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme."), b("Paris, 2018.", "Elle arrive à Paris avec son compagnon Théo, de douze ans son cadet. Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane. Le shooting a lieu aux studios MEGArama Productions, à Paris.")] },
+    en: { infos: [["Age", "46 (38 in 2018)"], ["Origin", "United Kingdom"], ["Job", "Make-up artist"], ["Hair", "Red, in a messy bun"], ["Distinguishing feature", "Her make-up belt, brushes and lipsticks"], ["Partner (2018)", "Théo, photographer"], ["Shoot location (2018)", "MEGArama Productions studios, Paris"]],
+      bio: [b("A job, a passion.", "A British make-up artist, at ease among drag queens and cross-dressers, she greets every transformation with the same enthusiasm."), b("Paris, 2018.", "She arrives in Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, serves as her guide and interpreter; she offers him a makeover and a shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios in Paris.")] }
   };
 })();
