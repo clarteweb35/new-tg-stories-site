@@ -22,9 +22,17 @@ const FULL = JSON.parse(JSON.stringify(S));
 const publies = new Set(S.fichesPubliees || []);
 S.romans.forEach(r => S.personnages.forEach(p => { if ((p.histoires || []).includes(r.id) || (p.carrousel || []).some(c => c.roman === r.id)) publies.add(p.id); }));
 if (S.bd && S.bd.fiche) publies.add(S.bd.fiche);
+// Photos publiques d'une fiche : 3 images tirées des histoires publiées du personnage (images du carrousel d'abord, sinon planches espacées de son histoire)
+const photosHistoire = (p, en) => {
+  const out = [], vu = new Set(), titre = r => en ? (((S.en || {}).romans || {})[r.id] || {}).titre || r.titre : r.titre;
+  const ajoute = (r, pl) => { if (out.length < 3 && pl && !vu.has(pl.image)) { vu.add(pl.image); out.push({ src: pl.image, alt: (en && pl.altEn) || pl.alt || p.nom, legende: titre(r) }); } };
+  (p.carrousel || []).forEach(k => { const r = S.romans.find(x => x.id === k.roman); if (r) ajoute(r, r.planches.find(x => x.image === k.image) || { image: k.image, alt: p.nom + " — " + r.titre }); });
+  if (out.length < 3) (p.histoires || []).map(id => S.romans.find(x => x.id === id)).filter(Boolean).forEach(r => { const n = r.planches.length; [0, Math.floor(n / 3), Math.floor(2 * n / 3)].forEach(i => ajoute(r, r.planches[i])); });
+  return out;
+};
 const masques = S.personnages.filter(p => !publies.has(p.id)).map(p => p.id);
-S.personnages = S.personnages.filter(p => publies.has(p.id)).map(p => { const q = Object.assign({}, p); delete q.autres; q.photos = (p.photos || []).slice(0, 3); return q; });
-Object.keys(S.personnagesEn || {}).forEach(id => { if (!publies.has(id)) delete S.personnagesEn[id]; else { delete S.personnagesEn[id].autres; if (S.personnagesEn[id].photos) S.personnagesEn[id].photos = S.personnagesEn[id].photos.slice(0, 3); } });
+S.personnages = S.personnages.filter(p => publies.has(p.id)).map(p => { const q = Object.assign({}, p); delete q.autres; const ph = photosHistoire(p); if (ph.length) { q.photos = ph; q.vignette = ph[0].src; } else q.photos = (p.photos || []).slice(0, 3); return q; });
+Object.keys(S.personnagesEn || {}).forEach(id => { if (!publies.has(id)) delete S.personnagesEn[id]; else { delete S.personnagesEn[id].autres; { const pp = FULL.personnages.find(x => x.id === id), ph = photosHistoire(pp, true); S.personnagesEn[id].photos = ph.length ? ph : (S.personnagesEn[id].photos || []).slice(0, 3); } } });
 S.grille = (S.grille || []).filter(id => publies.has(id));
 ["arbre", "universDossier", "fichesPubliees", "histoiresAVenir"].forEach(k => delete S[k]);
 fs.writeFileSync(path.join(__dirname, "js", "data.js"), "// FICHIER GÉNÉRÉ par creer-pages.js à partir de data/*.js (version PUBLIQUE : sans arbre des relations ni fiches non publiées) : ne pas modifier ici, modifier les fichiers de data/.\nwindow.SITE = " + JSON.stringify(S) + ";\n");

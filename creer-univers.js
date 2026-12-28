@@ -23,6 +23,7 @@ module.exports = (FULL, { base, NOM, e, publies, racine }) => {
     const infos = (p.infos || []).length ? `<dl class="fiche">${p.infos.map(([k, v]) => `<dt>${e(k)}</dt><dd>${e(v)}</dd>`).join("")}</dl>` : "";
     const autres = (p.autres || []).length ? `<h4>Proches</h4><ul>${p.autres.map(x => `<li><strong>${e(x.nom || x.role || "")}</strong>${x.role && x.nom ? " (" + e(x.role) + ")" : ""} : ${e(x.texte || "")}${x.liens ? " <em>" + e(x.liens) + "</em>" : ""}</li>`).join("")}</ul>` : "";
     return `<details id="fiche-${e(p.id)}"><summary><strong>${e(p.nom)}</strong>${p.alias ? " · " + e(p.alias) : ""} <span class="statut${publies.has(p.id) ? " ok" : ""}">${publies.has(p.id) ? "fiche publique" : "fiche non publiée"}</span></summary>
+${publies.has(p.id) ? `<p><a href="${pre}personnage/${e(p.id)}/">→ Voir la fiche publiée</a> · <a href="${pre}en/personnage/${e(p.id)}/">EN</a></p>` : ""}
 <p class="acc">${e(p.accroche || "")}</p>
 <div class="perso-photos">${photos}</div>
 ${histHtml}

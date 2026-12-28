@@ -7,7 +7,7 @@
   "personnages": [
     {
       "id": "andrea",
-      "image": "https://www.nyxswap.fr/personnages/andrea-visage.jpg",
+      "image": "https://www.nyxswap.fr/romans/elle-est-rentree-plus-tot-v3/001.jpg",
       "fr": {
         "nom": "Andréa",
         "age": "28 ans",
@@ -75,7 +75,7 @@
     },
     {
       "id": "patrick",
-      "image": "https://www.nyxswap.fr/personnages/patrick-veste.jpg",
+      "image": "https://www.nyxswap.fr/romans/makeover-patrick/001.jpg",
       "fr": {
         "nom": "Patrick Serpault",
         "age": "54 ans",
@@ -137,7 +137,7 @@
     },
     {
       "id": "dylan",
-      "image": "https://www.nyxswap.fr/personnages/lana-blonde.jpg",
+      "image": "https://www.nyxswap.fr/romans/dylan-ne-travaille-pas/002.jpg",
       "fr": {
         "nom": "Dylan Jones",
         "age": "26 ans",
@@ -193,7 +193,7 @@
     },
     {
       "id": "laurence",
-      "image": "https://www.nyxswap.fr/personnages/laurence.jpg",
+      "image": "https://www.nyxswap.fr/romans/laurence-sous-les-plumes/001.jpg",
       "fr": {
         "nom": "Laurence Moreau",
         "age": "72 ans",
@@ -237,7 +237,7 @@
     },
     {
       "id": "bruno",
-      "image": "https://www.nyxswap.fr/personnages/bruno.jpg",
+      "image": "https://www.nyxswap.fr/romans/laurence-sous-les-plumes/001.jpg",
       "fr": {
         "nom": "Bruno Le Goff",
         "age": "76 ans",
@@ -285,7 +285,7 @@
     },
     {
       "id": "julie",
-      "image": "https://www.nyxswap.fr/personnages/julie.jpg",
+      "image": "https://www.nyxswap.fr/romans/elle-est-rentree-plus-tot-v3/001.jpg",
       "fr": {
         "nom": "Julie Roussel",
         "age": "29 ans",
@@ -329,7 +329,7 @@
     },
     {
       "id": "malik",
-      "image": "https://www.nyxswap.fr/personnages/malik.jpg",
+      "image": "https://www.nyxswap.fr/romans/elle-est-rentree-plus-tot-v3/001.jpg",
       "fr": {
         "nom": "Malik",
         "age": "32 ans",
@@ -367,7 +367,7 @@
     },
     {
       "id": "chloe",
-      "image": "https://www.nyxswap.fr/personnages/chloe-portrait.jpg",
+      "image": "https://www.nyxswap.fr/romans/lana-une-nuit-en-club/001.jpg",
       "fr": {
         "nom": "Chloé Le Goff",
         "age": "26 ans",
@@ -409,7 +409,7 @@
     },
     {
       "id": "theo",
-      "image": "https://www.nyxswap.fr/personnages/theo.jpg",
+      "image": "https://www.nyxswap.fr/romans/lana-une-nuit-en-club/001.jpg",
       "fr": {
         "nom": "Théo Jones",
         "age": "34 ans",
@@ -455,7 +455,7 @@
     },
     {
       "id": "lucas",
-      "image": "https://www.nyxswap.fr/personnages/lucas.jpg",
+      "image": "https://www.nyxswap.fr/romans/lana-une-nuit-en-club/001.jpg",
       "fr": {
         "nom": "Lucas",
         "age": "32 ans",
@@ -491,7 +491,7 @@
     },
     {
       "id": "camille",
-      "image": "https://www.nyxswap.fr/personnages/camille.jpg",
+      "image": "https://www.nyxswap.fr/romans/lana-premier-jour-au-bureau/001.jpg",
       "fr": {
         "nom": "Camille",
         "age": "32 ans",
@@ -539,7 +539,7 @@
     },
     {
       "id": "vidal",
-      "image": "https://www.nyxswap.fr/personnages/vidal.jpg",
+      "image": "https://www.nyxswap.fr/romans/lana-premier-jour-au-bureau/001.jpg",
       "fr": {
         "nom": "M. Vidal",
         "age": "50 ans",
@@ -577,7 +577,7 @@
     },
     {
       "id": "elias",
-      "image": "https://www.nyxswap.fr/personnages/elias.jpg",
+      "image": "https://www.nyxswap.fr/romans/la-fiole-interdite-v2/001.jpg",
       "fr": {
         "nom": "Élias",
         "age": "environ 25 ans",
@@ -661,7 +661,7 @@
     },
     {
       "id": "clement",
-      "image": "https://www.nyxswap.fr/personnages/clement.jpg",
+      "image": "https://www.nyxswap.fr/romans/clement-j-ai-une-proposition/001.jpg",
       "fr": {
         "nom": "Clément",
         "age": "27 ans",
@@ -713,7 +713,7 @@
     },
     {
       "id": "sophie-mitchell",
-      "image": "https://www.nyxswap.fr/personnages/sophie-visage.jpg",
+      "image": "https://www.nyxswap.fr/romans/clement-j-ai-une-proposition/001.jpg",
       "fr": {
         "nom": "Sophie Mitchell",
         "age": "46 ans",
