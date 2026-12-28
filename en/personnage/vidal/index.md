@@ -1,4 +1,4 @@
-# M. Vidal
+# Christophe Vidal
 
 > A calm, even-voiced manager.
 

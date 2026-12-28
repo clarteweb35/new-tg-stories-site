@@ -1,4 +1,4 @@
-# M. Vidal
+# Christophe Vidal
 
 > Le manager au ton posé.
 

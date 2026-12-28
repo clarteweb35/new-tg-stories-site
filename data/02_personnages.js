@@ -897,7 +897,7 @@ window.SITE.personnages = [
     },
     {
       "id": "vidal",
-      "nom": "M. Vidal",
+      "nom": "Christophe Vidal",
       "age": "65 ans",
       "accroche": "Le manager au ton posé.",
       "vignette": "personnages/vidal.jpg",

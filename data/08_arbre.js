@@ -3,7 +3,7 @@ window.SITE.arbre = {
   personnes: [
     {"id":"jeanne","nom":"Jeanne","x":220,"y":60,"photo":"personnages/jeanne.jpg","cadre":[9,20,28],"fiche":"jeanne"},
     {"id":"camille","nom":"Camille","x":380,"y":860,"photo":"personnages/camille.jpg","cadre":[15,10,70],"fiche":"camille"},
-    {"id":"vidal","nom":"M. Vidal","x":540,"y":860,"photo":"personnages/vidal.jpg","cadre":[15,10,70],"fiche":"vidal"},
+    {"id":"vidal","nom":"Christophe Vidal","x":540,"y":860,"photo":"personnages/vidal.jpg","cadre":[15,10,70],"fiche":"vidal"},
     {"id":"marcel","nom":"Marcel I","x":390,"y":60,"photo":"personnages/marcel.jpg","cadre":[35,1,23],"fiche":"marcel"},
     {"id":"marcel-2","nom":"Marcel II","photo":"personnages/marcel-2.jpg","cadre":[34,3,34],"x":560,"y":60,"fiche":"marcel-2"},
     {"id":"marcel-3","nom":"Marcel III","photo":"personnages/marcel-3.jpg","cadre":[31,3,34],"x":730,"y":60,"fiche":"marcel-3"},

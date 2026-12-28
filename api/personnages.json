@@ -495,7 +495,7 @@
       "id": "vidal",
       "image": "https://www.nyxswap.fr/romans/lana-premier-jour-au-bureau/001.jpg",
       "fr": {
-        "nom": "M. Vidal",
+        "nom": "Christophe Vidal",
         "age": "65 ans",
         "accroche": "Le manager au ton posé.",
         "infos": {
@@ -512,7 +512,7 @@
         "markdown": "https://www.nyxswap.fr/personnage/vidal/index.md"
       },
       "en": {
-        "nom": "M. Vidal",
+        "nom": "Christophe Vidal",
         "age": "65 years old",
         "accroche": "A calm, even-voiced manager.",
         "infos": {
