@@ -1,27 +1,22 @@
 # Bruno Le Goff
 
-> An heir, a company founder, and Laurence’s husband.
+> A wealthy young man from Nantes, charming and provocative.
 
-- Age : 76 years old
-- Age : 76
-- Origin : A wealthy family from Nantes
-- Job : Founder of a company headquartered in Paris
-- Relationship : Married to Laurence, after three earlier marriages
-- Family : Father of Chloé and Noé
+- Age : 24 years old in 1974
+- Age : 24 in 1974
+- Origin : Saint-Mars-du-Désert, near Nantes, from a wealthy family
+- Studies : Literature, in Nantes
+- Character : Charming, provocative
 
 ## Biography
 
-**Family.** Great-grandson of Marcel I, grandson of Marcel II, who built the family fortune in transport in Nantes, and son of Marcel III.
+**Where he comes from.** He was born around 1950 in Saint-Mars-du-Désert, near Nantes, into a rich family. He comes from the same village as Laurent.
 
-**Youth.** Charming and provocative, he preferred student parties to classes. Studying literature in Nantes, he met Laurence, his youthful love.
+**His studies.** A literature student in Nantes, he repeats several years: he prefers student parties to classes. That is how he ends up in the same class as Laurent, who is four years younger.
 
-**The company.** He founded his own company, based in Paris. Andréa, Julie and Dylan work there.
+**His character.** Charming, provocative, a real brat. He has bullied Laurent since the day Laurent was born: at university, in the canteen, at the corner shop, in front of everyone.
 
-**Reunion.** In 2019, buying a Paris building for his headquarters brought him back to Laurence. They are now married.
-
-**His son.** Noé has broken off contact with him. It is Laurence who will bring them together again.
-
-**Nantes, 1974.** From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark.
+**Nantes, 1974.** One night, outside the Perroquet Rose, he discovers what Laurent does at night.
 
 Page : https://www.nyxswap.fr/en/personnage/bruno/
 

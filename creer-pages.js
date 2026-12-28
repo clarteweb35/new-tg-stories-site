@@ -31,10 +31,12 @@ const photosHistoire = (p, en) => {
   return out;
 };
 const masques = S.personnages.filter(p => !publies.has(p.id)).map(p => p.id);
-S.personnages = S.personnages.filter(p => publies.has(p.id)).map(p => { const q = Object.assign({}, p); delete q.autres; const ph = photosHistoire(p); if (ph.length) { q.photos = ph; q.vignette = ph[0].src; } else q.photos = (p.photos || []).slice(0, 3); return q; });
-Object.keys(S.personnagesEn || {}).forEach(id => { if (!publies.has(id)) delete S.personnagesEn[id]; else { delete S.personnagesEn[id].autres; { const pp = FULL.personnages.find(x => x.id === id), ph = photosHistoire(pp, true); S.personnagesEn[id].photos = ph.length ? ph : (S.personnagesEn[id].photos || []).slice(0, 3); } } });
+S.personnages = S.personnages.filter(p => publies.has(p.id)).map(p => { const q = Object.assign({}, p); delete q.autres; const fp = (FULL.fichesPubliques || {})[p.id]; if (fp) { Object.assign(q, fp.fr); if (fp.vignette) q.vignette = fp.vignette; return q; }
+  const ph = photosHistoire(p); if (ph.length) { q.photos = ph; q.vignette = ph[0].src; } else q.photos = (p.photos || []).slice(0, 3); return q; });
+Object.keys(S.personnagesEn || {}).forEach(id => { if (!publies.has(id)) delete S.personnagesEn[id]; else if ((FULL.fichesPubliques || {})[id]) { const fe = FULL.fichesPubliques[id].en; delete S.personnagesEn[id].autres; Object.assign(S.personnagesEn[id], fe); }
+  else { delete S.personnagesEn[id].autres; { const pp = FULL.personnages.find(x => x.id === id), ph = photosHistoire(pp, true); S.personnagesEn[id].photos = ph.length ? ph : (S.personnagesEn[id].photos || []).slice(0, 3); } } });
 S.grille = (S.grille || []).filter(id => publies.has(id));
-["arbre", "universDossier", "fichesPubliees", "histoiresAVenir"].forEach(k => delete S[k]);
+["arbre", "fichesPubliques", "universDossier", "fichesPubliees", "histoiresAVenir"].forEach(k => delete S[k]);
 fs.writeFileSync(path.join(__dirname, "js", "data.js"), "// FICHIER GÉNÉRÉ par creer-pages.js à partir de data/*.js (version PUBLIQUE : sans arbre des relations ni fiches non publiées) : ne pas modifier ici, modifier les fichiers de data/.\nwindow.SITE = " + JSON.stringify(S) + ";\n");
 // Fiches non publiées : retirées du site public (pages générées, versions anglaises et miroirs markdown compris)
 masques.forEach(id => ["personnage", "en/personnage"].forEach(d => fs.rmSync(path.join(__dirname, d, id), { recursive: true, force: true })));

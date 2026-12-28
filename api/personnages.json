@@ -237,47 +237,41 @@
     },
     {
       "id": "bruno",
-      "image": "https://www.nyxswap.fr/romans/laurence-sous-les-plumes/001.jpg",
+      "image": "https://www.nyxswap.fr/romans/laurence-sous-les-plumes/038.jpg",
       "fr": {
         "nom": "Bruno Le Goff",
-        "age": "76 ans",
-        "accroche": "Héritier, chef d’entreprise, et mari de Laurence.",
+        "age": "24 ans en 1974",
+        "accroche": "Fils de famille nantais, charmeur et provocateur.",
         "infos": {
-          "Âge": "76 ans",
-          "Origine": "Famille fortunée de Nantes",
-          "Métier": "Fondateur d’une entreprise dont le siège est à Paris",
-          "Situation": "Marié à Laurence, après trois premiers mariages",
-          "Famille": "Père de Chloé et de Noé"
+          "Âge": "24 ans en 1974",
+          "Origine": "Saint-Mars-du-Désert, près de Nantes, dans une famille fortunée",
+          "Études": "Lettres, à Nantes",
+          "Caractère": "Charmeur, provocateur"
         },
         "biographie": [
-          "La famille. Arrière-petit-fils de Marcel I, petit-fils de Marcel II, qui a bâti la fortune familiale dans le transport à Nantes, et fils de Marcel III.",
-          "La jeunesse. Charmeur et provocateur, il préfère les soirées étudiantes aux cours. En lettres, à Nantes, il rencontre Laurence, son amour de jeunesse.",
-          "L’entreprise. Il fonde sa propre entreprise, installée à Paris. Andréa, Julie et Dylan y travaillent.",
-          "Les retrouvailles. En 2019, l’achat d’un immeuble parisien pour son siège le remet sur la route de Laurence. Ils sont désormais mariés.",
-          "Son fils. Noé est en rupture avec lui. C’est Laurence qui permettra leur nouvelle rencontre.",
-          "Nantes, 1974. Originaire du même village que Laurent, il le harcèle depuis le jour de sa naissance, à la fac comme à la supérette. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit."
+          "D’où il vient. Il est né vers 1950 à Saint-Mars-du-Désert, près de Nantes, dans une famille riche. Il vient du même village que Laurent.",
+          "Ses études. Étudiant en lettres à Nantes, il redouble plusieurs fois : il préfère les soirées étudiantes aux cours. C’est ainsi qu’il se retrouve dans la même classe que Laurent, de quatre ans son cadet.",
+          "Son caractère. Charmeur, provocateur, un vrai sale gosse. Il harcèle Laurent depuis le jour de sa naissance : à la fac, à la cantine, à la supérette, devant tout le monde.",
+          "Nantes, 1974. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit."
         ],
         "url": "https://www.nyxswap.fr/personnage/bruno/",
         "markdown": "https://www.nyxswap.fr/personnage/bruno/index.md"
       },
       "en": {
         "nom": "Bruno Le Goff",
-        "age": "76 years old",
-        "accroche": "An heir, a company founder, and Laurence’s husband.",
+        "age": "24 years old in 1974",
+        "accroche": "A wealthy young man from Nantes, charming and provocative.",
         "infos": {
-          "Age": "76",
-          "Origin": "A wealthy family from Nantes",
-          "Job": "Founder of a company headquartered in Paris",
-          "Relationship": "Married to Laurence, after three earlier marriages",
-          "Family": "Father of Chloé and Noé"
+          "Age": "24 in 1974",
+          "Origin": "Saint-Mars-du-Désert, near Nantes, from a wealthy family",
+          "Studies": "Literature, in Nantes",
+          "Character": "Charming, provocative"
         },
         "biographie": [
-          "Family. Great-grandson of Marcel I, grandson of Marcel II, who built the family fortune in transport in Nantes, and son of Marcel III.",
-          "Youth. Charming and provocative, he preferred student parties to classes. Studying literature in Nantes, he met Laurence, his youthful love.",
-          "The company. He founded his own company, based in Paris. Andréa, Julie and Dylan work there.",
-          "Reunion. In 2019, buying a Paris building for his headquarters brought him back to Laurence. They are now married.",
-          "His son. Noé has broken off contact with him. It is Laurence who will bring them together again.",
-          "Nantes, 1974. From the same village as Laurent, he has bullied him since the day Laurent was born, at university and in the corner shop. One night, outside the Perroquet Rose, he finds out what Laurent does after dark."
+          "Where he comes from. He was born around 1950 in Saint-Mars-du-Désert, near Nantes, into a rich family. He comes from the same village as Laurent.",
+          "His studies. A literature student in Nantes, he repeats several years: he prefers student parties to classes. That is how he ends up in the same class as Laurent, who is four years younger.",
+          "His character. Charming, provocative, a real brat. He has bullied Laurent since the day Laurent was born: at university, in the canteen, at the corner shop, in front of everyone.",
+          "Nantes, 1974. One night, outside the Perroquet Rose, he discovers what Laurent does at night."
         ],
         "url": "https://www.nyxswap.fr/en/personnage/bruno/",
         "markdown": "https://www.nyxswap.fr/en/personnage/bruno/index.md"
