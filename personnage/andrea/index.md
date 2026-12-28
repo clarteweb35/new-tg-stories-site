@@ -39,14 +39,6 @@ alias Adrien
 
 **La suite : Le retour à Lyon.** La journée se termine en selfies de groupe. Mais Andréa n’est pas prête pour la suite : Océane s’est trouvée si bien qu’elle veut rentrer à Lyon comme ça, en train. À suivre sur nyxswap.fr.
 
-## Autour de Andréa
-
-- **Julie** (Sa compagne) : Chargée de projet marketing dans l’entreprise fondée par Bruno, à Paris, où elle travaille avec Malik. Elle rentre plus tôt que prévu et découvre Andréa ; après la surprise, elle demande son prénom et s’assoit pour parler. — Compagne d’Adrien. Rentre avec son collègue Malik.
-- **Malik** (Collègue de Julie) : Directeur artistique dans la même entreprise que Julie. Originaire de Marseille, musicien, passionné de photographie. Il l’accompagne ce jour-là et prend la situation avec bienveillance. — Collègue de Julie, qui l’invite à la maison. Il rencontre Andréa le jour même.
-- **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaillent Andréa et Julie. — Employeur d’Andréa et de Julie.
-- **Clément** (Son cousin) : Bilingue, fêtard, c’est lui qui lance le « J’ai une proposition » du mariage de 2018. — Cousin d’Adrien. Devient Océane.
-- **Sophie Mitchell** (La maquilleuse de 2018) : Elle maquille Adrien pour la première fois et fait naître Andréa. — Compagne de Théo.
-
 Page : https://www.nyxswap.fr/personnage/andrea/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

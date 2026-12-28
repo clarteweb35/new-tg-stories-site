@@ -20,11 +20,6 @@
 
 **Sa double vie.** Julie a aussi son jardin secret. Les soirées techno entre copines, elle y va en harnais, résille et plateformes. Andréa ne sait pas comment elle s’habille ces nuits-là.
 
-## Autour de Julie Roussel
-
-- **Camille** (Son ancienne colocataire) : Elles ont partagé un appartement à Portland. — Aujourd’hui collègues à Paris.
-- **Sofiane** (Son ex) : Barbier à Marseille, ancien comédien. — Ancien compagnon de Julie.
-
 Page : https://www.nyxswap.fr/personnage/julie/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

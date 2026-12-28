@@ -23,12 +23,6 @@
 
 **Nantes, 1974.** Originaire du même village que Laurent, il le harcèle depuis le jour de sa naissance, à la fac comme à la supérette. Un soir, devant le Perroquet Rose, il découvre ce que Laurent fait la nuit.
 
-## Autour de Bruno Le Goff
-
-- **Marcel Le Goff (I)** (Son arrière-grand-père) : Soldat de 1914, puis artiste de cabaret à Paris sous le nom de Madeleine. — Père de Marcel II, le grand-père de Bruno.
-- **Marcel Le Goff (II)** (Son grand-père) : Il a fondé la fortune familiale dans le transport à Nantes. — Fils de Marcel I, père de Marcel III.
-- **Marcel Le Goff (III)** (Son père) : Il reprend les affaires familiales dans les années 1970. — Fils de Marcel II, père de Bruno.
-
 Page : https://www.nyxswap.fr/personnage/bruno/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

@@ -20,14 +20,6 @@
 
 **Photographer, 2018.** He arrives in Paris in 2018 as a photographer, with his partner Sophie Mitchell. He doesn’t speak a word of French: Océane, Adrien’s cousin, interprets for him during the photo shoot he directs at the MEGArama studios. He then settles in Paris and changes careers.
 
-## Around Théo Jones
-
-- **Camille** (Met in Pattaya) : His brother Dylan’s colleague. — Met Gabriel on that holiday.
-- **Gabriel** (Also in Pattaya) : There on the same holiday. — Met Camille there.
-- **Ploy Wattana** (The Pattaya encounter) : Costume maker and dancer at the cabaret where Gabriel performs. — He wavers between promising to return and saying goodbye.
-- **Sophie Mitchell** (His partner (2018)) : A British makeup artist, she comes with him to Paris in 2018. — Twelve years older than Théo.
-- **Clément** (His interpreter (2018)) : He interprets for Théo during the shoot, as Océane. — Adrien’s cousin.
-
 Page : https://www.nyxswap.fr/en/personnage/theo/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

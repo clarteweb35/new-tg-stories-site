@@ -23,12 +23,6 @@
 
 **Le trio.** Julie et Chloé viennent à ses sets en région parisienne : les trois sortent ensemble. Elles partent aussi souvent à Ibiza et en Serbie pour des festivals.
 
-## Autour de Camille
-
-- **Julie** (Son ancienne colocataire) : Elles ont partagé un appartement à Portland. — Aujourd’hui collègues à Paris.
-- **Gabriel** (Dix jours d’amour) : Rencontré sur la plage à Pattaya, hors drag. — Elle découvre ensuite la reine de scène. Ils restent en contact artistique.
-- **Théo** (À Pattaya aussi) : Il était là pendant ces vacances. — Frère de Dylan.
-
 Page : https://www.nyxswap.fr/personnage/camille/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

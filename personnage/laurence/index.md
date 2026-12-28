@@ -22,10 +22,6 @@ alias Lady Extravaganza
 
 **2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019.
 
-## Autour de Laurence Moreau
-
-- **Bruno** (Son mari) : Son amour de jeunesse, retrouvé en 2019. — Marié à Laurence.
-
 Page : https://www.nyxswap.fr/personnage/laurence/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

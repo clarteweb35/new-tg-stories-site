@@ -34,10 +34,6 @@
 
 **Ambiance à la maison.** Pragmatique et bienveillante. Il écoute ses playlists des années 80 dans le salon pendant que les ados lèvent les yeux au ciel avec leurs casques sur les oreilles, et il trouve toujours une excuse technique pour vérifier le niveau de l’étagère du couloir juste à côté du tableau de la plage.
 
-## Autour de Patrick Serpault
-
-- **Christiane** (La femme de Patrick) : Mariée à Patrick depuis vingt ans, rencontrée à l’époque où il travaillait sur les chantiers industriels. Dans la confidence depuis des années, elle respecte totalement son jardin secret. — Épouse de Patrick, mère de leurs adolescents et de Chloé.
-
 Page : https://www.nyxswap.fr/personnage/patrick/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

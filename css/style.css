@@ -386,3 +386,11 @@ footer{line-height:1.4}
 .partage-histoire button:hover,.partage-histoire .partage-actions a:hover{border-color:var(--acc)}
 .partage-histoire button[data-partage="copier"]{border-color:var(--acc);color:var(--acc)}
 .partage-histoire .partage-etat{min-height:1.3em;margin:.5rem 0 0;color:var(--acc);font-size:.9rem}
+
+/* Page Univers (non répertoriée) */
+.univers details{margin:.8rem 0;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:.2rem 1rem}
+.univers summary{cursor:pointer;padding:.7rem 0}
+.univers .statut{font-size:.75rem;padding:.1rem .5rem;border:1px solid var(--line);border-radius:999px;color:var(--mut);margin-left:.4rem}
+.univers .statut.ok{color:var(--acc);border-color:var(--acc)}
+.univers .histoires-univers{padding-left:1.2rem}
+.univers .perso-photos{margin:.6rem 0}

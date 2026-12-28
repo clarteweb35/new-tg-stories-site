@@ -17,12 +17,6 @@
 
 **Paris, 2018.** She comes to Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, acts as her guide and interpreter; she offers him a makeover and a photo shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios, in Laurence’s Paris building.
 
-## Around Sophie Mitchell
-
-- **Clément** (Her guide and interpreter) : An intern at a drag club, he translates everything and becomes Océane. — Adrien’s cousin.
-- **Andréa** (Her model) : She turns Adrien into Andréa, with wavy chestnut hair. — Clément’s cousin.
-- **Théo Jones** (Her partner) : An American photographer, he directs the shoot. — Twelve years younger than her.
-
 Page : https://www.nyxswap.fr/en/personnage/sophie-mitchell/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

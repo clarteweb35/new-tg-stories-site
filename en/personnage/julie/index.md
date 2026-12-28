@@ -20,11 +20,6 @@
 
 **Her double life.** Julie has a secret garden of her own. For techno nights out with her girlfriends she goes in harness, fishnet and platforms. Andréa has no idea what she wears on those nights.
 
-## Around Julie Roussel
-
-- **Camille** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
-- **Sofiane** (Her ex) : A barber in Marseille and former actor. — Julie’s former partner.
-
 Page : https://www.nyxswap.fr/en/personnage/julie/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

@@ -23,12 +23,6 @@
 
 **The trio.** Julie and Chloé come to her sets around Paris: the three of them go out together. They also often head off to Ibiza and Serbia for festivals.
 
-## Around Camille
-
-- **Julie** (Her former flatmate) : They shared a flat in Portland. — Now colleagues in Paris.
-- **Gabriel** (Ten days of love) : Met on the beach in Pattaya, out of drag. — She discovered the stage queen later. They stay in touch artistically.
-- **Théo** (Also in Pattaya) : He was there on that holiday. — Dylan’s brother.
-
 Page : https://www.nyxswap.fr/en/personnage/camille/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

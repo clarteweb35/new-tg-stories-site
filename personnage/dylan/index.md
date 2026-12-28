@@ -29,15 +29,6 @@ alias Lana
 
 **Camille.** Sa collègue Camille, chargée de recrutement, l’accueille le premier jour. Derrière le jean et les baskets, elle est DJ la nuit. Elle et Lana sortent ensemble, et Camille fait de Lana une drag DJ.
 
-## Autour de Dylan Jones
-
-- **Théo** (Son frère) : Responsable de salle dans un restaurant du 11e, installé à Paris depuis 2018, d’abord comme photographe. Toujours partant pour une sortie, il a aidé son frère à s’y installer. Il sait que Dylan est homo et transgenre, et le soutient sans réserve : c’est lui qui organise la rencontre avec Lucas, sans le prévenir. — Frère de Dylan, ami de Lucas. Passe la fin de soirée avec Chloé.
-- **Lucas** (L’ami de Théo) : Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo. — Ami de Théo. Rencontre Dylan (Lana) au club.
-- **Chloé** (La rencontre de Théo) : Secrétaire du patron dans l’entreprise où travaille Dylan : elle jongle entre agendas, rendez-vous et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe. — Croisée au club avec Théo. Amie de la fin de soirée de Dylan.
-- **Bruno** (Fondateur de l’entreprise) : Il a fondé l’entreprise où travaille Dylan. Chloé, sa fille, y est secrétaire du patron. — Employeur de Dylan, père de Chloé.
-- **M. Vidal** (Son manager) : Il accueille Lana simplement, par son prénom, et la présente à Camille. — Manager de Lana au bureau.
-- **Camille** (Sa collègue) : Sourire facile, elle apporte un café à Lana puis l’invite à déjeuner. — Accueille Lana au bureau.
-
 Page : https://www.nyxswap.fr/personnage/dylan/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

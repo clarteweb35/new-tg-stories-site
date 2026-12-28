@@ -39,14 +39,6 @@ a.k.a. Adrien
 
 **Next: The Return to Lyon.** The day ends with group selfies. But Andréa isn’t ready for what comes next: Océane looks so good that she wants to travel back to Lyon like this, by train. Coming up on nyxswap.fr.
 
-## Around Andréa
-
-- **Julie** (His partner) : Marketing project manager at the Paris company founded by Bruno, where she works with Malik. She comes home earlier than planned and discovers Andréa; after the shock, she asks for her name and sits down to talk. — Adrien’s partner. Comes home with her colleague Malik.
-- **Malik** (Julie’s colleague) : Art director at the same company as Julie. From Marseille, a musician with a passion for photography. He comes along that day and takes the situation with kindness. — Julie’s colleague, whom she invites over. He meets Andréa the same day.
-- **Bruno** (Company founder) : He founded the company where Andréa and Julie work. — Andréa’s and Julie’s employer.
-- **Clément** (His cousin) : Bilingual and fond of a party, he is the one who says “I have a proposal” at the 2018 wedding. — Adrien’s cousin. Becomes Océane.
-- **Sophie Mitchell** (The 2018 makeup artist) : She makes Adrien up for the first time and brings Andréa to life. — Théo’s partner.
-
 Page : https://www.nyxswap.fr/en/personnage/andrea/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

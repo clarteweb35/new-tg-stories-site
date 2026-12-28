@@ -25,12 +25,6 @@ a.k.a. Océane
 
 **Océane doesn’t want to take it off.** At the end of the shoot, Océane looks so good that she wants to travel back to Lyon like this, by train, with Andréa. Coming up: The Return to Lyon, on nyxswap.fr.
 
-## Around Clément
-
-- **Andréa** (His cousin) : Adrien agrees to go with him to the shoot. He becomes Andréa. — Clément’s cousin.
-- **Sophie Mitchell** (The makeup artist) : She offers him a makeover and a photo shoot. — Théo’s partner.
-- **Théo Jones** (The photographer) : American, he doesn’t speak French: Clément interprets for him. — Sophie’s partner, Dylan’s brother.
-
 Page : https://www.nyxswap.fr/en/personnage/clement/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

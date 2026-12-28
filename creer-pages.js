@@ -15,6 +15,22 @@ if (fs.existsSync(dossierData)) {
 }
 global.window = {}; require("./js/data.js");
 const S = window.SITE, base = S.urlSite, fanvue = S.fanvue;
+// ---------- Univers non répertorié : seul ce qui est publié sort sur le site public ----------
+// FULL = toutes les données (page Univers, voir creer-univers.js). S devient la version PUBLIQUE : fiches des seuls personnages d'une histoire publiée
+// (roman-photo ou BD), sans « proches » ni arbre des relations. js/data.js est réécrit avec cette version publique.
+const FULL = JSON.parse(JSON.stringify(S));
+const publies = new Set(S.fichesPubliees || []);
+S.romans.forEach(r => S.personnages.forEach(p => { if ((p.histoires || []).includes(r.id) || (p.carrousel || []).some(c => c.roman === r.id)) publies.add(p.id); }));
+if (S.bd && S.bd.fiche) publies.add(S.bd.fiche);
+const masques = S.personnages.filter(p => !publies.has(p.id)).map(p => p.id);
+S.personnages = S.personnages.filter(p => publies.has(p.id)).map(p => { const q = Object.assign({}, p); delete q.autres; q.photos = (p.photos || []).slice(0, 3); return q; });
+Object.keys(S.personnagesEn || {}).forEach(id => { if (!publies.has(id)) delete S.personnagesEn[id]; else { delete S.personnagesEn[id].autres; if (S.personnagesEn[id].photos) S.personnagesEn[id].photos = S.personnagesEn[id].photos.slice(0, 3); } });
+S.grille = (S.grille || []).filter(id => publies.has(id));
+["arbre", "universDossier", "fichesPubliees", "histoiresAVenir"].forEach(k => delete S[k]);
+fs.writeFileSync(path.join(__dirname, "js", "data.js"), "// FICHIER GÉNÉRÉ par creer-pages.js à partir de data/*.js (version PUBLIQUE : sans arbre des relations ni fiches non publiées) : ne pas modifier ici, modifier les fichiers de data/.\nwindow.SITE = " + JSON.stringify(S) + ";\n");
+// Fiches non publiées : retirées du site public (pages générées, versions anglaises et miroirs markdown compris)
+masques.forEach(id => ["personnage", "en/personnage"].forEach(d => fs.rmSync(path.join(__dirname, d, id), { recursive: true, force: true })));
+
 const e = s => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const json = o => JSON.stringify(o).replace(/</g, "\\u003c");
 // Toute page HTML reçoit js/menu.js (menu à trois traits) si elle ne l'a pas déjà.
@@ -429,6 +445,9 @@ ${pied(l, preF, "../../personnages.html")}
   }
 }
 
+// ---------- 2b bis. Page Univers non répertoriée (hors sitemap, llms, API) ----------
+const universDossier = require("./creer-univers.js")(FULL, { base, NOM, e, publies, racine: __dirname });
+
 // ---------- 2c. Version anglaise (voir creer-en.js) ----------
 const pagesEn = require("./creer-en.js")(S, { pageListe, listeLd, base, NOM, romans, e, json, ecrire, fanvue, indexFr: index, racine: __dirname });
 
@@ -451,6 +470,7 @@ const pages = [
   ...pagesListe,
   ...pagesEn
 ];
+if (universDossier) console.log("Page Univers non répertoriée : " + base + universDossier + "/ (" + masques.length + " fiches masquées du site public)");
 const resultatIA = require("./generer-ia.js")(S, { base, NOM, romans, e, aujourdhui, DESC_SITE, fanvue, racine: __dirname, pages });
 
 const pagesRgpd = require("./ajouter-rgpd.js")(__dirname); // bandeau de consentement + CSP, sur toutes les pages

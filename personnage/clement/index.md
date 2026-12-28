@@ -25,12 +25,6 @@ alias Océane
 
 **Océane ne veut plus se démaquiller.** À la fin du shooting, Océane se trouve si bien qu’elle veut rentrer à Lyon comme ça, en train, avec Andréa. À suivre : Le retour à Lyon, sur nyxswap.fr.
 
-## Autour de Clément
-
-- **Andréa** (Son cousin) : Adrien accepte de l’accompagner au shooting. Il devient Andréa. — Cousin de Clément.
-- **Sophie Mitchell** (La maquilleuse) : Elle lui propose un makeover et un shooting. — Compagne de Théo.
-- **Théo Jones** (Le photographe) : Américain, il ne parle pas français : Clément lui sert d’interprète. — Compagnon de Sophie, frère de Dylan.
-
 Page : https://www.nyxswap.fr/personnage/clement/
 
 Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).

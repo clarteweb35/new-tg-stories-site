@@ -29,15 +29,6 @@ a.k.a. Lana
 
 **Camille.** Her colleague Camille, a recruitment officer, welcomes her on the first day. Behind the jeans and trainers, she is a DJ at night. She and Lana start dating, and Camille turns Lana into a drag DJ.
 
-## Around Dylan Jones
-
-- **Théo** (His brother) : Floor manager at a restaurant in the 11th arrondissement, in Paris since 2018, at first as a photographer. Always up for a night out, he helped his brother settle in. He knows Dylan is gay and transgender, and supports him fully: it is Théo who sets up the meeting with Lucas, without warning him. — Dylan’s brother, Lucas’s friend. Spends the end of the night with Chloé.
-- **Lucas** (Théo’s friend) : From Marseille and a musician, he is a freelance interior architect: his days go between building sites, quotes and client meetings, his evenings among friends. He meets Dylan one night at a club, introduced by Théo. — Théo’s friend. Meets Dylan (Lana) at the club.
-- **Chloé** (Théo’s date) : Secretary to the boss at the company where Dylan works, juggling diaries, meetings and parties. At the end of the night, she laughs with Théo and poses with Dylan in the group selfie. — Met at the club with Théo. A friend of Dylan’s end of the night.
-- **Bruno** (Company founder) : He founded the company where Dylan works. His daughter Chloé is the boss’s secretary there. — Dylan’s employer, Chloé’s father.
-- **M. Vidal** (His manager) : He welcomes Lana simply, by her first name, and introduces her to Camille. — Lana’s manager at the office.
-- **Camille** (His colleague) : Quick to smile, she brings Lana a coffee and then invites her to lunch. — Welcomes Lana at the office.
-
 Page : https://www.nyxswap.fr/en/personnage/dylan/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).

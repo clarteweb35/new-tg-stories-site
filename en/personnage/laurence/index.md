@@ -22,10 +22,6 @@ a.k.a. Lady Extravaganza
 
 **2018: the studio.** Owner of the building housing the MEGArama studios and of several cabarets, she comes specially to meet Clément and Adrien on the day of their photo shoot. She will sell the building to Bruno in 2019.
 
-## Around Laurence Moreau
-
-- **Bruno** (Her husband) : Her youthful love, found again in 2019. — Married to Laurence.
-
 Page : https://www.nyxswap.fr/en/personnage/laurence/
 
 Work of fiction: fictional adult characters, AI-generated images (Regulation (EU) 2024/1689).
