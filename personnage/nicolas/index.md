@@ -16,13 +16,9 @@
 
 **Nikki.** Il s’est déjà travesti en cachette : une garde-robe rangée dans un sac de randonnée, une perruque de magasin de farces. Nikki est le prénom qu’il se donne. Il ne cherche aucune transition médicale : il veut seulement savoir qui il est quand personne ne regarde.
 
-**Étudiant le jour.** À l’IUT, Nicolas est juste Nicolas. Son chargé de TP de marketing, Patrick, est nantais comme lui ; son camarade Sofiane, du même âge, est dans la même promotion. Personne ne se doute de rien.
+**Étudiant le jour.** À l’IUT, Nicolas est juste Nicolas. Personne ne se doute de rien.
 
 **Bordeaux-Lac.** La nuit, Nikki s’aventure jusqu’au grand parking du parc des expositions de Bordeaux-Lac, où les phares tournent autour de sa Saab. Regardée, désirée peut-être, elle se sent parfois réduite à une silhouette.
-
-**Les trois temps.** L’expérimentation solitaire dans l’appartement, les premières sorties de nuit, puis une féminité plus naturelle et une vraie vie sociale.
-
-**Emma.** Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas.
 
 Page : https://www.nyxswap.fr/personnage/nicolas/
 

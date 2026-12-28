@@ -7,13 +7,6 @@ La fiche de Dylan a désormais son album de sortie : la chambre avant de partir,
 
 Théo, Lucas et Chloé s’invitent sur les photos.
 
-## Les Le Goff, quatre générations
-*2026-12-21*
-
-De Marcel I, soldat de 1914 devenu Madeleine au cabaret, à Bruno, la famille se découvre fiche après fiche.
-
-Marcel II et Marcel III ont maintenant leur portrait.
-
 ## Le blog est ouvert
 *2026-12-21*
 

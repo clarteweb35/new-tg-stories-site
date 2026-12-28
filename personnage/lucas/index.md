@@ -9,9 +9,7 @@
 
 ## Biographie
 
-**La rencontre.** Ami de Théo, il fait la connaissance de Lana un soir dans un club.
-
-**La musique.** Avec Gabriel et Malik, il partage un projet musical.
+**La rencontre.** Ami de Théo, il fait la connaissance de Lana un soir dans un club. Théo les présente ; ils trinquent, dansent côte à côte, puis le slow.
 
 Page : https://www.nyxswap.fr/personnage/lucas/
 

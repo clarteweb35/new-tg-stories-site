@@ -1,22 +1,19 @@
-# Chloé Le Goff
+# Chloé
 
-> A secretary by day, Bruno’s daughter.
+> An executive secretary, French-Serbian.
 
 - Age : 26 years old
 - Age : 26
-- Job : Secretary to the boss at the company founded by Bruno
-- Family : Daughter of Bruno and Christiane, Noé’s half-sister
-- Background : French-Serbian
+- Job : Executive secretary
+- Origins : French-Serbian
 
 ## Biography
 
-**At work.** Her father got her hired as the boss’s secretary.
+**At work.** Secretary to the head of a Paris company.
 
-**At the club.** One evening she meets Théo and ends the night laughing with him, Dylan and Lucas.
+**At the club.** One night she meets Théo and ends the evening laughing with him, Dylan and Lucas.
 
-**The trio.** She goes out with Camille and Julie whenever Camille is playing a set around Paris. The three friends often go to Ibiza and Serbia for festivals.
-
-**French-Serbian.** Her mother is Serbian. When her friends go partying in Serbia, she is the one who shows them around and opens doors.
+**French-Serbian.** Her mother is Serbian. When her friends go partying in Serbia, she is the one who guides them and opens doors.
 
 Page : https://www.nyxswap.fr/en/personnage/chloe/
 

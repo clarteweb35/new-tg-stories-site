@@ -6,21 +6,17 @@ alias Lady Extravaganza
 
 - Âge : 72 ans
 - Âge : 72 ans
-- Vit à : Lyon
-- Métier : Patronne du cabaret L’Extravagance, ancienne scénariste et productrice
-- Situation : Mariée à Bruno
+- Métier : Propriétaire de studios et de plusieurs cabarets, ancienne scénariste et productrice
 
 ## Biographie
 
-**Les débuts.** Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza. Sa transition commence en 1982.
+**Les débuts.** Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza.
 
 **La réussite.** Montée à Paris, elle devient scénariste puis productrice de séries, et construit sa fortune par elle-même.
 
-**Aujourd’hui.** Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade.
-
 **Nantes, 1974.** Étudiant le jour, Laurent Planchais subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
 
-**2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019.
+**2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès saluer Clément et Adrien le jour de leur shooting.
 
 Page : https://www.nyxswap.fr/personnage/laurence/
 

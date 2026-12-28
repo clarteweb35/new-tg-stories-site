@@ -7,13 +7,6 @@ Dylan’s profile now has a night-out album: the bedroom before leaving, the doo
 
 Théo, Lucas and Chloé turn up in the pictures.
 
-## The Le Goffs, four generations
-*2026-12-21*
-
-From Marcel I, a 1914 soldier who became Madeleine on the cabaret stage, down to Bruno, the family unfolds profile by profile.
-
-Marcel II and Marcel III now have their portraits.
-
 ## The blog is open
 *2026-12-21*
 

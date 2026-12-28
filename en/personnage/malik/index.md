@@ -6,13 +6,13 @@
 - Age : 32
 - Origin : Marseille
 - Job : Art director, Julie’s colleague
-- Passions : Music and photography
+- Interests : Music and photography
 
 ## Biography
 
-**The meeting.** He is with Julie the day she discovers Andréa, and takes it kindly.
+**The encounter.** He accompanies Julie the day she discovers Andréa, and takes the situation kindly: he closes the door, then signals to keep it a secret.
 
-**Music.** With Gabriel and Lucas, his friends from Marseille, he shares a music project.
+**His interests.** From Marseille, he loves music and photography.
 
 Page : https://www.nyxswap.fr/en/personnage/malik/
 

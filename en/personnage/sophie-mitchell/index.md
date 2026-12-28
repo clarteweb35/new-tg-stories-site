@@ -5,17 +5,16 @@
 - Age : 46 years old
 - Age : 46 (38 in 2018)
 - Origin : United Kingdom
-- Job : Makeup artist
-- Hair : Red, in a messy updo
-- Trademark : Her makeup belt, with brushes and lipsticks
-- Partner (2018) : Théo, photographer
+- Job : Make-up artist
+- Hair : Red, in a messy bun
+- Distinguishing feature : Her make-up belt, brushes and lipsticks
 - Shoot location (2018) : MEGArama Productions studios, Paris
 
 ## Biography
 
-**A trade, a passion.** A British makeup artist, at ease among drag queens and cross-dressers, she welcomes every transformation with the same enthusiasm.
+**A job, a passion.** A British make-up artist, at ease among drag queens and cross-dressers, she greets every transformation with the same enthusiasm.
 
-**Paris, 2018.** She comes to Paris with her partner Théo, twelve years her junior. Clément, an intern at a club, acts as her guide and interpreter; she offers him a makeover and a photo shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios, in Laurence’s Paris building.
+**Paris, 2018.** Clément, an intern at a club, serves as her guide and interpreter; she offers him a makeover and a shoot, and turns Adrien and Clément into Andréa and Océane. The shoot takes place at the MEGArama Productions studios in Paris.
 
 Page : https://www.nyxswap.fr/en/personnage/sophie-mitchell/
 

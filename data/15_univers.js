@@ -46,3 +46,6 @@ window.SITE.fichesPubliques = {
     }
   }
 };
+
+// Articles de blog masqués du site public (trop révélateurs) ; ils reviendront quand les histoires concernées seront publiées.
+window.SITE.blogMasques = ["les-le-goff"];

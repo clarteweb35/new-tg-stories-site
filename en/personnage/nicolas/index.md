@@ -7,22 +7,18 @@
 - Alias : Nikki
 - Origin : Nantes
 - Lives in : Bordeaux, in his first flat
-- Studies : IUT de Bordeaux (marketing), class of 1999
-- Vehicle : A white Saab 9000 (registered in Loire-Atlantique), a gift for passing his driving test
+- Studies : Bordeaux technical institute (marketing), class of 1999
+- Vehicle : A white Saab 9000 (registered in Loire-Atlantique), a gift for passing his licence
 
 ## Biography
 
-**Arriving in Bordeaux.** Autumn 1999: Nicolas leaves Nantes for the IUT in Bordeaux. For the first time he lives alone, in an 80s building above a crêperie, with the tramway under construction below his windows.
+**Arriving in Bordeaux.** Autumn 1999: Nicolas leaves Nantes for the technical institute in Bordeaux. For the first time he lives alone, in an 80s building above a crêperie, while a tramway is built under his windows.
 
-**Nikki.** He has already crossdressed in secret: a wardrobe kept in a hiking bag, a wig from a joke shop. Nikki is the name he gives himself. He seeks no medical transition: he only wants to know who he is when nobody is looking.
+**Nikki.** He has already cross-dressed in secret: a wardrobe kept in a hiking bag, a joke-shop wig. Nikki is the name he gives himself. He seeks no medical transition: he only wants to know who he is when nobody is looking.
 
-**Student by day.** At the IUT, Nicolas is just Nicolas. His marketing lab instructor, Patrick, is from Nantes like him; his classmate Sofiane, the same age, is in the same year. Nobody suspects a thing.
+**A student by day.** At the institute, Nicolas is just Nicolas. Nobody suspects anything.
 
 **Bordeaux-Lac.** At night, Nikki ventures to the big car park of the Bordeaux-Lac exhibition centre, where headlights circle her Saab. Looked at, perhaps desired, she sometimes feels reduced to a silhouette.
-
-**Three stages.** Solitary experimentation at home, the first nights out, then a more natural femininity and a real social life.
-
-**Emma.** A British Erasmus student enters his life. She is the first to see Nikki, and perhaps the first to see Nicolas.
 
 Page : https://www.nyxswap.fr/en/personnage/nicolas/
 

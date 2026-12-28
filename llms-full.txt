@@ -82,13 +82,6 @@ La fiche de Dylan a désormais son album de sortie : la chambre avant de partir,
 
 Théo, Lucas et Chloé s’invitent sur les photos.
 
-## Les Le Goff, quatre générations
-*2026-12-21*
-
-De Marcel I, soldat de 1914 devenu Madeleine au cabaret, à Bruno, la famille se découvre fiche après fiche.
-
-Marcel II et Marcel III ont maintenant leur portrait.
-
 ## Le blog est ouvert
 *2026-12-21*
 
@@ -517,34 +510,30 @@ alias Adrien
 - Âge : 28 ans
 - Prénom d’usage : Andréa
 - Origine : Lyon
-- Vit à : Paris, dans un grand appartement d’un quartier populaire, avec sa compagne Julie
-- Santé : Maladie de Crohn, diagnostiquée en 2020 (pendant le Covid)
-- Métier : Informaticien dans l’entreprise fondée par Bruno, en télétravail
+- Vit à : Paris, dans un grand appartement d’un quartier populaire
+- Santé : Maladie de Crohn, diagnostiquée en 2020
+- Métier : Informaticien, en télétravail
 - Situation : En couple avec Julie
 - Cheveux : Bruns, courts sur les côtés, plus longs et ondulés sur le dessus (perruque blonde mi-longue pour Andréa)
-- Yeux : Bruns
-- Silhouette : Fine et élancée
 - Style d’Andréa : Chemisier écru, jupe bleu ardoise, ballerines noires, boucles d’oreilles en boules argentées, bracelet fin
 
 ## Biographie
 
 **Origines.** Lyon, entre un père cheminot et une mère couturière : c’est elle qui lui a appris à reconnaître un tissu au toucher.
 
-**Parcours et installation.** Monté à Paris après des études d’informatique, il vit depuis deux ans avec sa compagne Julie dans un grand appartement d’un quartier populaire. Sa chambre lui sert aussi de petit studio pour se filmer.
+**Parcours et installation.** Monté à Paris après des études d’informatique, il vit avec sa compagne Julie dans un grand appartement d’un quartier populaire. Sa chambre lui sert aussi de petit studio pour se filmer.
 
-**Le Crohn.** En 2020, en plein Covid, après des mois de douleurs que personne ne prenait au sérieux, on lui diagnostique la maladie de Crohn : une maladie inflammatoire chronique de l’intestin, qui évolue par poussées imprévisibles entre des périodes de rémission. Douleurs, urgences, fatigue qui écrase tout, traitements lourds : en poussée, le bureau et les transports sont hors de portée. Le confinement avait rendu le télétravail naturel, il l’est resté. De l’extérieur, rien ne se voit, et c’est bien là le problème : « Tu n’as pas l’air malade » est la phrase qu’il entend le plus. Il aimerait qu’on sache que ce n’est ni du stress ni un simple mal de ventre. L’AFA Crohn RCH France informe et soutient les malades et leurs proches.
+**Le Crohn.** En 2020, après des mois de douleurs que personne ne prenait au sérieux, on lui diagnostique la maladie de Crohn : une maladie inflammatoire chronique de l’intestin, qui évolue par poussées imprévisibles. En poussée, le bureau et les transports sont hors de portée ; le télétravail est devenu naturel. De l’extérieur, rien ne se voit : « Tu n’as pas l’air malade » est la phrase qu’il entend le plus. L’AFA Crohn RCH France informe et soutient les malades et leurs proches.
 
-**Ce qu’il fait.** Informaticien dans l’entreprise fondée par Bruno : il développe et dépanne des sites et des applications. Il travaille de chez lui, ce que sa maladie rend nécessaire, et cela lui laisse parfois des après-midi entiers de silence, la maison vide.
+**Ce qu’il fait.** Informaticien : il développe et dépanne des sites et des applications, depuis chez lui. Cela lui laisse parfois des après-midi entiers de silence, la maison vide.
 
 **Double facette.** Adrien, c’est le look décontracté : T-shirt, jogging, casquette, une fine barbichette. Andréa, c’est le visage rasé, la perruque blonde, le maquillage et des tenues plus féminines et soignées. Il se filme pour se voir de l’extérieur, avant de se montrer un jour à d’autres.
 
-**Routine et QG.** Marché du samedi, friperies, café allongé devant l’écran et playlists calmes pendant qu’il travaille. Son QG : la commode de la chambre, d’où son téléphone voit tout.
-
 **Petits travers.** Plie ses vêtements au carré, range toujours la même casquette au même endroit et recommence chaque prise tant que le cadrage n’est pas parfait.
 
-**Vie à deux.** Julie est sa compagne. Elle ne sait rien d’Andréa jusqu’à cet après-midi où elle rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance.
+**L’après-midi où Julie rentre.** Julie rentre plus tôt que prévu, avec son collègue Malik. La découverte est gênante, puis la conversation s’ouvre avec curiosité et bienveillance.
 
-**2018 : le shooting.** Au mariage de sa sœur Manon, son cousin Clément lui glisse : « J’ai une proposition. » Une maquilleuse anglaise, un photographe américain, un studio de télé : Adrien dit oui, et découvre Andréa, en longs cheveux châtain ondulés et smoky eye, huit ans avant de s’y reconnaître seul chez lui.
+**2018 : le shooting.** Au mariage de sa sœur Manon, son cousin Clément lui glisse : « J’ai une proposition. » Une maquilleuse anglaise, un photographe américain, un studio de télé : Adrien dit oui, et découvre Andréa, avec de longs cheveux châtain ondulés et un smoky eye.
 
 **La suite : Le retour à Lyon.** La journée se termine en selfies de groupe. Mais Andréa n’est pas prête pour la suite : Océane s’est trouvée si bien qu’elle veut rentrer à Lyon comme ça, en train. À suivre sur nyxswap.fr.
 
@@ -591,23 +580,13 @@ Source : https://www.nyxswap.fr/personnage/camille/
 - Âge : 32 ans
 - Âge : 32 ans
 - Vit à : Paris
-- Travail : Chargée de recrutement (RH), dans la même entreprise que Lana
-- Orientation : Bisexuelle
-- La nuit : DJ
+- Travail : Chargée de recrutement (RH)
 
 ## Biographie
 
 **Le premier jour.** Sourire facile, elle apporte un café à Lana puis l’invite à déjeuner. La peur recule.
 
-**Portland.** Elle a vécu à Portland, où Julie était sa colocataire. Quand elle apprend que Dylan vient de la même ville, elle s’intéresse tout de suite à lui.
-
-**Pattaya.** En vacances à Pattaya, entre bronzette et aventures, elle rencontre sur la plage un homme calme, sans perruque ni maquillage : Gabriel. C’est au cabaret qu’elle découvre la reine de scène. Quand elle comprend qu’il est les deux, elle en tombe éperdument amoureuse, pour dix jours. Ils restent ensuite en contact, musicalement et artistiquement.
-
-**Sage le jour, DJ la nuit.** Au bureau, Camille est la chargée de recrutement discrète : jean, baskets, sourire facile. La nuit, elle est DJ et fait danser des salles entières, maquillage extravagant, paillettes et plateformes vertigineuses. Personne au travail ne s’en doute.
-
-**Lana.** Bisexuelle, elle tombe sous le charme de Lana. Ils sortent ensemble, et c’est elle qui fait de Lana une drag DJ, assortie à sa propre tenue de scène.
-
-**Le trio.** Julie et Chloé viennent à ses sets en région parisienne : les trois sortent ensemble. Elles partent aussi souvent à Ibiza et en Serbie pour des festivals.
+**Au bureau.** Chargée de recrutement discrète : jean, baskets, sourire facile.
 
 Page : https://www.nyxswap.fr/personnage/camille/
 
@@ -617,23 +596,20 @@ Page : https://www.nyxswap.fr/personnage/camille/
 ---
 Source : https://www.nyxswap.fr/personnage/chloe/
 
-# Chloé Le Goff
+# Chloé
 
-> Secrétaire le jour, fille de Bruno.
+> Secrétaire de direction, franco-serbe.
 
 - Âge : 26 ans
 - Âge : 26 ans
-- Métier : Secrétaire du patron dans l’entreprise fondée par Bruno
-- Famille : Fille de Bruno et de Christiane, demi-sœur de Noé
+- Métier : Secrétaire de direction
 - Origines : Franco-serbe
 
 ## Biographie
 
-**Au travail.** Son père l’a fait embaucher comme secrétaire du dirigeant.
+**Au travail.** Secrétaire du dirigeant d’une entreprise parisienne.
 
 **Au club.** Un soir, elle rencontre Théo et finit la nuit à rire avec lui, Dylan et Lucas.
-
-**Le trio.** Elle sort avec Camille et Julie quand Camille mixe en région parisienne. Les trois amies partent souvent à Ibiza et en Serbie pour des festivals.
 
 **Franco-serbe.** Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes.
 
@@ -687,11 +663,11 @@ Source : https://www.nyxswap.fr/personnage/dylan/
 alias Lana
 
 - Âge : 26 ans
-- Âge : 26 ans (né le 14 mars 2000)
+- Âge : 26 ans
 - Nom d’usage : Dylan JONES (ou Lana)
 - Origine : Portland, Oregon
-- Vit à : Paris, dans un petit studio à Belleville (depuis trois semaines)
-- Métier : Monteur vidéo dans l’entreprise fondée par Bruno, designer de génériques
+- Vit à : Paris, dans un petit studio à Belleville
+- Métier : Monteur vidéo, designer de génériques
 - Famille : Père technicien son, mère professeure d’arts plastiques, frère Théo
 - Cheveux : Mi-longs, bruns, souvent en bataille (perruque blond platine le soir)
 - Yeux : Marron-noisette
@@ -701,15 +677,17 @@ alias Lana
 
 **Origines.** Portland, Oregon. Dylan a grandi entre les librairies indépendantes et les pluies de la côte Pacifique, avec un père technicien son et une mère professeure d’arts plastiques.
 
-**Arrivée à Paris.** Installé il y a trois semaines grâce à un visa vacances-travail prolongé par un contrat de travail, avec le soutien de son frère Théo qui vit à Paris depuis 2018, il habite un petit studio à Belleville.
+**Arrivée à Paris.** Installé depuis peu, avec le soutien de son frère Théo qui vit à Paris, il habite un petit studio à Belleville.
 
-**Ce qu’il fait.** Monteur vidéo et designer de génériques dans l’entreprise fondée par Bruno, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien.
+**Ce qu’il fait.** Monteur vidéo et designer de génériques, à Paris. Il a quitté les États-Unis parce qu’il voulait changer de vie. Les jours de repos, il fait de la retouche photo, du sound design expérimental et du repérage dans l’Est parisien.
 
-**Double facette.** En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule volontiers vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées drag et clubbing alternatives, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre.
+**Double facette.** En journée, il vit en T-shirt gris délavé, cheveux en bataille, café froid sur le bureau et cernes de fin de montage. Le soir ou le week-end, il bascule vers une esthétique beaucoup plus travaillée : maquillage assumé, perruque blond platine, créoles et rouge sombre, pour des soirées clubbing, des performances ou des shootings entre amis à Pigalle et République. Il lui arrive aussi parfois de se vendre.
 
 **Routine et QG.** Grasse matinée quand il n’a pas de rush, balades le long des quais, disquaires du 11e, dîners tardifs au comptoir et sessions de montage nocturnes quand Paris se calme.
 
-**Camille.** Sa collègue Camille, chargée de recrutement, l’accueille le premier jour. Derrière le jean et les baskets, elle est DJ la nuit. Elle et Lana sortent ensemble, et Camille fait de Lana une drag DJ.
+**Une nuit en club.** Lors de sa première sortie en public en Lana, son frère Théo la retrouve au bar et lui présente Lucas.
+
+**Premier jour au bureau.** Lana se rend au bureau pour la première fois : M. Vidal l’accueille et la présente à Camille, avec qui elle déjeune.
 
 Page : https://www.nyxswap.fr/personnage/dylan/
 
@@ -750,18 +728,14 @@ Source : https://www.nyxswap.fr/personnage/julie/
 - Âge : 29 ans
 - Âge : 29 ans
 - Vit à : Paris
-- Métier : Chargée de projet marketing dans l’entreprise fondée par Bruno
+- Métier : Chargée de projet marketing
 - Situation : En couple avec Andréa
 
 ## Biographie
 
 **La découverte.** Un après-midi, elle rentre plus tôt que prévu avec son collègue Malik et découvre Andréa. Après la surprise, elle demande son prénom et s’assoit pour parler.
 
-**Portland.** Avant Paris, elle a vécu à Portland, en colocation avec Camille. Les deux amies travaillent aujourd’hui dans la même entreprise.
-
 **Sportive.** Julie fait du pole dance, et elle a été cheerleader pendant un an aux États-Unis. Cela se voit à sa façon de se tenir : force, souplesse et aucune peur de la scène.
-
-**Le trio.** Avec Camille et Chloé, elle sort quand Camille mixe en région parisienne, et elles partent souvent ensemble à Ibiza et en Serbie pour des festivals.
 
 **Sa double vie.** Julie a aussi son jardin secret. Les soirées techno entre copines, elle y va en harnais, résille et plateformes. Andréa ne sait pas comment elle s’habille ces nuits-là.
 
@@ -781,21 +755,17 @@ alias Lady Extravaganza
 
 - Âge : 72 ans
 - Âge : 72 ans
-- Vit à : Lyon
-- Métier : Patronne du cabaret L’Extravagance, ancienne scénariste et productrice
-- Situation : Mariée à Bruno
+- Métier : Propriétaire de studios et de plusieurs cabarets, ancienne scénariste et productrice
 
 ## Biographie
 
-**Les débuts.** Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza. Sa transition commence en 1982.
+**Les débuts.** Étudiante en lettres à Nantes au début des années 1970, elle monte sur scène au Perroquet Rose sous le nom de Lady Extravaganza.
 
 **La réussite.** Montée à Paris, elle devient scénariste puis productrice de séries, et construit sa fortune par elle-même.
 
-**Aujourd’hui.** Installée à Lyon, mariée à Bruno, son amour de jeunesse, elle dirige L’Extravagance et accompagne Noé vers Jade.
-
 **Nantes, 1974.** Étudiant le jour, Laurent Planchais subit la fac et la ferme familiale. Plusieurs soirs par semaine, il devient Lady Extravaganza, la star du Perroquet Rose, un cabaret de transformistes. Bruno, le garçon du village qui le harcèle depuis toujours, finira par le découvrir.
 
-**2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès rencontrer Clément et Adrien, le jour de leur shooting. Elle vendra l’immeuble à Bruno en 2019.
+**2018 : le studio.** Propriétaire de l’immeuble des studios MEGArama et de plusieurs cabarets, elle vient exprès saluer Clément et Adrien le jour de leur shooting.
 
 Page : https://www.nyxswap.fr/personnage/laurence/
 
@@ -816,9 +786,7 @@ Source : https://www.nyxswap.fr/personnage/lucas/
 
 ## Biographie
 
-**La rencontre.** Ami de Théo, il fait la connaissance de Lana un soir dans un club.
-
-**La musique.** Avec Gabriel et Malik, il partage un projet musical.
+**La rencontre.** Ami de Théo, il fait la connaissance de Lana un soir dans un club. Théo les présente ; ils trinquent, dansent côte à côte, puis le slow.
 
 Page : https://www.nyxswap.fr/personnage/lucas/
 
@@ -840,9 +808,9 @@ Source : https://www.nyxswap.fr/personnage/malik/
 
 ## Biographie
 
-**La rencontre.** Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance.
+**La rencontre.** Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance : il referme la porte, puis fait signe de garder le secret.
 
-**La musique.** Avec Gabriel et Lucas, ses amis de Marseille, il partage un projet musical.
+**Ses passions.** Marseillais, il aime la musique et la photographie.
 
 Page : https://www.nyxswap.fr/personnage/malik/
 
@@ -870,13 +838,9 @@ Source : https://www.nyxswap.fr/personnage/nicolas/
 
 **Nikki.** Il s’est déjà travesti en cachette : une garde-robe rangée dans un sac de randonnée, une perruque de magasin de farces. Nikki est le prénom qu’il se donne. Il ne cherche aucune transition médicale : il veut seulement savoir qui il est quand personne ne regarde.
 
-**Étudiant le jour.** À l’IUT, Nicolas est juste Nicolas. Son chargé de TP de marketing, Patrick, est nantais comme lui ; son camarade Sofiane, du même âge, est dans la même promotion. Personne ne se doute de rien.
+**Étudiant le jour.** À l’IUT, Nicolas est juste Nicolas. Personne ne se doute de rien.
 
 **Bordeaux-Lac.** La nuit, Nikki s’aventure jusqu’au grand parking du parc des expositions de Bordeaux-Lac, où les phares tournent autour de sa Saab. Regardée, désirée peut-être, elle se sent parfois réduite à une silhouette.
-
-**Les trois temps.** L’expérimentation solitaire dans l’appartement, les premières sorties de nuit, puis une féminité plus naturelle et une vraie vie sociale.
-
-**Emma.** Une étudiante britannique en Erasmus entre dans sa vie. Elle est la première à voir Nikki, et peut-être la première à voir Nicolas.
 
 Page : https://www.nyxswap.fr/personnage/nicolas/
 
@@ -895,32 +859,24 @@ Source : https://www.nyxswap.fr/personnage/patrick/
 - Origine : Nantes
 - Vit à : Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage
 - Métier : Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel
-- Famille : Marié à Christiane depuis vingt ans ; des adolescents, et une belle-fille, Chloé
+- Famille : Marié, père d’adolescents
 - Cheveux : Bouclés, un peu clairsemés ; barbe de trois jours
 - Style : T-shirt gris délavé le jour ; robe bordeaux ajustée, collants opaques, bottes hautes en cuir et bijoux dorés le soir
 - Goûts : Playlists rock et synth-pop des années 80, brocantes du dimanche
 
 ## Biographie
 
-**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique. Il a fréquenté le même lycée que M. Vidal.
+**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique.
 
 **Parcours et installation.** Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.
 
 **Ce qu’il fait.** Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis.
 
-**Double facette.** Au quotidien, T-shirt gris délavé, barbe de trois jours, cheveux bouclés un peu clairsemés et pragmatisme calme. Le soir ou le week-end, il assume un registre beaucoup plus affirmé : robe bordeaux ajustée, collants opaques, bottes hautes en cuir, bijoux dorés et rouge à lèvres, pour des soirées privées, des cabarets ou des shootings où il retrouve un autre rapport à l’espace et au regard.
+**Double facette.** Au quotidien, T-shirt gris délavé, barbe de trois jours, cheveux bouclés un peu clairsemés et pragmatisme calme. Le soir ou le week-end, il assume un registre beaucoup plus affirmé : robe bordeaux ajustée, collants opaques, bottes hautes en cuir, bijoux dorés et rouge à lèvres, pour des soirées privées, des cabarets ou des shootings.
 
 **Routine et QG.** Café serré tôt le matin, brocantes du dimanche, apéros tardifs chez des amis et longues playlists rock ou synth-pop des années 80.
 
 **Petits travers.** Garde des vis et des chutes de câble « au cas où » dans trois boîtes différentes, hésite toujours avant de jeter un pot de peinture entamé et passe un temps fou à régler la hauteur de ses cadres.
-
-**Vie de famille.** Marié depuis vingt ans avec Christiane, qu’il a rencontrée à l’époque où il travaillait encore sur les chantiers industriels. Ils ont des adolescents, et Chloé, la fille aînée de Christiane, est sa belle-fille.
-
-**Organisation du quotidien.** La maison tourne autour des emplois du temps du lycée, des entraînements de sport et des repas du soir. Patrick gère les devis, les petits chantiers de rénovation et les imprévus logistiques de la famille sans faire de vagues.
-
-**L’équilibre avec sa double facette.** Christiane est dans la confidence depuis des années et respecte totalement ce jardin secret. Pour les ados, Patrick reste surtout le père en T-shirt gris un peu fatigué qui bricole, râle sur la vaisselle dans l’évier et fait des blagues plates. Il réserve ses sorties en robe bordeaux et bottes en cuir aux week-ends où les enfants sont chez leurs grands-parents ou en soirée chez des amis, afin de garder une séparation claire entre sa vie de père et son espace personnel.
-
-**Ambiance à la maison.** Pragmatique et bienveillante. Il écoute ses playlists des années 80 dans le salon pendant que les ados lèvent les yeux au ciel avec leurs casques sur les oreilles, et il trouve toujours une excuse technique pour vérifier le niveau de l’étagère du couloir juste à côté du tableau de la plage.
 
 Page : https://www.nyxswap.fr/personnage/patrick/
 
@@ -940,14 +896,13 @@ Source : https://www.nyxswap.fr/personnage/sophie-mitchell/
 - Métier : Maquilleuse
 - Cheveux : Roux, relevés en chignon désordonné
 - Signe distinctif : Sa ceinture de maquilleuse, pinceaux et rouges à lèvres
-- Compagnon (2018) : Théo, photographe
 - Lieu du shooting (2018) : Studios MEGArama Productions, Paris
 
 ## Biographie
 
 **Un métier, une passion.** Maquilleuse britannique, à l’aise parmi les drag queens et les travestis, elle accueille chaque transformation avec le même enthousiasme.
 
-**Paris, 2018.** Elle arrive à Paris avec son compagnon Théo, de douze ans son cadet. Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane. Le shooting a lieu aux studios MEGArama Productions, dans l’immeuble parisien de Laurence.
+**Paris, 2018.** Clément, stagiaire dans un club, lui sert de guide et d’interprète ; elle lui propose un makeover et un shooting, et fait d’Adrien et de Clément Andréa et Océane. Le shooting a lieu aux studios MEGArama Productions, à Paris.
 
 Page : https://www.nyxswap.fr/personnage/sophie-mitchell/
 
@@ -967,17 +922,14 @@ Source : https://www.nyxswap.fr/personnage/theo/
 - Origine : Portland, Oregon
 - Vit à : Paris, depuis 2018
 - Métier : Responsable de salle dans un restaurant du 11e ; photographe à son arrivée à Paris
-- Compagne (2018) : Sophie Mitchell, maquilleuse
 
 ## Biographie
 
-**Le grand frère.** Il a aidé Dylan à s’installer à Paris et le soutient sans réserve.
+**Le grand frère.** Il a aidé Dylan à s’installer à Paris et le soutient sans réserve : le soir du Californique, il la reconnaît au bar et la serre dans ses bras.
 
 **L’entremetteur.** C’est lui qui présente Lucas à Lana, sans prévenir ni l’un ni l’autre.
 
-**Pattaya.** Il accompagne Gabriel à Pattaya. Pendant que son ami et Camille tombent amoureux, il remarque Ploy dans les coulisses du cabaret et découvre qu’aimer est autre chose que soutenir son frère.
-
-**Photographe, 2018.** Il arrive à Paris en 2018 comme photographe, avec sa compagne Sophie Mitchell. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.
+**Photographe, 2018.** Il arrive à Paris en 2018 comme photographe. Il ne parle pas un mot de français : Océane, la cousine d’Adrien, lui sert d’interprète pendant le shooting qu’il dirige aux studios MEGArama. Il s’installe ensuite à Paris et change de métier.
 
 Page : https://www.nyxswap.fr/personnage/theo/
 
@@ -994,15 +946,13 @@ Source : https://www.nyxswap.fr/personnage/vidal/
 - Âge : 50 ans
 - Âge : 50 ans
 - Origine : Nantes
-- Métier : Manager de Lana
+- Métier : Manager
 
 ## Biographie
 
-**Nantes.** Il vient de Nantes et a fréquenté le même lycée que Patrick.
+**Nantes.** Il vient de Nantes.
 
 **L’accueil.** Il accueille Lana simplement, par son prénom, et la présente à Camille.
-
-**La formation.** À Lyon, il donne une formation que suit Noé.
 
 Page : https://www.nyxswap.fr/personnage/vidal/
 

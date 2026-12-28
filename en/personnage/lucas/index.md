@@ -9,9 +9,7 @@
 
 ## Biography
 
-**The meeting.** A friend of Théo’s, he meets Lana one evening at a club.
-
-**Music.** He shares a music project with Gabriel and Malik.
+**The meeting.** A friend of Théo’s, he meets Lana one night at a club. Théo introduces them; they toast, dance side by side, then slow-dance.
 
 Page : https://www.nyxswap.fr/en/personnage/lucas/
 

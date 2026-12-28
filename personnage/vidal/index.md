@@ -5,15 +5,13 @@
 - Âge : 50 ans
 - Âge : 50 ans
 - Origine : Nantes
-- Métier : Manager de Lana
+- Métier : Manager
 
 ## Biographie
 
-**Nantes.** Il vient de Nantes et a fréquenté le même lycée que Patrick.
+**Nantes.** Il vient de Nantes.
 
 **L’accueil.** Il accueille Lana simplement, par son prénom, et la présente à Camille.
-
-**La formation.** À Lyon, il donne une formation que suit Noé.
 
 Page : https://www.nyxswap.fr/personnage/vidal/
 

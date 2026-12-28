@@ -10,9 +10,9 @@
 
 ## Biographie
 
-**La rencontre.** Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance.
+**La rencontre.** Il accompagne Julie le jour où elle découvre Andréa, et prend la situation avec bienveillance : il referme la porte, puis fait signe de garder le secret.
 
-**La musique.** Avec Gabriel et Lucas, ses amis de Marseille, il partage un projet musical.
+**Ses passions.** Marseillais, il aime la musique et la photographie.
 
 Page : https://www.nyxswap.fr/personnage/malik/
 

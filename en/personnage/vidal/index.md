@@ -5,15 +5,13 @@
 - Age : 50 years old
 - Age : 50
 - Origin : Nantes
-- Job : Lana’s manager
+- Job : Manager
 
 ## Biography
 
-**Nantes.** He comes from Nantes and went to the same high school as Patrick.
+**Nantes.** He comes from Nantes.
 
-**The welcome.** He welcomes Lana simply, by her name, and introduces her to Camille.
-
-**The course.** In Lyon he gives a training course that Noé attends.
+**The welcome.** He welcomes Lana simply, by her first name, and introduces her to Camille.
 
 Page : https://www.nyxswap.fr/en/personnage/vidal/
 

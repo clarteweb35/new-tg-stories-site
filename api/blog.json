@@ -19,23 +19,6 @@
       }
     },
     {
-      "id": "les-le-goff",
-      "date": "2026-12-21",
-      "titre": "Les Le Goff, quatre générations",
-      "texte": [
-        "De Marcel I, soldat de 1914 devenu Madeleine au cabaret, à Bruno, la famille se découvre fiche après fiche.",
-        "Marcel II et Marcel III ont maintenant leur portrait."
-      ],
-      "url": "https://www.nyxswap.fr/blog.html#les-le-goff",
-      "en": {
-        "titre": "The Le Goffs, four generations",
-        "texte": [
-          "From Marcel I, a 1914 soldier who became Madeleine on the cabaret stage, down to Bruno, the family unfolds profile by profile.",
-          "Marcel II and Marcel III now have their portraits."
-        ]
-      }
-    },
-    {
       "id": "bienvenue",
       "date": "2026-12-21",
       "titre": "Le blog est ouvert",
