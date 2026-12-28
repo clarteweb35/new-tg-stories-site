@@ -163,7 +163,7 @@ window.SITE.personnages.push({
   ],
   histoires: [], carrousel: [],
   autres: [
-    { nom: "Patrick", role: "Chargé de TP de marketing", texte: "27 ans en 1999, nantais comme Nicolas. Une parenthèse avant son retour à la maintenance industrielle.", liens: "Enseigne à Nicolas à l’IUT." },
+    { nom: "Patrick", role: "Chargé de TP de marketing", texte: "38 ans en 1999, nantais comme Nicolas. Une parenthèse avant son retour à la maintenance industrielle.", liens: "Enseigne à Nicolas à l’IUT." },
     { nom: "Sofiane", role: "Camarade de promotion", texte: "Du même âge que Nicolas, étudiant à l’IUT de Bordeaux.", liens: "Ami de Nicolas, sans rien savoir de Nikki." },
     { nom: "Emma", role: "Étudiante Erasmus", texte: "Jeune Britannique, ancienne lauréate d’un concours de transformistes.", liens: "Attirée par Nicolas." },
     { nom: "Petra", role: "L’amie d’Emma", photo: "personnages/petra.jpg", alt: "Portrait de Petra, tresses fines relevées, grandes créoles dorées, grand sourire", texte: "Britannique d’origine caribéenne, trans, très grande et très mince, amie proche d’Emma.", liens: "Guide Nikki dans ses premières sorties." },
@@ -447,8 +447,8 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   const [c, cEn] = get("christiane"), [h, hEn] = get("chloe");
   c.infos.push(["Origines", "Serbe, née Kristina Kovačević ; ancienne mannequin"]);
   cEn.infos = (cEn.infos || []).concat([["Background", "Serbian, born Kristina Kovačević; former model"]]);
-  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe, elle défilait à Paris à la fin des années 1990. Sa grossesse, très jeune, a mis un terme à sa carrière. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
-  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin, she walked the runways in Paris in the late 1990s. Her pregnancy, very young, put an end to her career. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
+  c.bio = (c.bio || []).concat({ titre: "Kristina.", texte: "Ancienne mannequin, d’origine serbe, elle défilait à Paris vers 1990. Sa grossesse, très jeune, a mis un terme à sa carrière. Son nom de naissance est Kristina Kovačević ; en France, tout le monde l’appelle Christiane." });
+  cEn.bio = (cEn.bio || []).concat({ titre: "Kristina.", texte: "A former model of Serbian origin, she walked the runways in Paris around 1990. Her pregnancy, very young, put an end to her career. Her birth name is Kristina Kovačević; in France, everyone calls her Christiane." });
   h.infos.push(["Origines", "Franco-serbe"]);
   hEn.infos = (hEn.infos || []).concat([["Background", "French-Serbian"]]);
   h.bio.push({ titre: "Franco-serbe.", texte: "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes." });
@@ -479,30 +479,30 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   });
 })();
 
-// Kristina jeune, mannequin de défilé (1998)
+// Kristina jeune, mannequin de défilé (vers 1990)
 (() => {
   const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
-  c.photos.push({ src: "personnages/kristina-defile.jpg", alt: "Portrait de Kristina à 20 ans en mannequin de défilé, chignon lisse, grands anneaux argentés", legende: "Kristina, mannequin, 1998" },
-                { src: "personnages/kristina-defile-pied.jpg", alt: "Kristina à 20 ans sur un podium, longue robe noire en satin à fente", legende: "Kristina sur le podium, 1998" });
-  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 as a runway model, sleek bun, large silver hoops", legende: "Kristina, model, 1998" },
-                                      { alt: "Kristina at 20 on the runway, long black satin gown with a slit", legende: "Kristina on the runway, 1998" });
+  c.photos.push({ src: "personnages/kristina-defile.jpg", alt: "Portrait de Kristina à 20 ans en mannequin de défilé, chignon lisse, grands anneaux argentés", legende: "Kristina, mannequin, vers 1990" },
+                { src: "personnages/kristina-defile-pied.jpg", alt: "Kristina à 20 ans sur un podium, longue robe noire en satin à fente", legende: "Kristina sur le podium, vers 1990" });
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 as a runway model, sleek bun, large silver hoops", legende: "Kristina, model, c. 1990" },
+                                      { alt: "Kristina at 20 on the runway, long black satin gown with a slit", legende: "Kristina on the runway, c. 1990" });
 })();
 
-// Kristina en robe de soirée (1998)
+// Kristina en robe de soirée (vers 1990)
 (() => {
   const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
-  c.photos.push({ src: "personnages/kristina-soiree.jpg", alt: "Portrait de Kristina à 20 ans, chignon souple, longues boucles d’oreilles dorées, regard par-dessus l’épaule", legende: "Kristina en soirée, 1998" },
-                { src: "personnages/kristina-soiree-pied.jpg", alt: "Kristina à 20 ans descendant un escalier de marbre, longue robe de soie vert émeraude dos nu", legende: "Kristina, robe de soirée, 1998" });
-  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20, loose bun, long gold earrings, looking over her shoulder", legende: "Kristina at a gala, 1998" },
-                                      { alt: "Kristina at 20 coming down a marble staircase in a long open-back emerald silk gown", legende: "Kristina, evening gown, 1998" });
+  c.photos.push({ src: "personnages/kristina-soiree.jpg", alt: "Portrait de Kristina à 20 ans, chignon souple, longues boucles d’oreilles dorées, regard par-dessus l’épaule", legende: "Kristina en soirée, vers 1990" },
+                { src: "personnages/kristina-soiree-pied.jpg", alt: "Kristina à 20 ans descendant un escalier de marbre, longue robe de soie vert émeraude dos nu", legende: "Kristina, robe de soirée, vers 1990" });
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20, loose bun, long gold earrings, looking over her shoulder", legende: "Kristina at a gala, c. 1990" },
+                                      { alt: "Kristina at 20 coming down a marble staircase in a long open-back emerald silk gown", legende: "Kristina, evening gown, c. 1990" });
 })();
 
-// Kristina, book de studio (1998)
+// Kristina, book de studio (vers 1990)
 (() => {
   const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
-  c.photos.push({ src: "personnages/kristina-book.jpg", alt: "Portrait de Kristina à 20 ans pour son book, cheveux blonds lâchés, grands anneaux argentés, taches de rousseur", legende: "Kristina, book, 1998" },
+  c.photos.push({ src: "personnages/kristina-book.jpg", alt: "Portrait de Kristina à 20 ans pour son book, cheveux blonds lâchés, grands anneaux argentés, taches de rousseur", legende: "Kristina, book, vers 1990" },
                 { src: "personnages/kristina-book-pied.jpg", alt: "Kristina à 20 ans en pied pour son book, body noir et escarpins, fond gris", legende: "Kristina, book, en pied" });
-  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 for her modelling book, loose blonde hair, large silver hoops, freckles", legende: "Kristina, modelling book, 1998" },
+  en.photos = (en.photos || []).concat({ alt: "Portrait of Kristina at 20 for her modelling book, loose blonde hair, large silver hoops, freckles", legende: "Kristina, modelling book, c. 1990" },
                                       { alt: "Kristina at 20 full length for her book, black bodysuit and heels, grey backdrop", legende: "Kristina, book, full length" });
 })();
 
@@ -513,4 +513,55 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
                 { src: "personnages/sophie-maquilleuse.jpg", alt: "Sophie Mitchell sous quatre angles, ceinture de pinceaux de maquillage à la taille", legende: "Sophie, maquilleuse, ceinture de pinceaux" });
   en.photos = (en.photos || []).concat({ alt: "Sophie Mitchell full length, burgundy satin wrap blouse and black trousers, hands on hips", legende: "Sophie Mitchell, work outfit" },
                                       { alt: "Sophie Mitchell from four angles, makeup brush belt around her waist", legende: "Sophie, makeup artist, brush belt" });
+})();
+
+// Christiane : mère célibataire à Saint-Nazaire, elle rencontre Patrick puis l’épouse
+(() => {
+  const S = window.SITE, c = S.personnages.find(x => x.id === "christiane"), en = S.personnagesEn.christiane;
+  c.bio.push({ titre: "Patrick.", texte: "Mère célibataire à Saint-Nazaire au début des années 1990, elle est cliente et amie d’une coiffeuse du quartier. C’est là qu’elle rencontre Patrick. Ils sortent ensemble, puis se marient." });
+  en.bio = (en.bio || []).concat({ titre: "Patrick.", texte: "A single mother in Saint-Nazaire in the early 1990s, she is a client and friend of a local hairdresser. That is where she meets Patrick. They start going out, and later marry." });
+})();
+
+// ===== Roman-photo « Nadine, la voisine (1991) » : Nadine (nouvelle fiche), Patrick et Christophe Vidal en 1991 =====
+(() => {
+  const S = window.SITE, ID = "patrick-nadine-1991";
+  const pa = S.personnages.find(x => x.id === "patrick"), paEn = S.personnagesEn.patrick;
+  const vi = S.personnages.find(x => x.id === "vidal"), viEn = S.personnagesEn.vidal;
+  S.personnages.push({
+    id: "nadine", nom: "Nadine", age: "34 ans en 1991", accroche: "La coiffeuse du palier d’en face.",
+    vignette: "personnages/nadine.jpg",
+    photos: [
+      { src: "personnages/nadine.jpg", alt: "Portrait de Nadine, cheveux auburn permanentés, créoles dorées, sourire chaleureux", legende: "Nadine" },
+      { src: "personnages/nadine-pied.jpg", alt: "Nadine en pied, blouse noire de coiffeuse, peigne et ciseaux dans la poche", legende: "En blouse de coiffeuse" }
+    ],
+    infos: [["Âge", "34 ans en 1991"], ["Métier", "Coiffeuse"], ["Vit à", "Saint-Nazaire (en 1991)"], ["Voisin", "Patrick, juste en face sur le palier"]],
+    bio: [
+      { titre: "La voisine.", texte: "Coiffeuse, elle habite en face de Patrick, sur le même palier. Bienveillante et malicieuse, elle ramasse le foulard tombé de son carton sans lui faire honte." },
+      { titre: "Chez elle.", texte: "Un studio chaleureux aux murs roses fleuris, avec une coiffeuse à miroir, des têtes à perruques et un coin café." }
+    ],
+    histoires: [ID], carrousel: [], autres: []
+  });
+  S.personnagesEn.nadine = {
+    accroche: "The hairdresser across the landing.", age: "34 in 1991",
+    photos: [
+      { alt: "Portrait of Nadine, permed auburn hair, gold hoop earrings, warm smile", legende: "Nadine" },
+      { alt: "Nadine full length, black hairdresser’s smock, comb and scissors in the pocket", legende: "In her hairdresser’s smock" }
+    ],
+    infos: [["Age", "34 in 1991"], ["Job", "Hairdresser"], ["Lives in", "Saint-Nazaire (in 1991)"], ["Neighbour", "Patrick, right across the landing"]],
+    bio: [
+      { titre: "The neighbour.", texte: "A hairdresser, she lives across from Patrick on the same landing. Kind and mischievous, she picks up the scarf that fell out of his box without making him feel ashamed." },
+      { titre: "At home.", texte: "A cosy studio with flowery pink wallpaper, a dressing table with a lit mirror, wig heads and a coffee corner." }
+    ],
+    autres: []
+  };
+  S.grille.push("nadine");
+  pa.histoires = (pa.histoires || []).concat(ID); vi.histoires = (vi.histoires || []).concat(ID);
+  pa.photos.push({ src: "personnages/patrick-1991.jpg", alt: "Patrick à 30 ans au volant de sa Renault 5, veste en jean, cheveux bouclés", legende: "Patrick en 1991" });
+  paEn.photos = (paEn.photos || []).concat({ alt: "Patrick at 30 at the wheel of his Renault 5, denim jacket, curly hair", legende: "Patrick in 1991" });
+  pa.bio.push({ titre: "Saint-Nazaire, 1991.", texte: "À 30 ans, il reprend des études (BTS de maintenance industrielle) et emménage dans un studio de Saint-Nazaire. Le jour de son arrivée, il croise sa voisine Nadine, coiffeuse, sur le palier." });
+  paEn.bio = (paEn.bio || []).concat({ titre: "Saint-Nazaire, 1991.", texte: "At 30, he goes back to school (industrial maintenance diploma) and moves into a studio in Saint-Nazaire. On the day he arrives, he runs into his neighbour Nadine, a hairdresser, on the landing." });
+  vi.photos.push({ src: "personnages/vidal-1991.jpg", alt: "Christophe Vidal à 30 ans, cheveux bruns courts, tee-shirt beige, en classe", legende: "Christophe, en 1991" });
+  viEn.photos = (viEn.photos || []).concat({ alt: "Christophe Vidal at 30, short dark hair, beige T-shirt, in class", legende: "Christophe, in 1991" });
+  vi.bio.push({ titre: "Christophe, 1991.", texte: "Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe." });
+  viEn.bio = (viEn.bio || []).concat({ titre: "Christophe, 1991.", texte: "A schoolmate of Patrick’s from Nantes, he also goes back to school in Saint-Nazaire. They sit side by side in class." });
 })();

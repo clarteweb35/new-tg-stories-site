@@ -72,10 +72,10 @@
       "image": "https://www.nyxswap.fr/romans/makeover-patrick/001.jpg",
       "fr": {
         "nom": "Patrick Serpault",
-        "age": "54 ans",
+        "age": "65 ans",
         "accroche": "Artisan le jour, bordeaux le week-end.",
         "infos": {
-          "Âge": "54 ans",
+          "Âge": "65 ans",
           "Origine": "Nantes",
           "Vit à": "Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage",
           "Métier": "Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel",
@@ -85,8 +85,9 @@
           "Goûts": "Playlists rock et synth-pop des années 80, brocantes du dimanche"
         },
         "biographie": [
-          "Origines. Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique.",
-          "Parcours et installation. Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.",
+          "Origines. Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique. Il travaille d’abord sur les chantiers navals nantais, jusqu’à leur fermeture.",
+          "Saint-Nazaire, 1991. À 30 ans, il reprend des études (BTS de maintenance industrielle) et emménage dans un studio de Saint-Nazaire. Le jour de son arrivée, il croise sa voisine Nadine, coiffeuse, sur le palier.",
+          "Parcours et installation. Technicien de maintenance dans l’industrie, il se reconvertit ensuite dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.",
           "Ce qu’il fait. Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis.",
           "Double facette. Au quotidien, T-shirt gris délavé, barbe de trois jours, cheveux bouclés un peu clairsemés et pragmatisme calme. Le soir ou le week-end, il assume un registre beaucoup plus affirmé : robe bordeaux ajustée, collants opaques, bottes hautes en cuir, bijoux dorés et rouge à lèvres, pour des soirées privées, des cabarets ou des shootings.",
           "Routine et QG. Café serré tôt le matin, brocantes du dimanche, apéros tardifs chez des amis et longues playlists rock ou synth-pop des années 80.",
@@ -97,10 +98,10 @@
       },
       "en": {
         "nom": "Patrick Serpault",
-        "age": "54 years old",
+        "age": "65 years old",
         "accroche": "Craftsman by day, burgundy at the weekend.",
         "infos": {
-          "Age": "54",
+          "Age": "65",
           "Origin": "Nantes",
           "Lives in": "A bright through-flat at the end of a hallway decorated with a beach painting",
           "Job": "Jack-of-all-trades craftsman (light renovation, fitting out), occasional stage manager",
@@ -110,8 +111,9 @@
           "Tastes": "80s rock and synth-pop playlists, Sunday flea markets"
         },
         "biographie": [
-          "Origins. Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast.",
-          "Career and home. A former industrial maintenance technician who retrained in light renovation and fitting out. He now lives in a bright through-flat at the end of a hallway where a beach painting reminds him of his bearings.",
+          "Origins. Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast. He first works at the Nantes shipyards, until they close.",
+          "Saint-Nazaire, 1991. At 30, he goes back to school (industrial maintenance diploma) and moves into a studio in Saint-Nazaire. On the day he arrives, he runs into his neighbour Nadine, a hairdresser, on the landing.",
+          "Career and home. An industrial maintenance technician, he later retrained in light renovation and fitting out. He now lives in a bright through-flat at the end of a hallway where a beach painting reminds him of his bearings.",
           "What he does. A jack-of-all-trades craftsman and occasional stage manager for shoots, exhibitions or private receptions. During the week he handles quotes, small jobs and no-fuss repairs.",
           "Two sides. Day to day: washed-out grey T-shirt, three-day beard, curly, slightly thinning hair and calm pragmatism. At night or at weekends he embraces a far bolder look: fitted burgundy dress, opaque tights, tall leather boots, gold jewellery and lipstick, for private parties, cabarets or photo shoots.",
           "Routine and HQ. Strong coffee early in the morning, Sunday flea markets, late drinks at friends’ places and long 80s rock or synth-pop playlists.",
@@ -494,15 +496,16 @@
       "image": "https://www.nyxswap.fr/romans/lana-premier-jour-au-bureau/001.jpg",
       "fr": {
         "nom": "M. Vidal",
-        "age": "50 ans",
+        "age": "65 ans",
         "accroche": "Le manager au ton posé.",
         "infos": {
-          "Âge": "50 ans",
+          "Âge": "65 ans",
           "Origine": "Nantes",
           "Métier": "Manager"
         },
         "biographie": [
           "Nantes. Il vient de Nantes.",
+          "Christophe, 1991. Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.",
           "L’accueil. Il accueille Lana simplement, par son prénom, et la présente à Camille."
         ],
         "url": "https://www.nyxswap.fr/personnage/vidal/",
@@ -510,15 +513,16 @@
       },
       "en": {
         "nom": "M. Vidal",
-        "age": "50 years old",
+        "age": "65 years old",
         "accroche": "A calm, even-voiced manager.",
         "infos": {
-          "Age": "50",
+          "Age": "65",
           "Origin": "Nantes",
           "Job": "Manager"
         },
         "biographie": [
           "Nantes. He comes from Nantes.",
+          "Christophe, 1991. A schoolmate of Patrick’s from Nantes, he also goes back to school in Saint-Nazaire. They sit side by side in class.",
           "The welcome. He welcomes Lana simply, by her first name, and introduces her to Camille."
         ],
         "url": "https://www.nyxswap.fr/en/personnage/vidal/",
@@ -699,6 +703,42 @@
         ],
         "url": "https://www.nyxswap.fr/en/personnage/sophie-mitchell/",
         "markdown": "https://www.nyxswap.fr/en/personnage/sophie-mitchell/index.md"
+      }
+    },
+    {
+      "id": "nadine",
+      "image": "https://www.nyxswap.fr/romans/patrick-nadine-1991/001.jpg",
+      "fr": {
+        "nom": "Nadine",
+        "age": "34 ans en 1991",
+        "accroche": "La coiffeuse du palier d’en face.",
+        "infos": {
+          "Âge": "34 ans en 1991",
+          "Métier": "Coiffeuse",
+          "Vit à": "Saint-Nazaire (en 1991)",
+          "Voisin": "Patrick, juste en face sur le palier"
+        },
+        "biographie": [
+          "La voisine. Coiffeuse, elle habite en face de Patrick, sur le même palier. Bienveillante et malicieuse, elle ramasse le foulard tombé de son carton sans lui faire honte."
+        ],
+        "url": "https://www.nyxswap.fr/personnage/nadine/",
+        "markdown": "https://www.nyxswap.fr/personnage/nadine/index.md"
+      },
+      "en": {
+        "nom": "Nadine",
+        "age": "34 in 1991",
+        "accroche": "The hairdresser across the landing.",
+        "infos": {
+          "Age": "34 in 1991",
+          "Job": "Hairdresser",
+          "Lives in": "Saint-Nazaire (in 1991)",
+          "Neighbour": "Patrick, right across the landing"
+        },
+        "biographie": [
+          "The neighbour. A hairdresser, she lives across from Patrick on the same landing. Kind and mischievous, she picks up the scarf that fell out of his box without making him feel ashamed."
+        ],
+        "url": "https://www.nyxswap.fr/en/personnage/nadine/",
+        "markdown": "https://www.nyxswap.fr/en/personnage/nadine/index.md"
       }
     }
   ]

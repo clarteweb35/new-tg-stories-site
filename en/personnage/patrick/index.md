@@ -2,8 +2,8 @@
 
 > Craftsman by day, burgundy at the weekend.
 
-- Age : 54 years old
-- Age : 54
+- Age : 65 years old
+- Age : 65
 - Origin : Nantes
 - Lives in : A bright through-flat at the end of a hallway decorated with a beach painting
 - Job : Jack-of-all-trades craftsman (light renovation, fitting out), occasional stage manager
@@ -14,9 +14,11 @@
 
 ## Biography
 
-**Origins.** Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast.
+**Origins.** Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast. He first works at the Nantes shipyards, until they close.
 
-**Career and home.** A former industrial maintenance technician who retrained in light renovation and fitting out. He now lives in a bright through-flat at the end of a hallway where a beach painting reminds him of his bearings.
+**Saint-Nazaire, 1991.** At 30, he goes back to school (industrial maintenance diploma) and moves into a studio in Saint-Nazaire. On the day he arrives, he runs into his neighbour Nadine, a hairdresser, on the landing.
+
+**Career and home.** An industrial maintenance technician, he later retrained in light renovation and fitting out. He now lives in a bright through-flat at the end of a hallway where a beach painting reminds him of his bearings.
 
 **What he does.** A jack-of-all-trades craftsman and occasional stage manager for shoots, exhibitions or private receptions. During the week he handles quotes, small jobs and no-fuss repairs.
 

@@ -9,7 +9,8 @@
     { id: "dylan-ne-travaille-pas", debut: 36, fiches: ["dylan"] },
     { id: "lana-une-nuit-en-club", debut: 14, fiches: ["dylan", "theo", "lucas", "chloe"] },
     { id: "lana-et-lucas-californique", debut: 46, fiches: ["dylan", "theo", "lucas", "chloe"] },
-    { id: "lana-premier-jour-au-bureau", debut: 49, fiches: ["dylan", "camille", "vidal"] }
+    { id: "lana-premier-jour-au-bureau", debut: 49, fiches: ["dylan", "camille", "vidal"] },
+    { id: "patrick-nadine-1991", debut: 22, fiches: ["patrick", "nadine", "vidal"] }
   ];
   fins.forEach(({ id, debut, fiches }) => {
     const r = window.SITE.romans.find(x => x.id === id); if (!r) return;
@@ -31,7 +32,8 @@
 (() => {
   const marques = [
     { id: "clement-j-ai-une-proposition", planches: { 49: { liens: "etendu", bas: true }, 50: { fiches: ["clement", "andrea", "sophie-mitchell", "theo", "laurence"], bas: true, fin: true } } },
-    { id: "laurence-sous-les-plumes", planches: { 42: { fiches: ["laurence", "bruno"], bas: true }, 43: { liens: "etendu", bas: true, fin: true } } }
+    { id: "laurence-sous-les-plumes", planches: { 42: { fiches: ["laurence", "bruno"], bas: true }, 43: { liens: "etendu", bas: true, fin: true } } },
+    { id: "patrick-nadine-1991", planches: { 22: { liens: "etendu", bas: true }, 23: { fiches: ["patrick", "nadine", "vidal"], bas: true }, 24: { fin: true } } }
   ];
   marques.forEach(({ id, planches }) => {
     const r = window.SITE.romans.find(x => x.id === id); if (!r) return;

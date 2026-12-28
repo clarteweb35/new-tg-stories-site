@@ -320,7 +320,7 @@ window.SITE.personnagesEn = {
     },
     vidal: {
       "accroche": "A calm, even-voiced manager.",
-      "age": "50 years old",
+      "age": "65 years old",
       "photos": [
         {
           "alt": "Portrait of Mr Vidal, salt-and-pepper hair, blue shirt",
@@ -334,7 +334,7 @@ window.SITE.personnagesEn = {
       "infos": [
         [
           "Age",
-          "50"
+          "65"
         ],
         [
           "Job",
@@ -717,14 +717,14 @@ window.SITE.personnagesEn = {
       ]
     },
     patrick: {
-      accroche: "Craftsman by day, burgundy at the weekend.", age: "54 years old",
+      accroche: "Craftsman by day, burgundy at the weekend.", age: "65 years old",
       photos: [
         { alt: "Portrait of Patrick, wavy grey hair, grey T-shirt, bright hallway", legende: "Patrick" },
         { alt: "Patrick with curly hair, made up, grey T-shirt", legende: "The curls" },
         { alt: "Patrick in a black jacket over a black shirt, bright hallway", legende: "In a black jacket" }
       ],
       infos: [
-        ["Age", "54"], ["Origin", "Nantes"],
+        ["Age", "65"], ["Origin", "Nantes"],
         ["Lives in", "A bright through-apartment, at the end of a hallway hung with a beach painting"],
         ["Job", "Jack-of-all-trades craftsman (light renovation, fitting-out), occasional stage manager"],
         ["Family", "Married to Christiane for twenty years; teenage children and a stepdaughter, Chloé"],
@@ -733,19 +733,19 @@ window.SITE.personnagesEn = {
         ["Tastes", "80s rock and synth-pop playlists, Sunday flea markets"]
       ],
       bio: [
-        { titre: "Origins.", texte: "Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast." },
-        { titre: "Background and home.", texte: "A former industrial maintenance technician who retrained in light renovation and fitting-out. He now lives in a bright through-apartment, at the end of a hallway where a beach painting reminds him of his bearings." },
+        { titre: "Origins.", texte: "Nantes, with a childhood split between the Saint-Nazaire shipyards and summers on the Atlantic coast. He first works at the Nantes shipyards, until they close." },
+        { titre: "Background and home.", texte: "At 30, after the shipyards closed, he went back to school for an industrial maintenance diploma in Saint-Nazaire. A maintenance technician in industry, he later retrained in light renovation and fitting-out. He now lives in a bright through-apartment, at the end of a hallway where a beach painting reminds him of his bearings." },
         { titre: "What he does.", texte: "Jack-of-all-trades craftsman and occasional stage manager for film shoots, exhibitions and private receptions. During the week he handles quotes, small building jobs and no-fuss repairs." },
         { titre: "Two sides.", texte: "Day to day: faded grey T-shirt, three-day stubble, curly, slightly thinning hair and calm pragmatism. In the evening or at the weekend he takes on a much bolder look: fitted burgundy dress, opaque tights, high leather boots, gold jewellery and lipstick, for private parties, cabarets or photo shoots where he finds a different relationship to space and to being looked at." },
         { titre: "Routine and HQ.", texte: "Strong coffee early in the morning, Sunday flea markets, late drinks at friends’ places and long 80s rock or synth-pop playlists." },
         { titre: "Little quirks.", texte: "Keeps screws and offcuts of cable “just in case” in three different boxes, always hesitates before throwing away a half-used tin of paint, and spends ages adjusting the height of his picture frames." },
-        { titre: "Family life.", texte: "Married for twenty years to Christiane, whom he met back when he still worked on industrial sites. They have teenage children, and Chloé, Christiane’s eldest daughter, is his stepdaughter." },
+        { titre: "Family life.", texte: "Married for twenty years to Christiane, whom he met in Saint-Nazaire in the early 1990s, when he went back to school. They have teenage children, and Chloé, Christiane’s eldest daughter, is his stepdaughter." },
         { titre: "Running the day.", texte: "The house revolves around school timetables, sports practice and evening meals. Patrick deals with the quotes, the small renovation jobs and the family’s logistical surprises without making waves." },
         { titre: "Balancing his two sides.", texte: "Christiane has been in on it for years and fully respects this secret garden. To the kids, Patrick is mostly the slightly tired dad in a grey T-shirt who tinkers, grumbles about the dishes in the sink and tells flat jokes. He keeps his outings in the burgundy dress and leather boots for weekends when the kids are at their grandparents’ or out with friends, to keep a clear line between his life as a father and his personal space." },
         { titre: "Atmosphere at home.", texte: "Practical and kind. He plays his 80s playlists in the living room while the teenagers roll their eyes behind their headphones, and he always finds a technical excuse to check the level of the hallway shelf right next to the beach painting." }
       ],
       autres: [
-        { role: "Patrick’s wife", texte: "Married to Patrick for twenty years; they met when he still worked on industrial sites. She has been in on his secret for years and fully respects it.", liens: "Patrick’s wife, mother of their teenagers and of Chloé." }
+        { role: "Patrick’s wife", texte: "Married to Patrick for twenty years; they met in Saint-Nazaire in the early 1990s, when he went back to school. She has been in on his secret for years and fully respects it.", liens: "Patrick’s wife, mother of their teenagers and of Chloé." }
       ]
     },
     dylan: {

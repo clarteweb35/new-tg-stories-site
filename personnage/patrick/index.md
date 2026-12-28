@@ -2,8 +2,8 @@
 
 > Artisan le jour, bordeaux le week-end.
 
-- Âge : 54 ans
-- Âge : 54 ans
+- Âge : 65 ans
+- Âge : 65 ans
 - Origine : Nantes
 - Vit à : Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage
 - Métier : Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel
@@ -14,9 +14,11 @@
 
 ## Biographie
 
-**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique.
+**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique. Il travaille d’abord sur les chantiers navals nantais, jusqu’à leur fermeture.
 
-**Parcours et installation.** Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.
+**Saint-Nazaire, 1991.** À 30 ans, il reprend des études (BTS de maintenance industrielle) et emménage dans un studio de Saint-Nazaire. Le jour de son arrivée, il croise sa voisine Nadine, coiffeuse, sur le palier.
+
+**Parcours et installation.** Technicien de maintenance dans l’industrie, il se reconvertit ensuite dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.
 
 **Ce qu’il fait.** Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis.
 

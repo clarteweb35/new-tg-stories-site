@@ -498,6 +498,45 @@ Source : https://www.nyxswap.fr/histoires/makeover-patrick/
 
 
 ---
+Source : https://www.nyxswap.fr/histoires/patrick-nadine-1991/
+
+# Nadine, la voisine (1991)
+
+> Saint-Nazaire, 1991. À 30 ans, Patrick reprend des études après la fermeture des chantiers navals. Le jour de son emménagement, un carton qui s’ouvre sur le palier lui vaut une rencontre embarrassante avec Nadine, sa voisine d’en face. Les premiers écrans, à lire sur téléphone ; la suite à venir. Personnages fictifs et adultes.
+
+24 planches. https://www.nyxswap.fr/histoires/patrick-nadine-1991/
+
+## Légendes des planches
+
+1. Saint-Nazaire (France), 1991. Patrick, 30 ans, emménage.
+2. Patrick arrive sur le palier avec un carton.
+3. Il cherche sa clé, le carton en équilibre. Sa voisine, Nadine, le regarde.
+4. Le fond du carton cède : un foulard rouge et une brosse à cheveux tombent sur le palier.
+5. Nadine ramasse le foulard et le rend à Patrick, très gêné.
+6. Nadine ramasse le foulard et le lui rend sans poser de question.
+7. Patrick découvre son studio de 18 m², au troisième étage.
+8. Le lendemain. Une journée de cours comme les autres.
+9. Petit-déjeuner à son bureau, devant la fenêtre.
+10. Patrick au volant de sa vieille Renault 5.
+11. Patrick, de dos, arrive au lycée technique.
+12. Devant l’entrée, Patrick retrouve son ami Christophe.
+13. En classe, Christophe prend des nouvelles du déménagement.
+14. Patrick et Christophe, côte à côte à une table double.
+15. Christophe demande s’il y a des filles dans le nouvel immeuble.
+16. Christophe, curieux, pose sa question.
+17. Patrick, très gêné, baisse les yeux.
+18. Patrick esquive : non, il n’y a rien.
+19. Patrick répond, mal à l’aise.
+20. Christophe n’y croit pas.
+21. À suivre sur nyxswap.fr : un café chez Nadine.
+22. Carte noire : plus d’histoires, de vidéos et de coulisses.
+23. Carte noire : les personnages de ce roman.
+24. Carte noire avec le logo Nyxswap.
+
+Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+
+
+---
 Source : https://www.nyxswap.fr/personnage/andrea/
 
 # Andréa
@@ -818,6 +857,28 @@ Page : https://www.nyxswap.fr/personnage/malik/
 
 
 ---
+Source : https://www.nyxswap.fr/personnage/nadine/
+
+# Nadine
+
+> La coiffeuse du palier d’en face.
+
+- Âge : 34 ans en 1991
+- Âge : 34 ans en 1991
+- Métier : Coiffeuse
+- Vit à : Saint-Nazaire (en 1991)
+- Voisin : Patrick, juste en face sur le palier
+
+## Biographie
+
+**La voisine.** Coiffeuse, elle habite en face de Patrick, sur le même palier. Bienveillante et malicieuse, elle ramasse le foulard tombé de son carton sans lui faire honte.
+
+Page : https://www.nyxswap.fr/personnage/nadine/
+
+Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+
+
+---
 Source : https://www.nyxswap.fr/personnage/nicolas/
 
 # Nicolas Frangeul
@@ -854,8 +915,8 @@ Source : https://www.nyxswap.fr/personnage/patrick/
 
 > Artisan le jour, bordeaux le week-end.
 
-- Âge : 54 ans
-- Âge : 54 ans
+- Âge : 65 ans
+- Âge : 65 ans
 - Origine : Nantes
 - Vit à : Un appartement traversant lumineux, au bout d’un couloir orné d’un tableau de plage
 - Métier : Artisan touche-à-tout (rénovation légère, agencement), régisseur ponctuel
@@ -866,9 +927,11 @@ Source : https://www.nyxswap.fr/personnage/patrick/
 
 ## Biographie
 
-**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique.
+**Origines.** Nantes, avec une enfance partagée entre les chantiers navals de Saint-Nazaire et les étés sur la côte atlantique. Il travaille d’abord sur les chantiers navals nantais, jusqu’à leur fermeture.
 
-**Parcours et installation.** Ancien technicien de maintenance dans l’industrie avant de se reconvertir dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.
+**Saint-Nazaire, 1991.** À 30 ans, il reprend des études (BTS de maintenance industrielle) et emménage dans un studio de Saint-Nazaire. Le jour de son arrivée, il croise sa voisine Nadine, coiffeuse, sur le palier.
+
+**Parcours et installation.** Technicien de maintenance dans l’industrie, il se reconvertit ensuite dans la rénovation légère et l’agencement. Il vit aujourd’hui dans un appartement traversant lumineux, au bout d’un couloir où trône un tableau de plage qui lui rappelle ses repères.
 
 **Ce qu’il fait.** Artisan touche-à-tout et régisseur ponctuel pour des tournages, des expositions ou des réceptions privées. En semaine, il gère des devis, des petits chantiers et des dépannages sans chichis.
 
@@ -945,14 +1008,16 @@ Source : https://www.nyxswap.fr/personnage/vidal/
 
 > Le manager au ton posé.
 
-- Âge : 50 ans
-- Âge : 50 ans
+- Âge : 65 ans
+- Âge : 65 ans
 - Origine : Nantes
 - Métier : Manager
 
 ## Biographie
 
 **Nantes.** Il vient de Nantes.
+
+**Christophe, 1991.** Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.
 
 **L’accueil.** Il accueille Lana simplement, par son prénom, et la présente à Camille.
 
