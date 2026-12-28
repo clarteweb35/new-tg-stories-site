@@ -4,6 +4,8 @@ const fs = require("fs"), path = require("path");
 module.exports = (racine = __dirname) => {
   global.window = global.window || {}; require(path.join(racine, "js", "data.js")); const S = window.SITE;
   const GTM_SCRIPT = "https://www.googletagmanager.com", GTM_CO = "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com";
+  // Dossier de la page Univers non répertoriée (absent des données publiques : lu dans data/15_univers.js)
+  const univers = ((fs.readFileSync(path.join(racine, "data", "15_univers.js"), "utf8").match(/universDossier\s*=\s*"([^"]+)"/) || [])[1]) || "";
   let n = 0;
   const parcourir = d => fs.readdirSync(d, { withFileTypes: true }).forEach(x => {
     const p = path.join(d, x.name);
@@ -19,8 +21,9 @@ module.exports = (racine = __dirname) => {
     });
     if (S.instagram && !t.includes(S.instagram) && t.includes("</footer>")) t = t.replace(/(<\/footer>)/, ` · <a href="${S.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a>$1`);
     if (!t.includes("data-cookies") && t.includes("</footer>")) { const en = /<html lang="en"/.test(t); t = t.replace("</footer>", ` · <a href="#" data-cookies>${en ? "Cookie settings" : "Gérer les cookies"}</a></footer>`); }
-    // « © New TG Stories » du pied de page : lien vers l'accueil, sans apparence de lien (classe pied-nom)
-    if (!t.includes('class="pied-nom"')) { const enP = /<html lang="en"/.test(t); t = t.replace(/(<footer>©\s*)(New TG Stories)/, (m, a, nom) => a + '<a class="pied-nom" href="' + (enP ? prefixe + "en/" : prefixe || "./") + '">' + nom + "</a>"); }
+    // « © New TG Stories » du pied de page : lien discret (classe pied-nom, sans apparence de lien) vers la page Univers non répertoriée
+    t = t.replace(/(<footer>©\s*)<a class="pied-nom" href="[^"]*">New TG Stories<\/a>/, "$1New TG Stories");
+    if (univers) t = t.replace(/(<footer>©\s*)(New TG Stories)/, (m, a, nom) => a + '<a class="pied-nom" href="' + prefixe + univers + '/">' + nom + "</a>");
     if (!t.includes("js/rgpd.js") && t.includes("</body>")) t = t.replace("</body>", `<script src="${prefixe}js/rgpd.js"></script>\n</body>`);
     if (t !== o) { fs.writeFileSync(p, t); n++; }
   });

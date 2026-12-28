@@ -45,7 +45,7 @@ ${autres}
 <header><a class="logo" href="${pre}">${e(NOM)}</a></header>
 <main class="legal">
 <h1>Univers de ${e(NOM)}</h1>
-<p class="notice-ia">Page non répertoriée : aucun lien depuis le site, absente du sitemap, de llms.txt et de l’API, interdite aux moteurs de recherche. Ne pas partager l’adresse.</p>
+<p class="notice-ia">Page non répertoriée : accessible seulement par le nom du site en pied de page, absente du sitemap, de llms.txt et de l’API, interdite aux moteurs de recherche. Ne pas partager l’adresse.</p>
 <h2>Histoires</h2>
 <ul class="histoires-univers">
 ${histoiresPubliees}
