@@ -101,9 +101,9 @@
       bio: [b("The encounter.", "He accompanies Julie the day she discovers Andréa, and takes the situation kindly: he closes the door, then signals to keep it a secret."), b("His interests.", "From Marseille, he loves music and photography.")] }
   };
   F.chloe = {
-    fr: { nom: "Chloé", accroche: "Secrétaire de direction, franco-serbe.", infos: [["Âge", "26 ans"], ["Métier", "Secrétaire de direction"], ["Origines", "Franco-serbe"]],
+    fr: { nom: "Chloé", accroche: "Secrétaire de direction, franco-serbe.", infos: [["Âge", "36 ans"], ["Métier", "Secrétaire de direction"], ["Origines", "Franco-serbe"]],
       bio: [b("Au travail.", "Secrétaire du dirigeant d’une entreprise parisienne."), b("Au club.", "Un soir, elle rencontre Théo et finit la nuit à rire avec lui, Dylan et Lucas."), b("Franco-serbe.", "Sa mère est serbe. Quand ses amies partent faire la fête en Serbie, c’est elle qui les guide et leur ouvre les portes.")] },
-    en: { accroche: "An executive secretary, French-Serbian.", infos: [["Age", "26"], ["Job", "Executive secretary"], ["Origins", "French-Serbian"]],
+    en: { accroche: "An executive secretary, French-Serbian.", infos: [["Age", "36"], ["Job", "Executive secretary"], ["Origins", "French-Serbian"]],
       bio: [b("At work.", "Secretary to the head of a Paris company."), b("At the club.", "One night she meets Théo and ends the evening laughing with him, Dylan and Lucas."), b("French-Serbian.", "Her mother is Serbian. When her friends go partying in Serbia, she is the one who guides them and opens doors.")] }
   };
   F.theo = {

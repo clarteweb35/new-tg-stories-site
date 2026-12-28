@@ -344,10 +344,10 @@
       "image": "https://www.nyxswap.fr/romans/lana-une-nuit-en-club/001.jpg",
       "fr": {
         "nom": "Chloé",
-        "age": "26 ans",
+        "age": "36 ans",
         "accroche": "Secrétaire de direction, franco-serbe.",
         "infos": {
-          "Âge": "26 ans",
+          "Âge": "36 ans",
           "Métier": "Secrétaire de direction",
           "Origines": "Franco-serbe"
         },
@@ -361,10 +361,10 @@
       },
       "en": {
         "nom": "Chloé",
-        "age": "26 years old",
+        "age": "36 years old",
         "accroche": "An executive secretary, French-Serbian.",
         "infos": {
-          "Age": "26",
+          "Age": "36",
           "Job": "Executive secretary",
           "Origins": "French-Serbian"
         },

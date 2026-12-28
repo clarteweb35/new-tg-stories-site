@@ -166,7 +166,7 @@ window.SITE.personnages = [
         { nom: "Lucas", age: "32 ans", role: "L’ami de Théo", photo: "personnages/lucas.jpg", alt: "Portrait de Lucas, barbe courte soignée, blazer anthracite sur chemise blanche",
           texte: "Originaire de Marseille et musicien, il est architecte d’intérieur indépendant : il partage ses journées entre chantiers, devis et rendez-vous clients, et ses soirées entre amis. Il fait la connaissance de Dylan un soir dans un club, présenté par Théo.",
           liens: "Ami de Théo. Rencontre Dylan (Lana) au club." },
-        { nom: "Chloé", age: "26 ans", role: "La rencontre de Théo", photo: "personnages/chloe.jpg", alt: "Chloé, longue chevelure blonde ondulée, robe rouge cerise",
+        { nom: "Chloé", age: "36 ans", role: "La rencontre de Théo", photo: "personnages/chloe.jpg", alt: "Chloé, longue chevelure blonde ondulée, robe rouge cerise",
           texte: "Secrétaire du patron dans l’entreprise où travaille Dylan : elle jongle entre agendas, rendez-vous et soirées. En fin de soirée, elle rit avec Théo et pose avec Dylan sur le selfie de groupe.",
           liens: "Croisée au club avec Théo. Amie de la fin de soirée de Dylan." }
       ]
@@ -640,7 +640,7 @@ window.SITE.personnages = [
     {
       "id": "chloe",
       "nom": "Chloé Le Goff",
-      "age": "26 ans",
+      "age": "36 ans",
       "accroche": "Secrétaire le jour, fille de Bruno.",
       "vignette": "personnages/chloe-portrait.jpg",
       "photos": [
@@ -658,7 +658,7 @@ window.SITE.personnages = [
       "infos": [
         [
           "Âge",
-          "26 ans"
+          "36 ans"
         ],
         [
           "Métier",

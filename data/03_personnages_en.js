@@ -107,7 +107,7 @@ window.SITE.personnagesEn = {
     },
     chloe: {
       "accroche": "A secretary by day, Bruno’s daughter.",
-      "age": "26 years old",
+      "age": "36 years old",
       "photos": [
         {
           "alt": "Chloé, portrait: long blond hair, blue-green eyes, freckles",
@@ -121,7 +121,7 @@ window.SITE.personnagesEn = {
       "infos": [
         [
           "Age",
-          "26"
+          "36"
         ],
         [
           "Job",
