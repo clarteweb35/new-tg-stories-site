@@ -398,3 +398,7 @@ footer{line-height:1.4}
 /* Nom du site en pied de page : lien invisible (même typographie que le texte) */
 footer a.pied-nom,footer a.pied-nom:hover,footer a.pied-nom:focus-visible{color:inherit;font:inherit;text-decoration:none;cursor:text}
 footer a.pied-nom:focus-visible{outline:1px dotted currentColor}
+
+/* Histoire : liste d'images abrégée, « voir plus » */
+.histoire details.voir-plus{margin:.4rem 0 1rem}
+.histoire details.voir-plus>summary{cursor:pointer;font-weight:600}

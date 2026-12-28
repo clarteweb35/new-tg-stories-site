@@ -181,6 +181,9 @@ for (const r of romans) {
       }
     ]
   };
+  const actionsHtml = `<p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a>${S.mym ? ` <a class="cta big" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</p>`;
+  const liste = (ls, d) => `<ol start="${d}">${ls.map(l => `<li>${e(l)}</li>`).join("")}</ol>`;
+  const blocImages = lignes.length ? `<h2>L’histoire en images</h2>\n${liste(lignes.slice(0, 3), 1)}${lignes.length > 3 ? `<details class="voir-plus"><summary>Voir plus</summary>${liste(lignes.slice(3), 4)}</details>` : ""}\n${actionsHtml}` : actionsHtml;
   const html = `<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
@@ -204,8 +207,8 @@ ${entete("../../")}
 ${partageHtml(base + "histoires/" + r.id + "/", r.titre, false)}
 <p class="notice-ia">🤖 Images générées par intelligence artificielle, sous la direction artistique et la mise en scène de l’éditeur du site. Personnages fictifs et adultes.</p>
 <p><img class="couv" width="480" alt="Couverture de « ${e(r.titre)} » (image générée par IA)" src="../../${e(r.couverture)}"></p>
-${lignes.length ? `<h2>L’histoire en images</h2>\n<ol>${lignes.map(l => `<li>${e(l)}</li>`).join("")}</ol>` : ""}
 <p class="actions"><a class="cta big" href="../../#${e(r.id)}">Lire en diaporama</a> <a class="cta big" href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Plus de contenus sur Fanvue</a>${S.mym ? ` <a class="cta big" href="${e(S.mym)}" target="_blank" rel="noopener noreferrer">MYM</a>` : ""}</p>
+${blocImages}
 <h2>À propos de cette histoire</h2>
 <p>« ${e(r.titre)} » est un roman-photo de fiction réalisé par intelligence artificielle. Les personnages sont fictifs et adultes. Toutes les planches se lisent en entier. Plus de contenus sur <a href="${e(fanvue)}" target="_blank" rel="noopener noreferrer">Fanvue</a>.</p>
 ${partageHtml(base + "histoires/" + r.id + "/", r.titre, false)}
