@@ -19,6 +19,8 @@ module.exports = (racine = __dirname) => {
     });
     if (S.instagram && !t.includes(S.instagram) && t.includes("</footer>")) t = t.replace(/(<\/footer>)/, ` · <a href="${S.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a>$1`);
     if (!t.includes("data-cookies") && t.includes("</footer>")) { const en = /<html lang="en"/.test(t); t = t.replace("</footer>", ` · <a href="#" data-cookies>${en ? "Cookie settings" : "Gérer les cookies"}</a></footer>`); }
+    // « © New TG Stories » du pied de page : lien vers l'accueil, sans apparence de lien (classe pied-nom)
+    if (!t.includes('class="pied-nom"')) { const enP = /<html lang="en"/.test(t); t = t.replace(/(<footer>©\s*)(New TG Stories)/, (m, a, nom) => a + '<a class="pied-nom" href="' + (enP ? prefixe + "en/" : prefixe || "./") + '">' + nom + "</a>"); }
     if (!t.includes("js/rgpd.js") && t.includes("</body>")) t = t.replace("</body>", `<script src="${prefixe}js/rgpd.js"></script>\n</body>`);
     if (t !== o) { fs.writeFileSync(p, t); n++; }
   });

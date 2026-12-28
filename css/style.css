@@ -394,3 +394,7 @@ footer{line-height:1.4}
 .univers .statut.ok{color:var(--acc);border-color:var(--acc)}
 .univers .histoires-univers{padding-left:1.2rem}
 .univers .perso-photos{margin:.6rem 0}
+
+/* Nom du site en pied de page : lien invisible (même typographie que le texte) */
+footer a.pied-nom,footer a.pied-nom:hover,footer a.pied-nom:focus-visible{color:inherit;font:inherit;text-decoration:none;cursor:text}
+footer a.pied-nom:focus-visible{outline:1px dotted currentColor}
