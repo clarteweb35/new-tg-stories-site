@@ -320,7 +320,7 @@ window.SITE.personnagesEn = {
     },
     vidal: {
       "accroche": "A calm, even-voiced manager.",
-      "age": "65 years old",
+      "age": "55 years old",
       "photos": [
         {
           "alt": "Portrait of Mr Vidal, salt-and-pepper hair, blue shirt",
@@ -334,7 +334,7 @@ window.SITE.personnagesEn = {
       "infos": [
         [
           "Age",
-          "65"
+          "55"
         ],
         [
           "Job",

@@ -23,7 +23,7 @@
 15. Petit-déjeuner à son bureau, devant la fenêtre.
 16. Patrick au volant de sa vieille Renault 5.
 17. Patrick, de dos, arrive au lycée technique.
-18. Christophe, son ami depuis le lycée à Nantes, a lui aussi perdu son emploi aux chantiers. Ils ont repris leurs études ensemble.
+18. Christophe, de dix ans son cadet, était apprenti aux chantiers de Nantes : Patrick l’a pris sous son aile. Lui aussi a perdu sa place ; ils ont repris leurs études ensemble.
 19. Devant l’entrée, Patrick retrouve son ami Christophe.
 20. En classe, Christophe prend des nouvelles du déménagement.
 21. Patrick et Christophe, côte à côte à une table double.

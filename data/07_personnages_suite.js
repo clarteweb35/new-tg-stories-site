@@ -21,16 +21,16 @@ window.SITE.personnagesEn["marcel-3"] = {
   window.SITE.personnagesEn[id].photos = [{ alt: altEn, legende }];
 });
 
-// M. Vidal vient de Nantes et a fréquenté le même lycée que Patrick
+// M. Vidal vient de Nantes ; apprenti aux chantiers navals, il a connu Patrick, son aîné de dix ans
 (() => {
   const trouver = id => window.SITE.personnages.find(x => x.id === id), en = window.SITE.personnagesEn;
   const vidal = trouver("vidal"), patrick = trouver("patrick");
   vidal.infos.splice(1, 0, ["Origine", "Nantes"]);
   en.vidal.infos.splice(1, 0, ["Origin", "Nantes"]);
-  vidal.bio.unshift({ titre: "Nantes.", texte: "Il vient de Nantes et a fréquenté le même lycée que Patrick." });
-  en.vidal.bio.unshift({ titre: "Nantes.", texte: "He comes from Nantes and went to the same high school as Patrick." });
-  patrick.bio[0].texte += " Il a fréquenté le même lycée que M. Vidal.";
-  en.patrick.bio[0].texte += " He went to the same high school as Mr Vidal.";
+  vidal.bio.unshift({ titre: "Nantes.", texte: "Il vient de Nantes. Jeune apprenti aux chantiers navals, il a connu Patrick, son aîné de dix ans." });
+  en.vidal.bio.unshift({ titre: "Nantes.", texte: "He comes from Nantes. As a young apprentice at the shipyards, he got to know Patrick, ten years his senior." });
+  patrick.bio[0].texte += " Il a connu M. Vidal, de dix ans son cadet, aux chantiers navals.";
+  en.patrick.bio[0].texte += " He knew Mr Vidal, ten years his junior, at the shipyards.";
 })();
 
 // Noé vient de Marseille, suit à Lyon une formation de M. Vidal ; il est en rupture avec son père, Bruno

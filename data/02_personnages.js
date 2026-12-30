@@ -898,7 +898,7 @@ window.SITE.personnages = [
     {
       "id": "vidal",
       "nom": "Christophe Vidal",
-      "age": "65 ans",
+      "age": "55 ans",
       "accroche": "Le manager au ton posé.",
       "vignette": "personnages/vidal.jpg",
       "photos": [
@@ -916,7 +916,7 @@ window.SITE.personnages = [
       "infos": [
         [
           "Âge",
-          "65 ans"
+          "55 ans"
         ],
         [
           "Métier",

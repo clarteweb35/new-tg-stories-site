@@ -41,7 +41,7 @@ window.SITE.arbre = {
     {"a":"vidal","b":"camille","cfr":"présente Lana","cen":"introduces Lana","fr":"M. Vidal présente Lana à Camille.","en":"Mr Vidal introduces Lana to Camille."},
     {"a":"bruno","b":"julie","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Julie.","en":"Bruno founded the company where Julie works.","pli":0},
     {"a":"bruno","b":"andrea","cfr":"employeur","cen":"employer","fr":"Bruno a fondé l’entreprise où travaille Andréa.","en":"Bruno founded the company where Andréa works.","pli":210},
-    {"a":"patrick","b":"vidal","cfr":"même lycée","cen":"same high school","fr":"Patrick et M. Vidal ont fréquenté le même lycée à Nantes.","en":"Patrick and Mr Vidal went to the same high school in Nantes."},
+    {"a":"patrick","b":"vidal","cfr":"chantiers navals","cen":"shipyards","fr":"Patrick et M. Vidal se sont connus aux chantiers navals de Nantes ; Patrick a pris le jeune apprenti sous son aile.","en":"Patrick and Mr Vidal met at the Nantes shipyards; Patrick took the young apprentice under his wing."},
     {"a":"vidal","b":"noe","cfr":"formation","cen":"training course","fr":"M. Vidal donne à Lyon une formation que suit Noé.","en":"Mr Vidal gives a training course in Lyon that Noé attends."},
     {"a":"marcel","b":"marcel-2","cfr":"père","cen":"father","fr":"Marcel I est le père de Marcel II.","en":"Marcel I is Marcel II’s father."},
     {"a":"marcel-2","b":"marcel-3","cfr":"père","cen":"father","fr":"Marcel II est le père de Marcel III.","en":"Marcel II is Marcel III’s father."},

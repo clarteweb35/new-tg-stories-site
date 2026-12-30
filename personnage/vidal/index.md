@@ -2,8 +2,8 @@
 
 > Le manager au ton posé.
 
-- Âge : 65 ans
-- Âge : 65 ans
+- Âge : 55 ans
+- Âge : 55 ans
 - Origine : Nantes
 - Métier : Manager
 
@@ -11,7 +11,7 @@
 
 **Nantes.** Il vient de Nantes.
 
-**Christophe, 1991.** Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.
+**Christophe, 1991.** Ancien apprenti des chantiers navals de Nantes, de dix ans le cadet de Patrick, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.
 
 **L’accueil.** Il accueille Lana simplement, par son prénom, et la présente à Camille.
 

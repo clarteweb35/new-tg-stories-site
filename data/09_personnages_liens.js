@@ -560,8 +560,8 @@ window.SITE.personnages.forEach(p => (p.autres || []).forEach(a => { const f = w
   paEn.photos = (paEn.photos || []).concat({ alt: "Patrick at 30 at the wheel of his Renault 5, denim jacket, curly hair", legende: "Patrick in 1991" });
   pa.bio.push({ titre: "Saint-Nazaire, 1991.", texte: "À 30 ans, il reprend des études (BTS de maintenance industrielle) et emménage dans un studio de Saint-Nazaire. Le jour de son arrivée, il croise sa voisine Nadine, coiffeuse, sur le palier." });
   paEn.bio = (paEn.bio || []).concat({ titre: "Saint-Nazaire, 1991.", texte: "At 30, he goes back to school (industrial maintenance diploma) and moves into a studio in Saint-Nazaire. On the day he arrives, he runs into his neighbour Nadine, a hairdresser, on the landing." });
-  vi.photos.push({ src: "personnages/vidal-1991.jpg", alt: "Christophe Vidal à 30 ans, cheveux bruns courts, tee-shirt beige, en classe", legende: "Christophe, en 1991" });
-  viEn.photos = (viEn.photos || []).concat({ alt: "Christophe Vidal at 30, short dark hair, beige T-shirt, in class", legende: "Christophe, in 1991" });
-  vi.bio.push({ titre: "Christophe, 1991.", texte: "Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe." });
-  viEn.bio = (viEn.bio || []).concat({ titre: "Christophe, 1991.", texte: "A schoolmate of Patrick’s from Nantes, he also goes back to school in Saint-Nazaire. They sit side by side in class." });
+  vi.photos.push({ src: "personnages/vidal-1991.jpg", alt: "Christophe Vidal à 20 ans, cheveux bruns courts, tee-shirt beige, en classe", legende: "Christophe, en 1991" });
+  viEn.photos = (viEn.photos || []).concat({ alt: "Christophe Vidal at 20, short dark hair, beige T-shirt, in class", legende: "Christophe, in 1991" });
+  vi.bio.push({ titre: "Christophe, 1991.", texte: "Ancien apprenti des chantiers navals de Nantes, de dix ans le cadet de Patrick, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe." });
+  viEn.bio = (viEn.bio || []).concat({ titre: "Christophe, 1991.", texte: "A former apprentice at the Nantes shipyards, ten years Patrick’s junior, he also goes back to school in Saint-Nazaire. They sit side by side in class." });
 })();

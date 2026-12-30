@@ -1,7 +1,7 @@
 # New TG Stories : contenu complet
 
 > Films et romans-photos de fiction réalisés par IA. Personnages fictifs et adultes.
-Version à jour au 2026-12-28. Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
+Version à jour au 2026-12-30. Œuvre de fiction : personnages fictifs et adultes, images générées par IA (Règlement (UE) 2024/1689).
 Version anglaise des fiches, de la BD et du blog : ajouter /en/ devant le chemin.
 
 
@@ -525,7 +525,7 @@ Source : https://www.nyxswap.fr/histoires/patrick-nadine-1991/
 15. Petit-déjeuner à son bureau, devant la fenêtre.
 16. Patrick au volant de sa vieille Renault 5.
 17. Patrick, de dos, arrive au lycée technique.
-18. Christophe, son ami depuis le lycée à Nantes, a lui aussi perdu son emploi aux chantiers. Ils ont repris leurs études ensemble.
+18. Christophe, de dix ans son cadet, était apprenti aux chantiers de Nantes : Patrick l’a pris sous son aile. Lui aussi a perdu sa place ; ils ont repris leurs études ensemble.
 19. Devant l’entrée, Patrick retrouve son ami Christophe.
 20. En classe, Christophe prend des nouvelles du déménagement.
 21. Patrick et Christophe, côte à côte à une table double.
@@ -1015,8 +1015,8 @@ Source : https://www.nyxswap.fr/personnage/vidal/
 
 > Le manager au ton posé.
 
-- Âge : 65 ans
-- Âge : 65 ans
+- Âge : 55 ans
+- Âge : 55 ans
 - Origine : Nantes
 - Métier : Manager
 
@@ -1024,7 +1024,7 @@ Source : https://www.nyxswap.fr/personnage/vidal/
 
 **Nantes.** Il vient de Nantes.
 
-**Christophe, 1991.** Camarade de lycée de Patrick à Nantes, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.
+**Christophe, 1991.** Ancien apprenti des chantiers navals de Nantes, de dix ans le cadet de Patrick, il reprend lui aussi des études à Saint-Nazaire. Ils sont assis côte à côte en classe.
 
 **L’accueil.** Il accueille Lana simplement, par son prénom, et la présente à Camille.
 
